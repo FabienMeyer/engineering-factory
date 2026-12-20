@@ -48,4 +48,18 @@ Report each applicable requirement's verdict and separately count unique evidenc
 
 PRD-003 retains human acceptance for leaves because of security. SPEC-003 retains it for declared infrastructure. ISSUE-PLAN-003 assigns human acceptance once to the feature PR and keeps the critical package profile. All 26 published Human gate fields specify feature acceptance via `/accept`. The plan describes scheduling. It does not prove an authenticated action covers each exact revision.
 
-For R13, inspect the applicable policy and feature receipt for the accountable actor, feature digest, immutable leaf revisions, their evidence and effective risk. Change one leaf and verify stale coverage is rejected. If coverage cannot be established, keep affected acceptance pending. Neither infer a waiver nor introduce a new approval ceremony.
+### R13 — placement resolved, evidence pending
+
+At eLIMS 77522f62c591793031af76857e43702f616854c5, ISSUE-PLAN-003 declares feature delivery and the critical package profile. Static inspection of policy 1.8.0 resolves where the gate belongs. Keep one human acceptance on the feature pull request. Each leaf retains its evidence obligations. Feature mode moves Chapter 8 to the feature and leaves Chapters 5–7 on each leaf. A separate leaf-mode plan would evaluate Chapter 8 on the leaf.
+
+| Pinned source under .claude/skills/sw-factory/skills/shared/ | Finding |
+|---|---|
+| workflow_policy.py lines 260–289 | The package contract, a sensitive package factor or any leaf requiring human acceptance is sufficient. Lighter leaf profiles cannot lower the critical package gate. |
+| scripts/afk_feature.py lines 103–133 | The runner resolves leaves, collects risk, profile and factors, then evaluates the package before preparing acceptance. Preparation is distinct from acceptance. |
+| scripts/merge_readiness.py lines 35–55 and 98–133 | The assessor checks receipt fields, policy, issue, exact commit, scenario results, observed head and readiness. These checks alone establish neither authenticated actor provenance nor completeness of the leaf list. |
+
+For the feature review, reconcile the approved plan inventory with integrated leaf revisions, their effective risks and evidence. Verify that the authenticated owner action covers the exact final candidate. Reject missing leaves, mismatched evidence, stale heads, untrusted actor claims and missing required scenarios. Reassess after integration changes. A prior plan approval cannot supply this action. Before protected edits, separately require owner-approved infrastructure scope and paths bound to the plan revision. No additional human ceremony is inferred.
+
+### R12 — waiver boundary
+
+Policy 1.8.0 can omit human acceptance for medium risk with a light profile and no sensitive factor. The pinned readiness assessor blocks automatic waiver outside low-risk trivial or standard changes. Preserve that stricter outcome pending alignment. Even a low-risk profile cannot override a required factor or the critical feature gate. This discrepancy does not alter ISSUE-PLAN-003 gate placement.
