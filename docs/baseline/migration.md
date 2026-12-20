@@ -6,3 +6,9 @@ Track B: contracts and narrow vertical slices. After applicable trust/recovery g
 Track C: independently authorized SDK MVP native PDF, hash, anchors, persistent cache, lexical retrieval, Python API/CLI, isolation and French/English tests; OCR/layout if representative needs require. Hybrid retrieval later if measured value. Track D: research user discovery and MVP, local Control Center, second Factory consumer and Complete expansion. SDK use alone does not qualify second Factory consumer. No calendar promises; eligibility before priority, capacity and premium constraints apply.
 
 Milestones G0 reconciled baseline; G1 secure reference; G2 first extraction; G3 Essential candidate; G4 SDK; G5 independent consumer; G6 Essential release; G7 expansion. Dependency network, not strict sequence. All implementation and external effects separately authorized.
+
+## Track A scheduling record
+
+[Qualification matrix](elims-qualification.json) joins the approved plan to the 26 published leaves by ISSUE number and GitHub number. All 26 Dependencies fields matched the pinned plan at inspection. Recheck before scheduling. Primary means completion responsibility, support is not a second completion. ISSUE-303 and ISSUE-326 have no primary AC or OC. Preserve their decomposition and integration work. #142 goes first even though #158 has no graph predecessor.
+
+Read each AC with both the SPEC minimum and every mapped artifact tuple (type, boundary, output). Apply the plan's leaf evidence contract as well. Require a revised brief and recorded human profile exception for any permitted reduction. No exception to mandatory invariants. OC-1 and OC-2 extend across all credential-bearing jobs. Resolve main to an immutable trusted SHA before use. No test run or workflow activation follows from this mapping.

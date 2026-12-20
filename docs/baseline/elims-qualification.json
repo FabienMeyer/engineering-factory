@@ -1,0 +1,1064 @@
+{
+  "source": "eLIMS ISSUE-PLAN-003 and SPEC-003 @ 77522f62c591793031af76857e43702f616854c5",
+  "status": "Planned only. Require both minimum and mapped artifacts. No execution authority.",
+  "leaves": [
+    {
+      "id": "ISSUE-301",
+      "number": 142,
+      "title": "[repository] Redact secrets from every runner output",
+      "depends_on": [],
+      "primary": [
+        "AC-10",
+        "AC-32"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-302",
+      "number": 143,
+      "title": "[ci] Run every credential-holding workflow from trusted code and without a shared cache",
+      "depends_on": [
+        "ISSUE-301"
+      ],
+      "primary": [
+        "AC-3",
+        "OC-1",
+        "OC-2"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-303",
+      "number": 144,
+      "title": "[repository] Decompose the runner into session, checks, publication, and checkpoint modules",
+      "depends_on": [
+        "ISSUE-301"
+      ],
+      "primary": [],
+      "supports": [
+        "AC-1",
+        "AC-2",
+        "AC-3",
+        "AC-6",
+        "AC-14",
+        "AC-15",
+        "AC-16",
+        "AC-17",
+        "AC-18"
+      ]
+    },
+    {
+      "id": "ISSUE-304",
+      "number": 145,
+      "title": "[ci] Run each chapter's model session in a job without the automation credential",
+      "depends_on": [
+        "ISSUE-302",
+        "ISSUE-303"
+      ],
+      "primary": [
+        "AC-1",
+        "AC-2"
+      ],
+      "supports": [
+        "AC-3",
+        "OC-1",
+        "OC-2"
+      ]
+    },
+    {
+      "id": "ISSUE-305",
+      "number": 146,
+      "title": "[ci] Apply the job split to the planning and feature workflows",
+      "depends_on": [
+        "ISSUE-304"
+      ],
+      "primary": [],
+      "supports": [
+        "AC-1",
+        "AC-2",
+        "OC-1",
+        "OC-2"
+      ]
+    },
+    {
+      "id": "ISSUE-306",
+      "number": 147,
+      "title": "[repository] Make gate records valid only with an authenticated owner action",
+      "depends_on": [
+        "ISSUE-303"
+      ],
+      "primary": [
+        "AC-4",
+        "AC-5"
+      ],
+      "supports": [
+        "AC-30"
+      ]
+    },
+    {
+      "id": "ISSUE-307",
+      "number": 148,
+      "title": "[ci] Run the automation under a GitHub App or bot identity that cannot approve",
+      "depends_on": [
+        "ISSUE-304",
+        "ISSUE-305",
+        "ISSUE-306"
+      ],
+      "primary": [
+        "AC-30"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-308",
+      "number": 149,
+      "title": "[repository] Stop a chapter that changes a file outside its write scope or a protected path",
+      "depends_on": [
+        "ISSUE-303",
+        "ISSUE-304"
+      ],
+      "primary": [
+        "AC-6",
+        "AC-7",
+        "AC-27",
+        "AC-31"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-309",
+      "number": 150,
+      "title": "[repository] Derive risk from the changed paths and keep the stricter factor",
+      "depends_on": [
+        "ISSUE-308"
+      ],
+      "primary": [
+        "AC-8"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-310",
+      "number": 151,
+      "title": "[repository] Act on notes and planning answers only from authorized logins",
+      "depends_on": [
+        "ISSUE-305",
+        "ISSUE-306"
+      ],
+      "primary": [
+        "AC-9"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-311",
+      "number": 152,
+      "title": "[repository] Allow only exact MCP tools, harden the shell guard, and pin kicad-happy",
+      "depends_on": [
+        "ISSUE-308"
+      ],
+      "primary": [
+        "AC-11"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-312",
+      "number": 153,
+      "title": "[repository] Pin the Claude Code version and record the run identity",
+      "depends_on": [
+        "ISSUE-307"
+      ],
+      "primary": [
+        "AC-12",
+        "AC-13"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-313",
+      "number": 154,
+      "title": "[repository] Classify every session outcome from structured fields",
+      "depends_on": [
+        "ISSUE-303",
+        "ISSUE-308"
+      ],
+      "primary": [
+        "AC-14",
+        "AC-15"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-314",
+      "number": 155,
+      "title": "[repository] Show a classified reason and Blocked status on every harness failure",
+      "depends_on": [
+        "ISSUE-310",
+        "ISSUE-312",
+        "ISSUE-313"
+      ],
+      "primary": [
+        "AC-16"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-315",
+      "number": 156,
+      "title": "[repository] Resume an interrupted delivery from a durable manifest ref",
+      "depends_on": [
+        "ISSUE-301",
+        "ISSUE-312",
+        "ISSUE-314"
+      ],
+      "primary": [
+        "AC-17"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-316",
+      "number": 157,
+      "title": "[repository] Resume without repeating a mutation; add an attempt only on retry",
+      "depends_on": [
+        "ISSUE-310",
+        "ISSUE-315"
+      ],
+      "primary": [
+        "AC-18",
+        "AC-33"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-317",
+      "number": 158,
+      "title": "[repository] Validate every skill, command, and agent definition with negative tests",
+      "depends_on": [],
+      "primary": [
+        "AC-19",
+        "AC-20"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-318",
+      "number": 159,
+      "title": "[repository] Fix skill defects: run the electronics verifier once and add /factory-status",
+      "depends_on": [
+        "ISSUE-317"
+      ],
+      "primary": [
+        "AC-22"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-319",
+      "number": 160,
+      "title": "[repository] Check at runtime whether a skill that refuses model invocation is blocked",
+      "depends_on": [
+        "ISSUE-317"
+      ],
+      "primary": [
+        "AC-34"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-320",
+      "number": 161,
+      "title": "[repository] Record per-agent timing, parents, and evidence hashes in the run record",
+      "depends_on": [
+        "ISSUE-312",
+        "ISSUE-316"
+      ],
+      "primary": [
+        "AC-23"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-321",
+      "number": 162,
+      "title": "[repository] Show the critical path, chapter times, correction loops, and interventions",
+      "depends_on": [
+        "ISSUE-320"
+      ],
+      "primary": [
+        "AC-24"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-322",
+      "number": 163,
+      "title": "[ci] Show a classed note and Blocked status when a merge into the integration branch fails",
+      "depends_on": [
+        "ISSUE-307",
+        "ISSUE-316"
+      ],
+      "primary": [
+        "AC-21"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-323",
+      "number": 164,
+      "title": "[repository] Add the deterministic regression catalogue for gates, permissions, and recovery",
+      "depends_on": [
+        "ISSUE-309",
+        "ISSUE-311",
+        "ISSUE-322"
+      ],
+      "primary": [
+        "AC-25",
+        "AC-35"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-324",
+      "number": 165,
+      "title": "[repository] Prove rollback with each flag off and with a package reverted",
+      "depends_on": [
+        "ISSUE-306",
+        "ISSUE-315",
+        "ISSUE-323"
+      ],
+      "primary": [
+        "AC-28",
+        "AC-29"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-325",
+      "number": 166,
+      "title": "[docs] Require recorded cost and quality data for a model or effort change",
+      "depends_on": [
+        "ISSUE-323"
+      ],
+      "primary": [
+        "AC-26"
+      ],
+      "supports": []
+    },
+    {
+      "id": "ISSUE-326",
+      "number": 167,
+      "title": "[docs] Document the hardened factory for the owner and the maintainer",
+      "depends_on": [
+        "ISSUE-311",
+        "ISSUE-318",
+        "ISSUE-319",
+        "ISSUE-321",
+        "ISSUE-324",
+        "ISSUE-325"
+      ],
+      "primary": [],
+      "supports": []
+    }
+  ],
+  "criteria": [
+    {
+      "id": "AC-1",
+      "primary": "ISSUE-304",
+      "support": [
+        "ISSUE-303",
+        "ISSUE-305"
+      ],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "System, security",
+          "GitHub Actions run with a stub session",
+          "Workflow log and receipt"
+        ]
+      ]
+    },
+    {
+      "id": "AC-2",
+      "primary": "ISSUE-304",
+      "support": [
+        "ISSUE-303",
+        "ISSUE-305"
+      ],
+      "minimum": [
+        "Regression tests",
+        "Security review",
+        "Operational validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "System, security",
+          "GitHub Actions run with a stub session",
+          "Workflow log and receipt"
+        ]
+      ]
+    },
+    {
+      "id": "AC-3",
+      "primary": "ISSUE-302",
+      "support": [
+        "ISSUE-303",
+        "ISSUE-304"
+      ],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Security review",
+        "Operational validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Operational",
+          "GitHub Actions on a test leaf",
+          "Workflow log"
+        ]
+      ]
+    },
+    {
+      "id": "AC-4",
+      "primary": "ISSUE-306",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Rollback validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-5",
+      "primary": "ISSUE-306",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-6",
+      "primary": "ISSUE-308",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-7",
+      "primary": "ISSUE-308",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-8",
+      "primary": "ISSUE-309",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-9",
+      "primary": "ISSUE-310",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-10",
+      "primary": "ISSUE-301",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-11",
+      "primary": "ISSUE-311",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-12",
+      "primary": "ISSUE-312",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-13",
+      "primary": "ISSUE-312",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Operational validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-14",
+      "primary": "ISSUE-313",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-15",
+      "primary": "ISSUE-313",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-16",
+      "primary": "ISSUE-314",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "System validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-17",
+      "primary": "ISSUE-315",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "System validation",
+        "Rollback validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-18",
+      "primary": "ISSUE-316",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-19",
+      "primary": "ISSUE-317",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-20",
+      "primary": "ISSUE-317",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-21",
+      "primary": "ISSUE-322",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Operational validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Operational",
+          "GitHub Actions on a test leaf",
+          "Workflow log"
+        ]
+      ]
+    },
+    {
+      "id": "AC-22",
+      "primary": "ISSUE-318",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "System",
+          "Chapter 6 dry run",
+          "Session log"
+        ]
+      ]
+    },
+    {
+      "id": "AC-23",
+      "primary": "ISSUE-320",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-24",
+      "primary": "ISSUE-321",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-25",
+      "primary": "ISSUE-323",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-26",
+      "primary": "ISSUE-325",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Review",
+          "Pull request of the change",
+          "Cited data"
+        ]
+      ]
+    },
+    {
+      "id": "AC-27",
+      "primary": "ISSUE-308",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Performance validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Performance",
+          "pytest timing and a workflow run",
+          "Manifest timing record"
+        ]
+      ]
+    },
+    {
+      "id": "AC-28",
+      "primary": "ISSUE-324",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Rollback validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Rollback",
+          "Flag-off test run; revert on a test branch",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-29",
+      "primary": "ISSUE-324",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Rollback validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Rollback",
+          "Flag-off test run; revert on a test branch",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-30",
+      "primary": "ISSUE-307",
+      "support": [
+        "ISSUE-306"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-31",
+      "primary": "ISSUE-308",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-32",
+      "primary": "ISSUE-301",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-33",
+      "primary": "ISSUE-316",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "AC-34",
+      "primary": "ISSUE-319",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "System",
+          "Real session run",
+          "Session log"
+        ]
+      ]
+    },
+    {
+      "id": "AC-35",
+      "primary": "ISSUE-323",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ]
+    },
+    {
+      "id": "OC-1",
+      "primary": "ISSUE-302",
+      "support": [
+        "ISSUE-304",
+        "ISSUE-305"
+      ],
+      "rule": "Every job that references the automation credential checks out the base SHA or `main` and runs no candidate file. A workflow-lint regression case enforces it over every listed workflow and the trusted delivery job.",
+      "evidence": [
+        "Workflow lint with failing and compliant fixtures",
+        "Trusted job and session configuration review"
+      ]
+    },
+    {
+      "id": "OC-2",
+      "primary": "ISSUE-302",
+      "support": [
+        "ISSUE-304",
+        "ISSUE-305"
+      ],
+      "rule": "Credential-holding jobs set `enable-cache: false`, the session job saves no cache, and a lint case fails any credential-holding job that has a cache step.",
+      "evidence": [
+        "Workflow lint with failing and compliant fixtures",
+        "Trusted job and session configuration review"
+      ]
+    }
+  ]
+}
