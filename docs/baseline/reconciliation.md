@@ -1,6 +1,24 @@
-# Source reconciliation
-Source: https://github.com/FabienMeyer/engineering-factory/blob/main/docs/audits/2026-12-17-factory-v0.3-audit.md (previously retrieved). Audit distinguishes fourteen strategic decisions from proposed detailed FRs. Archive SHA256 b96bcbdd0e318cab09ee07c73437dd926885c35acaad609b1e00efd2c2f9b39a; original seven members unavailable. eLIMS audit revision 77522f62c591793031af76857e43702f616854c5. PRD-003, SPEC-003, ADR-003 remain applicable; SPEC previously inspected, not freshly fetched in this consolidation. No current workflow or branch state verified.
+# Source reconciliation and open decisions
 
-FR mapping in requirements.json is preliminary, not atomic normalized requirements or verified bidirectional links. 16 partial, 2 absent historical. Resolve exact config precedence, minimum Essential GUI, two-consumer release gate, OAuth isolation, #142 scope, authenticated acceptance, stricter waiver rules, safe legacy rollback, premium coordination across installations, human-only improvement, license rights. Preserve AC27 typical diff post-session checks at most 120 seconds measured in manifest; AC35 100% specified violation/bypass/injection/stale evidence cases blocked (prior SPEC inspection, verify exact wording). Original PRD/SPEC/ADR approval provenance must be preserved. No silent supersession.
+Baseline input 25dcc2c92431d030e2e3c75fae504eed405ee27e. The [v0.3 audit](../audits/2026-12-17-factory-v0.3-audit.md) reports archive SHA-256 b96bcbdd0e318cab09ee07c73437dd926885c35acaad609b1e00efd2c2f9b39a. The seven original members and verbatim session records were unavailable for this comparison. Preserve the 14 strategic decisions separately from the 18 proposed FRs. Sixteen partial and two absent are historical observations only.
 
-Outstanding: original archive, verbatim decision transcripts, atomic requirement mapping, independent review, live containment, provider identity and protection, platform/isolation qualification, benchmark corpus, RPO/RTO, second consumer, research user discovery, license and delivery capacity.
+Pinned eLIMS inputs at 77522f62c591793031af76857e43702f616854c5 are PRD-003, SPEC-003, ADR-003 and ISSUE-PLAN-003. Paths are the audit's prd, spec, adr and plan references. PRD and SPEC frontmatter say approved and ADR says accepted. Body footers retain pending wording. Plan attribution, definition reviews and named comments cannot authenticate candidate acceptance. Preserve these records and the PRD-local size exception.
+
+All mapped PR/QE, AC, OC and ADR obligations are retained within source scope. Existing priorities remain in the PRD table. No supersession is recorded. The source documents govern details such as full risk rules, execution profiles, event fields and retry classification. Catalogue summaries cannot relax those details.
+
+| Review item | Current disposition | Evidence or decision needed to close |
+|---|---|---|
+| R01 source fidelity · G0 | Keep original-source coverage open | Verify archive digest and members, compare session records clause by clause, record additions, differences and independent review |
+| R02 FR-005 · G3 | Mandatory restrictions prevail. Hold ambiguous settings | Owner-confirmed precedence for defaults, organization, project, profile and activity with conflict examples |
+| R03 FR-009/014 · G3/G6 | CLI first, Observe read-only, Essential candidate distinct from release | Confirm minimum GUI functions. Demonstrate two independent Factory consumers for release |
+| R04 ADR-003.1–3 · G1 | Model OAuth isolation unresolved. No credential-bearing candidate execution | Owner disposition on residual exposure plus qualified isolation, effective identity, revocation and protection evidence |
+| R05 AC-28/29 and QE-4 · G1 | Test legacy behavior under containment. Keep unsafe publication suspended | Record any unavoidable compatibility difference and obtain explicit owner resolution before claiming equivalence |
+| R06 AC-4/5/30 · G1 | Preserve legacy records. Warning mode supplies no new authenticated acceptance | Verify actor, event, digest, scope and stale rejection. Resolve legacy activation conflicts explicitly |
+| R07 AC-27/35 · G1 | SPEC performance overrides brief omission. Enforce ≤120 s on typical diff and 100% blocking of named cases | Define representative diff and fixture inventory, collect manifest timing and protected results. No aggregate compensation |
+| R08 OC-1/2 and #142 · G1 | Include all sinks and cancellation paths, no privileged cache or session saves | Verify containment live and authorize bounded paths or serialized companion before changes |
+| R09 FR-007/013 · G3 | Serialize premium within authorized scope. No automatic improvement initiation | Confirm cross-installation coordination boundary and demonstrate contention and no automatic spending |
+| R10 rights · G2/G4 | Permissive license remains a preference | Review component rights, attribution, redistribution and repository authority |
+| R11 operational scope · G3/G4/G7 | No invented targets or delivery dates | Qualify platforms, agree recovery objectives, benchmark corpus, research tasks and capacity |
+| R12 exceptions · all gates | No waiver for mandatory invariants. Hold unresolved differences | Record authorized scope, reason, expiry and compensating checks for permitted exceptions only. Preserve SPEC change-brief process |
+
+Each unresolved item blocks its affected claim. Independent reconciliation must distinguish missing evidence from a genuine owner choice. Update this register with source revision, disposition, approving authority where required and impacted IDs before changing an obligation.

@@ -1,4 +1,22 @@
-# Engineering Factory — consolidated working baseline
-Status: owner-approved architectural direction, reconciliation incomplete. 221 decisions; no implementation or release authority. Read architecture.md, requirements.json, reconciliation.md, migration.md, assurance.md, continuation.md. The register is a condensed reconstruction from the available session context; not a verified full transcription. Original archive absent. No GitHub writes or implementation performed. This is a review package, not a replacement normative specification.
+# Engineering Factory — working baseline
 
-Draft publication: Markdown snapshot only; JSON archive companions and full source reconciliation pending.
+The owner approved the direction of 221 decisions subject to historical reconciliation. This draft documents proposed requirements and planned verification. G0 remains open. No implementation, acceptance, publication of a product or activation is authorized.
+
+## Reading paths
+
+- Start with [architecture](architecture.md) and [decisions](decisions.md). The register is a condensed reconstruction. [Inventory](decision-obligation-index.md) and [seeds](decision-obligation-index.json) preserve the original assignments.
+- Use [requirements](requirements.json) for the current catalogue and [traceability](traceability.json) for lookups in either direction. Read [reconciliation](reconciliation.md) before resolving differences.
+- Historical views cover [audit](v03-audit-traceability.md), [PRD](prd-003-traceability.md), [SPEC](spec-003-traceability.md) and [ADR](adr-003-reconciliation.md). The [leaf matrix](elims-qualification.json) adds owner criteria, primary and supporting work, dependencies and evidence.
+- Review [assurance](assurance.md), [migration](migration.md), [roadmap](roadmap.md), [checks](verification.md) and [continuation](continuation.md).
+
+## Identifier rules
+
+Keep Sx-nn for decisions and EF-DER-Sx-nn for inventory only. EF-NORM-Sx-nn-01 is the first derived requirement for that decision. Preserve existing EF-domain-number identifiers for cross-cutting or historical controls. Both forms are stable keys in the same catalogue. Never count overlapping controls as independent evidence. V- replaces EF- to name the proposed check. Subsequent splits receive fresh IDs with explicit predecessor links. Never recycle retired IDs.
+
+The [first increment](requirements-increment-01.md) and [governance increment](requirements-increment-02-governance.md) with its [JSON](requirements-increment-02-governance.json) are provenance snapshots. Their next-step notes describe that increment only. All 27 IDs remain resolvable. EF-SEC-001 and EF-GOV-001 retain their initial scope plus the eLIMS scenario. EF-NORM-S3-07-01 overlaps EF-SEC-001, EF-NORM-S3-12-01 overlaps EF-ASR-001 and EF-NORM-S3-17-01 overlaps EF-REC-001. Use the broader EF-domain control when reporting shared coverage and retain the session check for source review. S4-21 and S6-05 test the same Doctor invariant at runtime and installation boundaries.
+
+## Reading the graph
+
+Look up a key in index. Each neighbor links back. DEC → FR → session denotes audit lineage. FR → AC is relevant historical context only. ADR-003.n names numbered ADR decisions. PR/QE → AC is the SPEC assignment. Source → EF → V is proposed coverage. G → EF is the first planned review, including future capabilities whose plans are reviewed early. AC/OC → ISSUE → elims# links work, with roles in the leaf matrix. Dependency edges are directed separately in depends_on. Join by exact key, never by numeric suffix alone.
+
+Example — AC-27 links QE-8, EF-ASR-004 and ISSUE-308. From elims#149 follow ISSUE-308 back to AC-27, then EF-ASR-004 to S4-18, S7-20 and V-ASR-004. Require manifest timing for a typical diff. A matching link does not establish a pass.
