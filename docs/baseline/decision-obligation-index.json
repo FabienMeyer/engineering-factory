@@ -1,0 +1,1996 @@
+{
+  "schema_version": 1,
+  "source": "docs/baseline/decisions.md",
+  "limitations": "Condensed decision register, not original transcripts. Seeds are not atomic requirements or approved acceptance criteria.",
+  "records": [
+    {
+      "id": "EF-DER-S1-01",
+      "source_decision": "S1-01",
+      "source_summary": "Modular multidisciplinary platform",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-02",
+      "source_decision": "S1-02",
+      "source_summary": "Selective standalone capabilities",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-03",
+      "source_decision": "S1-03",
+      "source_summary": "Hybrid modular monorepo and selective extraction",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-04",
+      "source_decision": "S1-04",
+      "source_summary": "Local-first optional remote",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-05",
+      "source_decision": "S1-05",
+      "source_summary": "Open extension contracts with trust controls",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-06",
+      "source_decision": "S1-06",
+      "source_summary": "Declarative version-controlled configuration",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-07",
+      "source_decision": "S1-07",
+      "source_summary": "Standalone Essential Complete profiles",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-08",
+      "source_decision": "S1-08",
+      "source_summary": "Incremental portability",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-09",
+      "source_decision": "S1-09",
+      "source_summary": "Open standards",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-10",
+      "source_decision": "S1-10",
+      "source_summary": "Open-source Factory private consumer data",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S1-11",
+      "source_decision": "S1-11",
+      "source_summary": "Essential first",
+      "domain": "PRD",
+      "label": "Product architecture, profiles and portability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-01",
+      "source_decision": "S2-01",
+      "source_summary": "Governed adaptive lifecycle",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-02",
+      "source_decision": "S2-02",
+      "source_summary": "Hierarchical work decomposition",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-03",
+      "source_decision": "S2-03",
+      "source_summary": "Policy-controlled methodology adaptation",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-04",
+      "source_decision": "S2-04",
+      "source_summary": "Explicit roles",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-05",
+      "source_decision": "S2-05",
+      "source_summary": "Versioned skills",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-06",
+      "source_decision": "S2-06",
+      "source_summary": "Dynamic agent composition",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-07",
+      "source_decision": "S2-07",
+      "source_summary": "Bounded sessions and handovers",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-08",
+      "source_decision": "S2-08",
+      "source_summary": "Declarative manifests",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-09",
+      "source_decision": "S2-09",
+      "source_summary": "Artifact-driven engineering",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-10",
+      "source_decision": "S2-10",
+      "source_summary": "Revision-bound evidence",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-11",
+      "source_decision": "S2-11",
+      "source_summary": "Structured handovers and targeted retrieval",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-12",
+      "source_decision": "S2-12",
+      "source_summary": "Multidisciplinary domain packs software first",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S2-13",
+      "source_decision": "S2-13",
+      "source_summary": "Bidirectional traceability",
+      "domain": "MET",
+      "label": "Methodology and traceability",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-01",
+      "source_decision": "S3-01",
+      "source_summary": "Autonomy independent of authority",
+      "domain": "GOV",
+      "label": "Authorization and policy",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-02",
+      "source_decision": "S3-02",
+      "source_summary": "Hybrid RBAC ABAC scoped authorization",
+      "domain": "GOV",
+      "label": "Authorization and policy",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-03",
+      "source_decision": "S3-03",
+      "source_summary": "Derived risk cannot be lowered by AI",
+      "domain": "GOV",
+      "label": "Authorization and policy",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-04",
+      "source_decision": "S3-04",
+      "source_summary": "Bounded human governance",
+      "domain": "GOV",
+      "label": "Authorization and policy",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-05",
+      "source_decision": "S3-05",
+      "source_summary": "Layered restrictive policy",
+      "domain": "GOV",
+      "label": "Authorization and policy",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-06",
+      "source_decision": "S3-06",
+      "source_summary": "Separate identities",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-07",
+      "source_decision": "S3-07",
+      "source_summary": "Brokered credentials",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-08",
+      "source_decision": "S3-08",
+      "source_summary": "Adaptive qualified isolation",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-09",
+      "source_decision": "S3-09",
+      "source_summary": "Restricted tools and network",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-10",
+      "source_decision": "S3-10",
+      "source_summary": "Living threat model",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-11",
+      "source_decision": "S3-11",
+      "source_summary": "Versioned extension trust",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-12",
+      "source_decision": "S3-12",
+      "source_summary": "Independent assurance",
+      "domain": "ASR",
+      "label": "Independent assurance",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-13",
+      "source_decision": "S3-13",
+      "source_summary": "Trusted publication",
+      "domain": "PUB",
+      "label": "Trusted publication",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-14",
+      "source_decision": "S3-14",
+      "source_summary": "Classified data",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-15",
+      "source_decision": "S3-15",
+      "source_summary": "Retention governance",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-16",
+      "source_decision": "S3-16",
+      "source_summary": "Granular emergency controls",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-17",
+      "source_decision": "S3-17",
+      "source_summary": "Reconciled recovery",
+      "domain": "REC",
+      "label": "Recovery and checkpoints",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-18",
+      "source_decision": "S3-18",
+      "source_summary": "Mandatory invariants",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S3-19",
+      "source_decision": "S3-19",
+      "source_summary": "Structured protected audit",
+      "domain": "SEC",
+      "label": "Trust, identity and information security",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-01",
+      "source_decision": "S4-01",
+      "source_summary": "Modular trusted coordinator",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-02",
+      "source_decision": "S4-02",
+      "source_summary": "Deterministic AI-assisted orchestration",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-03",
+      "source_decision": "S4-03",
+      "source_summary": "Explicit state machines",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-04",
+      "source_decision": "S4-04",
+      "source_summary": "Transactional journal separate artifacts",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-05",
+      "source_decision": "S4-05",
+      "source_summary": "Dependency priority fairness",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-06",
+      "source_decision": "S4-06",
+      "source_summary": "Global sequential premium and project limits",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-07",
+      "source_decision": "S4-07",
+      "source_summary": "Leases heartbeat fencing",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-08",
+      "source_decision": "S4-08",
+      "source_summary": "On-demand and persistent same core",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-09",
+      "source_decision": "S4-09",
+      "source_summary": "Managed workspaces",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-10",
+      "source_decision": "S4-10",
+      "source_summary": "Pluggable isolation one qualified initial backend",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-11",
+      "source_decision": "S4-11",
+      "source_summary": "Declarative pinned environments controlled caches",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-12",
+      "source_decision": "S4-12",
+      "source_summary": "Neutral execution adapters",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-13",
+      "source_decision": "S4-13",
+      "source_summary": "Boundary and operation checkpoints",
+      "domain": "REC",
+      "label": "Recovery and checkpoints",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-14",
+      "source_decision": "S4-14",
+      "source_summary": "Classified continuation restore retry replan",
+      "domain": "REC",
+      "label": "Recovery and checkpoints",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-15",
+      "source_decision": "S4-15",
+      "source_summary": "Git transactional state protected artifacts",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-16",
+      "source_decision": "S4-16",
+      "source_summary": "Structured handovers optional bounded provider continuation",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-17",
+      "source_decision": "S4-17",
+      "source_summary": "Observability",
+      "domain": "OPS",
+      "label": "Operations and metrics",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-18",
+      "source_decision": "S4-18",
+      "source_summary": "Performance obligations",
+      "domain": "OPS",
+      "label": "Operations and metrics",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-19",
+      "source_decision": "S4-19",
+      "source_summary": "Python first",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-20",
+      "source_decision": "S4-20",
+      "source_summary": "SQLite preferred candidate",
+      "domain": "RUN",
+      "label": "Runtime and state",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-21",
+      "source_decision": "S4-21",
+      "source_summary": "Read-only Doctor",
+      "domain": "OPS",
+      "label": "Operations and metrics",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-22",
+      "source_decision": "S4-22",
+      "source_summary": "Deterministic testing",
+      "domain": "ASR",
+      "label": "Independent assurance",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-23",
+      "source_decision": "S4-23",
+      "source_summary": "Passive improvement",
+      "domain": "OPS",
+      "label": "Operations and metrics",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S4-24",
+      "source_decision": "S4-24",
+      "source_summary": "Evidence-based acceptance",
+      "domain": "ASR",
+      "label": "Independent assurance",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-01",
+      "source_decision": "S5-01",
+      "source_summary": "Heterogeneous deterministic local hosted human execution",
+      "domain": "AI",
+      "label": "Execution suitability and budgets",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-02",
+      "source_decision": "S5-02",
+      "source_summary": "Deterministic policy routing",
+      "domain": "AI",
+      "label": "Execution suitability and budgets",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-03",
+      "source_decision": "S5-03",
+      "source_summary": "Versioned qualified profiles",
+      "domain": "AI",
+      "label": "Execution suitability and budgets",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-04",
+      "source_decision": "S5-04",
+      "source_summary": "Local and hosted suitability",
+      "domain": "AI",
+      "label": "Execution suitability and budgets",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-05",
+      "source_decision": "S5-05",
+      "source_summary": "Context Compiler",
+      "domain": "CTX",
+      "label": "Context compilation",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-06",
+      "source_decision": "S5-06",
+      "source_summary": "Completeness-aware minimization",
+      "domain": "CTX",
+      "label": "Context compilation",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-07",
+      "source_decision": "S5-07",
+      "source_summary": "Resources per accepted outcome",
+      "domain": "AI",
+      "label": "Execution suitability and budgets",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-08",
+      "source_decision": "S5-08",
+      "source_summary": "Hierarchical budgets",
+      "domain": "AI",
+      "label": "Execution suitability and budgets",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-09",
+      "source_decision": "S5-09",
+      "source_summary": "Layered document intelligence knowledge retrieval",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-10",
+      "source_decision": "S5-10",
+      "source_summary": "Content-addressed revision-aware extraction",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-11",
+      "source_decision": "S5-11",
+      "source_summary": "Adaptive native parsing selective OCR",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-12",
+      "source_decision": "S5-12",
+      "source_summary": "Structured versioned anchors",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-13",
+      "source_decision": "S5-13",
+      "source_summary": "Hybrid query-aware retrieval",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-14",
+      "source_decision": "S5-14",
+      "source_summary": "Hierarchical expansion",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-15",
+      "source_decision": "S5-15",
+      "source_summary": "Provenance approval validity supersession isolation",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-16",
+      "source_decision": "S5-16",
+      "source_summary": "Lightweight local optional semantic infrastructure",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-17",
+      "source_decision": "S5-17",
+      "source_summary": "Independent Document Intelligence SDK",
+      "domain": "SDK",
+      "label": "Standalone SDK",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-18",
+      "source_decision": "S5-18",
+      "source_summary": "Dedicated repository subject to authorization",
+      "domain": "SDK",
+      "label": "Standalone SDK",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-19",
+      "source_decision": "S5-19",
+      "source_summary": "Lightweight core optional OCR RAG integration",
+      "domain": "SDK",
+      "label": "Standalone SDK",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-20",
+      "source_decision": "S5-20",
+      "source_summary": "Research app shared SDK scientific methodology",
+      "domain": "RES",
+      "label": "Research product",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-21",
+      "source_decision": "S5-21",
+      "source_summary": "Local GUI optional approved external AI",
+      "domain": "RES",
+      "label": "Research product",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-22",
+      "source_decision": "S5-22",
+      "source_summary": "Established tools read-only first",
+      "domain": "RES",
+      "label": "Research product",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-23",
+      "source_decision": "S5-23",
+      "source_summary": "Layered cache identities invalidation",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-24",
+      "source_decision": "S5-24",
+      "source_summary": "Versioned snapshots analysis dependencies",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-25",
+      "source_decision": "S5-25",
+      "source_summary": "Retention and derivative deletion",
+      "domain": "KNW",
+      "label": "Document and knowledge contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-26",
+      "source_decision": "S5-26",
+      "source_summary": "Coordinated independent tracks",
+      "domain": "SDK",
+      "label": "Standalone SDK",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-27",
+      "source_decision": "S5-27",
+      "source_summary": "Capability qualification",
+      "domain": "QUAL",
+      "label": "Capability qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-28",
+      "source_decision": "S5-28",
+      "source_summary": "Structured content anchors coverage critical correctness",
+      "domain": "QUAL",
+      "label": "Capability qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-29",
+      "source_decision": "S5-29",
+      "source_summary": "Independent retrieval coverage revision citation generation evaluation",
+      "domain": "QUAL",
+      "label": "Capability qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-30",
+      "source_decision": "S5-30",
+      "source_summary": "French and English initial",
+      "domain": "QUAL",
+      "label": "Capability qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-31",
+      "source_decision": "S5-31",
+      "source_summary": "Mature replaceable technology comparative mandatory eligibility",
+      "domain": "QUAL",
+      "label": "Capability qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-32",
+      "source_decision": "S5-32",
+      "source_summary": "Deterministic-first replay targeted live",
+      "domain": "QUAL",
+      "label": "Capability qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-33",
+      "source_decision": "S5-33",
+      "source_summary": "Quality latency resources cost per accepted outcome",
+      "domain": "QUAL",
+      "label": "Capability qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S5-34",
+      "source_decision": "S5-34",
+      "source_summary": "Gated independent qualification",
+      "domain": "QUAL",
+      "label": "Capability qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-01",
+      "source_decision": "S6-01",
+      "source_summary": "Portable local-first",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-02",
+      "source_decision": "S6-02",
+      "source_summary": "Composable profiles",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-03",
+      "source_decision": "S6-03",
+      "source_summary": "Governed installation",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-04",
+      "source_decision": "S6-04",
+      "source_summary": "Discovery",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-05",
+      "source_decision": "S6-05",
+      "source_summary": "Read-only Doctor",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-06",
+      "source_decision": "S6-06",
+      "source_summary": "Layered configuration",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-07",
+      "source_decision": "S6-07",
+      "source_summary": "Guided authentication",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-08",
+      "source_decision": "S6-08",
+      "source_summary": "Progressive activation",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-09",
+      "source_decision": "S6-09",
+      "source_summary": "Local responsive web optional desktop",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-10",
+      "source_decision": "S6-10",
+      "source_summary": "Shared versioned CLI GUI contracts",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-11",
+      "source_decision": "S6-11",
+      "source_summary": "Scoped navigation",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-12",
+      "source_decision": "S6-12",
+      "source_summary": "Hierarchy dependencies domain views",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-13",
+      "source_decision": "S6-13",
+      "source_summary": "Federated field ownership sync GitHub first",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-14",
+      "source_decision": "S6-14",
+      "source_summary": "Decision projections with freshness",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-15",
+      "source_decision": "S6-15",
+      "source_summary": "Artifact bidirectional traceability",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-16",
+      "source_decision": "S6-16",
+      "source_summary": "Content-bound approval inbox",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-17",
+      "source_decision": "S6-17",
+      "source_summary": "Typed scoped asynchronous commands",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-18",
+      "source_decision": "S6-18",
+      "source_summary": "Progressive private remote access",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-19",
+      "source_decision": "S6-19",
+      "source_summary": "Event projections reconnect",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-20",
+      "source_decision": "S6-20",
+      "source_summary": "Attention inbox classified deduplicated notifications",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-21",
+      "source_decision": "S6-21",
+      "source_summary": "Continuous deterministic health",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-22",
+      "source_decision": "S6-22",
+      "source_summary": "Observability optional OpenTelemetry",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-23",
+      "source_decision": "S6-23",
+      "source_summary": "Unified budgets reservations",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-24",
+      "source_decision": "S6-24",
+      "source_summary": "Passive analysis human improvement",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-25",
+      "source_decision": "S6-25",
+      "source_summary": "Scoped knowledge administration",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-26",
+      "source_decision": "S6-26",
+      "source_summary": "Cache governance",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-27",
+      "source_decision": "S6-27",
+      "source_summary": "Protective containment governed remediation",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-28",
+      "source_decision": "S6-28",
+      "source_summary": "Pinned governed upgrades",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-29",
+      "source_decision": "S6-29",
+      "source_summary": "Compatibility migrations preserve IDs evidence",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-30",
+      "source_decision": "S6-30",
+      "source_summary": "Consistent classified backups",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-31",
+      "source_decision": "S6-31",
+      "source_summary": "Staged restore and reconciliation",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-32",
+      "source_decision": "S6-32",
+      "source_summary": "Policy maintenance",
+      "domain": "OPS",
+      "label": "Operational administration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-33",
+      "source_decision": "S6-33",
+      "source_summary": "Progressive disclosure not authority",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-34",
+      "source_decision": "S6-34",
+      "source_summary": "Guided resumable onboarding",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-35",
+      "source_decision": "S6-35",
+      "source_summary": "Independent domain apps",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-36",
+      "source_decision": "S6-36",
+      "source_summary": "Accessible responsive desktop tablet",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-37",
+      "source_decision": "S6-37",
+      "source_summary": "Internationalization English technical French research",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-38",
+      "source_decision": "S6-38",
+      "source_summary": "Platform qualification",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-39",
+      "source_decision": "S6-39",
+      "source_summary": "Independent composable packages",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-40",
+      "source_decision": "S6-40",
+      "source_summary": "Strict documentation",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-41",
+      "source_decision": "S6-41",
+      "source_summary": "Mandatory eligibility then comparative scoring",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-42",
+      "source_decision": "S6-42",
+      "source_summary": "Deterministic deployment tests targeted real provider",
+      "domain": "DEP",
+      "label": "Deployment and platform qualification",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-43",
+      "source_decision": "S6-43",
+      "source_summary": "Task-based usability",
+      "domain": "UX",
+      "label": "Control Center and user experience",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-44",
+      "source_decision": "S6-44",
+      "source_summary": "Evidence-gated readiness separate release authority",
+      "domain": "REL",
+      "label": "Readiness and delivery",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S6-45",
+      "source_decision": "S6-45",
+      "source_summary": "Coordinated incremental independent delivery",
+      "domain": "REL",
+      "label": "Readiness and delivery",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-01",
+      "source_decision": "S7-01",
+      "source_summary": "Controlled reconciliation explicit supersession",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-02",
+      "source_decision": "S7-02",
+      "source_summary": "Requirement-by-requirement reconciliation",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-03",
+      "source_decision": "S7-03",
+      "source_summary": "Bidirectional structured traceability",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-04",
+      "source_decision": "S7-04",
+      "source_summary": "Evolutionary preservation refactor",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-05",
+      "source_decision": "S7-05",
+      "source_summary": "Classified evidence independent verification",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-06",
+      "source_decision": "S7-06",
+      "source_summary": "Security-gated migration",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-07",
+      "source_decision": "S7-07",
+      "source_summary": "Explicit conflict register owner resolution",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-08",
+      "source_decision": "S7-08",
+      "source_summary": "Normalized catalogue preserve obligations",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-09",
+      "source_decision": "S7-09",
+      "source_summary": "Product capability scope",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-10",
+      "source_decision": "S7-10",
+      "source_summary": "Multidimensional readiness",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-11",
+      "source_decision": "S7-11",
+      "source_summary": "eLIMS reference until accepted transfer",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-12",
+      "source_decision": "S7-12",
+      "source_summary": "Preserve amend existing leaves",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-13",
+      "source_decision": "S7-13",
+      "source_summary": "Minimum expanded #142 scope owner-local companion",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-14",
+      "source_decision": "S7-14",
+      "source_summary": "Enforced job separation separate model credential qualification",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-15",
+      "source_decision": "S7-15",
+      "source_summary": "GitHub App preferred qualified bot fallback",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-16",
+      "source_decision": "S7-16",
+      "source_summary": "Owner-authorized effective branch protections",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-17",
+      "source_decision": "S7-17",
+      "source_summary": "Existing dependencies serialized leaves",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-18",
+      "source_decision": "S7-18",
+      "source_summary": "Versioned compatible recovery",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-19",
+      "source_decision": "S7-19",
+      "source_summary": "Protected independent evaluators",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-20",
+      "source_decision": "S7-20",
+      "source_summary": "Preserve mandatory thresholds",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-21",
+      "source_decision": "S7-21",
+      "source_summary": "Compatible rollback fail-closed suspension",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-22",
+      "source_decision": "S7-22",
+      "source_summary": "Progressive evidence-gated activation",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-23",
+      "source_decision": "S7-23",
+      "source_summary": "Low-authority first extraction",
+      "domain": "MIG",
+      "label": "Reconciliation and migration",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-24",
+      "source_decision": "S7-24",
+      "source_summary": "Hybrid repository architecture",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-25",
+      "source_decision": "S7-25",
+      "source_summary": "Modular Python monorepo enforceable boundaries",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-26",
+      "source_decision": "S7-26",
+      "source_summary": "Independent SDK repository",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-27",
+      "source_decision": "S7-27",
+      "source_summary": "Independent research lifecycle",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-28",
+      "source_decision": "S7-28",
+      "source_summary": "Capability-owned public contracts",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-29",
+      "source_decision": "S7-29",
+      "source_summary": "Single authoritative implementation",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-30",
+      "source_decision": "S7-30",
+      "source_summary": "Versioned extraction ledger",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-31",
+      "source_decision": "S7-31",
+      "source_summary": "Mandatory eligibility then evidence ranking",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-32",
+      "source_decision": "S7-32",
+      "source_summary": "Independent product contract versioning",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-33",
+      "source_decision": "S7-33",
+      "source_summary": "Immutable pins governed upgrades",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-34",
+      "source_decision": "S7-34",
+      "source_summary": "Federated authoritative docs",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-35",
+      "source_decision": "S7-35",
+      "source_summary": "Permissive preference subject to review",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-36",
+      "source_decision": "S7-36",
+      "source_summary": "Federated backlogs cross-repo traceability",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-37",
+      "source_decision": "S7-37",
+      "source_summary": "Immutable release artifacts authorized publication",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-38",
+      "source_decision": "S7-38",
+      "source_summary": "Justified authorized repository creation",
+      "domain": "INT",
+      "label": "Repository and integration contracts",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-39",
+      "source_decision": "S7-39",
+      "source_summary": "Coordinated development tracks",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-40",
+      "source_decision": "S7-40",
+      "source_summary": "Capability milestones",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-41",
+      "source_decision": "S7-41",
+      "source_summary": "Preserve eLIMS priority",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-42",
+      "source_decision": "S7-42",
+      "source_summary": "Essential vertical slices",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-43",
+      "source_decision": "S7-43",
+      "source_summary": "Independent SDK delivery",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-44",
+      "source_decision": "S7-44",
+      "source_summary": "Progressive consumer expansion",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-45",
+      "source_decision": "S7-45",
+      "source_summary": "Explicit dependencies",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-46",
+      "source_decision": "S7-46",
+      "source_summary": "Bounded increments",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-47",
+      "source_decision": "S7-47",
+      "source_summary": "Eligibility before priority",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-48",
+      "source_decision": "S7-48",
+      "source_summary": "Minimal infrastructure",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-49",
+      "source_decision": "S7-49",
+      "source_summary": "Capacity-based planning",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-50",
+      "source_decision": "S7-50",
+      "source_summary": "Outcome-oriented AI resources",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-51",
+      "source_decision": "S7-51",
+      "source_summary": "Evidence-based progress",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-52",
+      "source_decision": "S7-52",
+      "source_summary": "Living risk register",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-53",
+      "source_decision": "S7-53",
+      "source_summary": "Dependency roadmap",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-54",
+      "source_decision": "S7-54",
+      "source_summary": "Independent releases",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-55",
+      "source_decision": "S7-55",
+      "source_summary": "Bounded implementation authorization",
+      "domain": "PLAN",
+      "label": "Delivery planning",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-56",
+      "source_decision": "S7-56",
+      "source_summary": "Unified acceptance architecture",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-57",
+      "source_decision": "S7-57",
+      "source_summary": "Atomic normalization source mappings",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-58",
+      "source_decision": "S7-58",
+      "source_summary": "Bidirectional many-to-many traceability",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-59",
+      "source_decision": "S7-59",
+      "source_summary": "Scoped acceptance profiles",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-60",
+      "source_decision": "S7-60",
+      "source_summary": "Layered independent verification",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-61",
+      "source_decision": "S7-61",
+      "source_summary": "Dependency-aware evidence validity",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-62",
+      "source_decision": "S7-62",
+      "source_summary": "Explicit verdicts fail closed",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-63",
+      "source_decision": "S7-63",
+      "source_summary": "Noncompensatory security",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-64",
+      "source_decision": "S7-64",
+      "source_summary": "Fault injection reconciliation",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-65",
+      "source_decision": "S7-65",
+      "source_summary": "Activity-specific AI profiles",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-66",
+      "source_decision": "S7-66",
+      "source_summary": "Structured multilingual document qualification",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-67",
+      "source_decision": "S7-67",
+      "source_summary": "Reproducible outcome benchmarks",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-68",
+      "source_decision": "S7-68",
+      "source_summary": "Independent real consumers",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-69",
+      "source_decision": "S7-69",
+      "source_summary": "Representative user tasks",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-70",
+      "source_decision": "S7-70",
+      "source_summary": "Progressive qualification release activation",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-71",
+      "source_decision": "S7-71",
+      "source_summary": "Mandatory blockers transparent coverage",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-72",
+      "source_decision": "S7-72",
+      "source_summary": "Bounded exceptions nonwaivable invariants",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-73",
+      "source_decision": "S7-73",
+      "source_summary": "Integrity-protected release evidence",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-74",
+      "source_decision": "S7-74",
+      "source_summary": "Continuous validity governed requalification",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    },
+    {
+      "id": "EF-DER-S7-75",
+      "source_decision": "S7-75",
+      "source_summary": "Lightweight machine-readable acceptance infrastructure",
+      "domain": "ASR",
+      "label": "Acceptance architecture",
+      "status": "proposed_unassessed",
+      "normalization": "candidate obligation seed; atomic refinement required"
+    }
+  ]
+}
