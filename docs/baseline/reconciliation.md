@@ -20,5 +20,6 @@ All mapped PR/QE, AC, OC and ADR obligations are retained within source scope. E
 | R10 rights · G2/G4 | Permissive license remains a preference | Review component rights, attribution, redistribution and repository authority |
 | R11 operational scope · G3/G4/G7 | No invented targets or delivery dates | Qualify platforms, agree recovery objectives, benchmark corpus, research tasks and capacity |
 | R12 exceptions · all gates | No waiver for mandatory invariants. Hold unresolved differences | Record authorized scope, reason, expiry and compensating checks for permitted exceptions only. Preserve SPEC change-brief process |
+| R13 human acceptance · G1 | Preserve leaf coverage and the planned feature-level gate | Verify authenticated binding of the accepted feature to every applicable leaf and its evidence. See [semantic review](semantic-review.md). Escalate only if authoritative policy leaves the conflict unresolved |
 
 Each unresolved item blocks its affected claim. Independent reconciliation must distinguish missing evidence from a genuine owner choice. Update this register with source revision, disposition, approving authority where required and impacted IDs before changing an obligation.

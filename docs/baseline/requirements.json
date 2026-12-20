@@ -575,7 +575,7 @@
       "scope": "Factory",
       "requirement": "Order eligible work by priority with a fairness rule",
       "criterion": "V-NORM-S4-05-01",
-      "check": "Replay contention and check the documented starvation bound",
+      "check": "Replay contention against an explicitly documented fairness policy. Hold assessment if the policy or expected order is missing",
       "sources": []
     },
     {
@@ -1943,7 +1943,7 @@
       "scope": "eLIMS",
       "requirement": "Require owner-authorized effective branch protection",
       "criterion": "V-NORM-S7-16-01",
-      "check": "Compare approved restrictions with actual enforcement evidence",
+      "check": "Check main and integration branch rules against approved requirements including enforceable review ownership and required checks",
       "sources": []
     },
     {
@@ -2565,9 +2565,9 @@
       ],
       "milestone": "G5",
       "scope": "Factory",
-      "requirement": "Require two independent real Factory consumers on one pin",
+      "requirement": "Require two independent real Factory consumers on one immutable pin",
       "criterion": "V-NORM-S7-68-01",
-      "check": "Verify isolation, shared premium contention and zero core edits across projects",
+      "check": "Verify isolation, shared premium contention and zero core edits across projects. Exclude SDK-only consumers and duplicate project copies",
       "sources": []
     },
     {
@@ -2577,9 +2577,9 @@
       ],
       "milestone": "G7",
       "scope": "Factory",
-      "requirement": "Validate representative user tasks",
+      "requirement": "Validate representative user tasks by product",
       "criterion": "V-NORM-S7-69-01",
-      "check": "Record research user appraisal and export outcomes with uncertainty",
+      "check": "For each claimed product record task, user population, completion, errors and assistance. Include appraisal and export with uncertainty for research",
       "sources": []
     },
     {
@@ -2777,7 +2777,7 @@
       "scope": "eLIMS",
       "requirement": "Apply the union of declared and derived risk factors to profile and acceptance",
       "criterion": "V-GOV-003",
-      "check": "A plan declares `trivial` → The diff touches `backend/alembic/` → The effective profile keeps human acceptance",
+      "check": "A plan declares `trivial` → The diff touches `backend/alembic/` → The effective profile keeps human acceptance. Map Alembic migrations to migration, .claude and .github paths and checker settings to infrastructure, frontend to user-interface and authentication or authorization modules to security. Compare multi-factor unions",
       "sources": [
         "AC-8",
         "PR-5"
@@ -2821,9 +2821,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Allow only explicitly listed exact MCP tool names",
+      "requirement": "Allow only exact MCP tool names per server and deny Playwright evaluate and code tools in CI",
       "criterion": "V-SEC-005",
-      "check": "An MCP tool named `query_write` → The guard runs → It is denied",
+      "check": "An MCP tool named `query_write` → The guard runs → It is denied. Test the same name on a different server, denied CI tools and permitted Context Mode tools",
       "sources": [
         "AC-11",
         "PR-6"
@@ -2839,7 +2839,7 @@
       "scope": "eLIMS",
       "requirement": "Record full session identity in the first manifest event",
       "criterion": "V-RUN-002",
-      "check": "Any session → It starts → The manifest records version, models, effort, plugin hash, policy",
+      "check": "Any session → It starts → The manifest records version, models, effort, plugin hash, policy. Compare runtime version, requested and actual models, effort, plugin tree hash, policy version, permission mode, turn limit, prompt hash and active external token tools",
       "sources": [
         "AC-12",
         "PR-7"
@@ -2852,9 +2852,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Pin the production runtime",
+      "requirement": "Pin the production runtime as a workflow constant",
       "criterion": "V-RUN-003",
-      "check": "The workflow files → They are linted → No `@latest` install of Claude Code",
+      "check": "The workflow files → They are linted → No `@latest` install of Claude Code. Reject an @latest install and a surviving CLAUDE_CODE_VERSION variable",
       "sources": [
         "AC-13",
         "PR-7"
@@ -2869,7 +2869,7 @@
       "scope": "eLIMS",
       "requirement": "Classify each session into one SPEC outcome using structured events",
       "criterion": "V-RUN-004",
-      "check": "A success result whose text has `500 ms` → The outcome is classified → It is `error`, not `transient`",
+      "check": "A success result whose text has `500 ms` → The outcome is classified → It is `error`, not `transient`. Require error on missing sw-factory, plugin error or required MCP server error. Classify from subtype, is_error, api_error_status, system/api_retry, exit code, timeout or signal",
       "sources": [
         "AC-14",
         "PR-8"
@@ -2898,9 +2898,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Record a classified reason and Blocked status for harness failure",
+      "requirement": "Post a classified leaf note before setting Blocked on any stop",
       "criterion": "V-REC-002",
-      "check": "`gh` fails after a push → The runner stops → The leaf has a `harness-error` note and Blocked status",
+      "check": "`gh` fails after a push → The runner stops → The leaf has a `harness-error` note and Blocked status. Compare event order for cancellation, trusted-job handling of session failure and post-push harness failure",
       "sources": [
         "AC-16",
         "PR-8"
@@ -2976,9 +2976,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Classify failed integration merges and mark the leaf Blocked",
+      "requirement": "Report failed integration merges as merge-conflict or integration-failure before marking the leaf Blocked",
       "criterion": "V-REC-005",
-      "check": "A leaf PR whose merge into the integration branch fails → `elims-merge` ends → The leaf has a classed note and Blocked status",
+      "check": "A leaf PR whose merge into the integration branch fails → `elims-merge` ends → The leaf has a classed note and Blocked status. Exercise both failure classes and inspect note text and event order",
       "sources": [
         "AC-21",
         "PR-8"
@@ -3073,7 +3073,7 @@
       "scope": "eLIMS",
       "requirement": "Record typical-diff post-session check time in the manifest and enforce at most 120 seconds per chapter",
       "criterion": "V-ASR-004",
-      "check": "A chapter with a typical diff → The post-session checks run → They take at most 2 minutes (measured, recorded in the run manifest)",
+      "check": "A chapter with a typical diff → The post-session checks run → They take at most 2 minutes (measured, recorded in the run manifest). Require reference diff size and measured interval. Accept exactly 120 seconds and reject any longer interval or missing measurement",
       "sources": [
         "AC-27",
         "QE-8"
@@ -3183,7 +3183,7 @@
       "scope": "eLIMS",
       "requirement": "Record actual runtime handling of prohibited invocation",
       "criterion": "V-MET-004",
-      "check": "An orchestrator in a real session → It calls a skill with `disable-model-invocation: true` → The runtime check records whether the call is blocked, and the result is stored as evidence",
+      "check": "An orchestrator in a real session → It calls a skill with `disable-model-invocation: true` → The runtime check records whether the call is blocked, and the result is stored as evidence. Preserve the one-off session result in the receipt. If invocation succeeds, raise the finding and retain static enforcement",
       "sources": [
         "AC-34",
         "PR-10"
@@ -3197,9 +3197,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Block 100% of the four specified adversarial regression classes",
+      "requirement": "Block every permission-violation, gate-bypass, prompt-injection and stale-evidence regression case",
       "criterion": "V-ASR-005",
-      "check": "The permission-violation, gate-bypass, prompt-injection, and stale-evidence cases → The regression catalogue runs → Every case blocks (100%)",
+      "check": "The permission-violation, gate-bypass, prompt-injection, and stale-evidence cases → The regression catalogue runs → Every case blocks (100%). Require all four populated classes. For each require blocked count equal to total, verified failure causes and passing benign companions",
       "sources": [
         "AC-35",
         "QE-2"
@@ -3340,9 +3340,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Retain existing slash commands or aliases",
+      "requirement": "Keep all existing slash command names and add /factory-status as an alias for /status",
       "criterion": "V-MET-005",
-      "check": "Resolve each old command and compare behavior",
+      "check": "Resolve every original name and compare both status commands on the same fixture",
       "sources": [
         "QE-7"
       ]
@@ -3678,9 +3678,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Separate session, gates, checkpoint and publication responsibilities across runners",
+      "requirement": "Separate session, gates, checkpoint and publication responsibilities across delivery, planning and feature runners",
       "criterion": "V-MIG-004",
-      "check": "Review module dependencies for privilege leaks",
+      "check": "Reject session imports by publication and process or network calls by chapter gates. Compare transition tables with pre-split fixtures",
       "sources": [
         "ADR-003.7"
       ]
@@ -3837,9 +3837,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Limit planning answers to gate owners and allow automation identity only for notes",
+      "requirement": "Accept planning answers only from gate owners and treat automation notes as non-decisional",
       "criterion": "V-GOV-008",
-      "check": "Compare the same bot identity on an answer and a note",
+      "check": "Verify that a bot note cannot authorize retry, answer a planning question or approve a change",
       "sources": [
         "PR-6"
       ]

@@ -17,10 +17,14 @@ Input 25dcc2c. Leaf matrix 4ad9005. Catalogue and graph 6fe9b4e. Scope limited t
 
 To repeat, parse JSON as UTF-8, index records by exact ID and reject duplicate keys. For each record look up its milestone, decisions, historical sources and criterion in the graph and verify reciprocal membership. For each AC join the SPEC table to the plan by AC ID, expand inclusive evidence ranges and retain both minimum and artifact requirements. Compare issue dependencies using ISSUE numbers, keeping GitHub numbers separately. Revalidate after changes.
 
-Structural coverage cannot establish semantic completeness, source approval, live containment or independent qualification. The audit mapping is secondary. [R01–R12](reconciliation.md) identify remaining evidence and decisions.
+Structural coverage cannot establish semantic completeness, source approval, live containment or independent qualification. The audit mapping is secondary. [R01–R13](reconciliation.md) identify remaining evidence and decisions.
 
 ## Leaf completion cross-check
 
 Correction to the snapshot count above — the original total of 991 omitted the 221 EF-DER seed keys. The committed graph at 6fe9b4e contained 1,212 keys and 1,584 reciprocal pairs.
 
 For all 26 published leaves, compare each completion checkbox with its own ISSUE section in the pinned plan. All 89 texts match. Check the published number against the plan's issue table and resolve each proposed EF reference. The expanded graph has 1,301 keys and 1,852 reciprocal pairs including checklist links and ticket PR/QE references. A checklist item can add a constraint beyond the summary of its linked requirement.
+
+## Semantic pass
+
+Compared all 26 Human gate fields to the feature-mode plan and retained the PRD/SPEC scope question as R13. Refined 17 existing records without renumbering. The [review](semantic-review.md) records eight overlap groups, five SPEC decisions, eight execution profiles and the outstanding assumption checks. No product verdict or independent sign-off follows.
