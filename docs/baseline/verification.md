@@ -28,3 +28,23 @@ For all 26 published leaves, compare each completion checkbox with its own ISSUE
 ## Semantic pass
 
 Compared all 26 Human gate fields to the feature-mode plan and retained the PRD/SPEC scope question as R13. Refined 17 existing records without renumbering. The [review](semantic-review.md) records eight overlap groups, five SPEC decisions, eight execution profiles and the outstanding assumption checks. No product verdict or independent sign-off follows.
+
+## Evidence contracts and feature acceptance
+
+Static inspection of policy 1.8.0 resolves R13 gate placement. The critical package retains one human gate at the feature PR. Exact revision coverage remains unassessed. See [policy findings](semantic-review.md).
+
+Re-read the published bodies of eLIMS #142–167. Compare each Evidence contract bullet in order with the matching ISSUE section in pinned ISSUE-PLAN-003, trimming list markers and outer whitespace. All 224 entries across 26 contracts matched. These entries include exclusions and shared obligations. They are not 224 independent tests.
+
+For each of 35 ACs, compare SPEC minimum category names with the primary leaf's contract, including embedded category labels under leaf-specific evidence. Handle human acceptance once at feature level. Two primary contracts lack an explicit label for a minimum category. This is a text comparison. An absent label does not prove missing evidence and a matching label does not establish sufficiency.
+
+| Criterion | Finding | Review disposition |
+|---|---|---|
+| AC-3 · ISSUE-302 · #143 | The test PR is labeled operational. SPEC additionally requires system validation. | Retain both. Require a system record demonstrating trusted base execution and a workflow log from the test leaf. Reuse one run only if both boundaries and the exact candidate are demonstrated. |
+| AC-26 · ISSUE-325 · #166 | Documentation checks and cited PR data are explicit. SPEC requires regression tests for all ACs. | Retain regression evidence at package level linked to the assessed revision alongside the cost and quality review. A documentation build alone cannot satisfy regression coverage. |
+
+Additional checks against the plan summary:
+
+- ISSUE-314 requires system validation of a forced failure despite omission from the summary's system list. Preserve AC-16 focused and system evidence.
+- ISSUE-307 requires operational validation of the automation identity despite omission from the summary's operational list.
+- The summary calls for the plugin suite on every leaf. ISSUE-325 and ISSUE-326 list documentation checks without a regression entry. Retain the plan obligation and record per-leaf results. Package evidence cannot silently waive a leaf obligation.
+- AC-2 needs the mapped system and security artifact as well as the operational minimum. No checklist or summary replaces the full SPEC evidence contract.

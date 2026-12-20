@@ -52,6 +52,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a dry run with a planted fake PAT; no output contains it. Security review: public artifacts.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -128,6 +139,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Operational validation: a test pull request that changes `flow.py` and `status.py`; the workflow logs show the base copies.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -187,6 +209,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Regression tests: the full plugin suite and `workflow_evals.py`. No other evidence type is new.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -268,6 +301,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a workflow run with the stub session on a test leaf. Security review: credential exposure.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -325,6 +369,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a planning dry run and a feature dry run with a stub session.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -389,6 +444,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Rollback validation: flag on and flag off.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -450,6 +516,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Operational validation: a workflow run under the identity on a test leaf. System validation: Wave A system validation.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -520,6 +597,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Performance validation: pytest timing and a workflow run (AC-27).",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -563,6 +651,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -599,6 +698,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -650,6 +760,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -696,6 +817,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a dry run that shows the identity event. Operational validation: workflow lint on GitHub.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -751,6 +883,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -796,6 +939,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a forced `gh` failure in a dry run.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -849,6 +1003,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a stop and a resume on a test repository.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -897,6 +1062,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -941,6 +1117,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -986,6 +1173,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a Chapter 6 dry run (AC-22).",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -1022,6 +1220,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: one real session run, once, with a small token use.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -1059,6 +1268,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -1086,6 +1306,17 @@
             "AC-24"
           ]
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -1131,6 +1362,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Operational validation: a test pull request with a forced conflict.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -1182,6 +1424,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -1230,6 +1483,17 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Rollback validation: flag off and revert on a test branch.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
       ]
     },
     {
@@ -1257,6 +1521,12 @@
             "AC-26"
           ]
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the strict MkDocs build and link checks.",
+        "Documentation review: the pages named below.",
+        "Leaf-specific evidence: Review of the pull request (AC-26).",
+        "Not required: system, security, rollback, browser, migration, performance, operational, and hardware validation. The package keeps human acceptance of the feature."
       ]
     },
     {
@@ -1303,6 +1573,12 @@
           ],
           "criteria": []
         }
+      ],
+      "evidence_contract": [
+        "Focused tests: the strict MkDocs build and link checks.",
+        "Documentation review: the pages named below.",
+        "Leaf-specific evidence: Documentation review and a strict MkDocs build.",
+        "Not required: system, security, rollback, browser, migration, performance, operational, and hardware validation. The package keeps human acceptance of the feature."
       ]
     }
   ],
@@ -1327,7 +1603,8 @@
           "GitHub Actions run with a stub session",
           "Workflow log and receipt"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-2",
@@ -1349,7 +1626,8 @@
           "GitHub Actions run with a stub session",
           "Workflow log and receipt"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-3",
@@ -1372,6 +1650,9 @@
           "GitHub Actions on a test leaf",
           "Workflow log"
         ]
+      ],
+      "minimum_without_primary_label": [
+        "System validation"
       ]
     },
     {
@@ -1392,7 +1673,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-5",
@@ -1411,7 +1693,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-6",
@@ -1432,7 +1715,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-7",
@@ -1451,7 +1735,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-8",
@@ -1470,7 +1755,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-9",
@@ -1489,7 +1775,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-10",
@@ -1508,7 +1795,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-11",
@@ -1527,7 +1815,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-12",
@@ -1545,7 +1834,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-13",
@@ -1563,7 +1853,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-14",
@@ -1583,7 +1874,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-15",
@@ -1603,7 +1895,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-16",
@@ -1624,7 +1917,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-17",
@@ -1646,7 +1940,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-18",
@@ -1666,7 +1961,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-19",
@@ -1684,7 +1980,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-20",
@@ -1702,7 +1999,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-21",
@@ -1720,7 +2018,8 @@
           "GitHub Actions on a test leaf",
           "Workflow log"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-22",
@@ -1738,7 +2037,8 @@
           "Chapter 6 dry run",
           "Session log"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-23",
@@ -1756,7 +2056,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-24",
@@ -1774,7 +2075,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-25",
@@ -1792,7 +2094,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-26",
@@ -1809,6 +2112,9 @@
           "Pull request of the change",
           "Cited data"
         ]
+      ],
+      "minimum_without_primary_label": [
+        "Regression tests"
       ]
     },
     {
@@ -1827,7 +2133,8 @@
           "pytest timing and a workflow run",
           "Manifest timing record"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-28",
@@ -1845,7 +2152,8 @@
           "Flag-off test run; revert on a test branch",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-29",
@@ -1863,7 +2171,8 @@
           "Flag-off test run; revert on a test branch",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-30",
@@ -1884,7 +2193,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-31",
@@ -1903,7 +2213,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-32",
@@ -1922,7 +2233,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-33",
@@ -1940,7 +2252,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-34",
@@ -1958,7 +2271,8 @@
           "Real session run",
           "Session log"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "AC-35",
@@ -1976,7 +2290,8 @@
           "pytest",
           "Test report"
         ]
-      ]
+      ],
+      "minimum_without_primary_label": []
     },
     {
       "id": "OC-1",
@@ -2005,5 +2320,13 @@
       ]
     }
   ],
-  "completion_policy": "CC IDs identify pinned plan checklist entries. All are unassessed. Requirements are proposed relevance links. Criteria lists explicit AC/OC mentions only. See semantic-review.md for inherited constraints."
+  "completion_policy": "CC IDs identify pinned plan checklist entries. All are unassessed. Requirements are proposed relevance links. Criteria lists explicit AC/OC mentions only. See semantic-review.md for inherited constraints.",
+  "feature_gate": {
+    "plan": "ISSUE-PLAN-003",
+    "policy_version": "1.8.0",
+    "delivery_mode": "feature",
+    "workflow_profile": "critical",
+    "human_acceptance": "Once on the feature pull request. Bind to the final candidate and verify all leaf evidence.",
+    "status": "unassessed"
+  }
 }
