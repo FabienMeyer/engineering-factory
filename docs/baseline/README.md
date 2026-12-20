@@ -20,3 +20,7 @@ The [first increment](requirements-increment-01.md) and [governance increment](r
 Look up a key in index. Each neighbor links back. DEC → FR → session denotes audit lineage. FR → AC is relevant historical context only. ADR-003.n names numbered ADR decisions. PR/QE → AC is the SPEC assignment. Source → EF → V is proposed coverage. G → EF is the first planned review, including future capabilities whose plans are reviewed early. AC/OC → ISSUE → elims# links work, with roles in the leaf matrix. Dependency edges are directed separately in depends_on. Join by exact key, never by numeric suffix alone.
 
 Example — AC-27 links QE-8, EF-ASR-004 and ISSUE-308. From elims#149 follow ISSUE-308 back to AC-27, then EF-ASR-004 to S4-18, S7-20 and V-ASR-004. Require manifest timing for a typical diff. A matching link does not establish a pass.
+
+## Leaf completion checks
+
+Use CC-301-01 through the per-leaf entries in [the matrix](elims-qualification.json). The middle number identifies the pinned ISSUE, the last identifies its original checkbox position. Keep IDs stable on reorder. Each CC links to the ISSUE, relevant EF records and any explicitly mentioned AC/OC. The ticket's product_sources are direct PR/QE references. For example, ISSUE-303 has no primary AC but CC-303-02 still prohibits the publication module importing the session module. Apply the entire checklist even where criteria is empty.

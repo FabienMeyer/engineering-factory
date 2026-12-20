@@ -1,5 +1,7 @@
 # Documentation verification — PR #2
 
+## Original catalogue snapshot
+
 Input 25dcc2c. Leaf matrix 4ad9005. Catalogue and graph 6fe9b4e. Scope limited to docs/baseline on the PR branch. Checks below concern documentation only. No product tests, workflow runs, merge or deployment requested.
 
 | Check | Observed result |
@@ -8,7 +10,7 @@ Input 25dcc2c. Leaf matrix 4ad9005. Catalogue and graph 6fe9b4e. Scope limited t
 | Compare PRD ID, obligation and priority/threshold and SPEC AC ID, parent, Given, When and outcome against pinned tables | 21 PR/QE rows and 35 AC rows matched in order |
 | Resolve all PRD and SPEC EF references and all seed/decision pairs | 221 seeds mapped. All referenced EF IDs resolve |
 | Check distinct EF and V keys, nonempty requirement and check text, source, milestone and criterion links | 306 requirements and 306 planned checks. All unassessed |
-| Traverse every neighbor and require the reverse edge | 991 keys, 1,584 unique undirected links, no missing reverse |
+| Traverse every neighbor and require the reverse edge | 1,212 keys, 1,584 unique undirected links, no missing reverse |
 | Compare published eLIMS Dependencies fields with pinned plan | 26 of 26 matched. Every predecessor appears earlier in plan order. Two roots, serialized #142 first |
 | Check one primary leaf and an evidence mapping per AC/OC | 35 AC and 2 OC covered. AC-34 still requires a real session |
 | Compare governance increment requirement text by ID | 19 of 19 preserved |
@@ -16,3 +18,9 @@ Input 25dcc2c. Leaf matrix 4ad9005. Catalogue and graph 6fe9b4e. Scope limited t
 To repeat, parse JSON as UTF-8, index records by exact ID and reject duplicate keys. For each record look up its milestone, decisions, historical sources and criterion in the graph and verify reciprocal membership. For each AC join the SPEC table to the plan by AC ID, expand inclusive evidence ranges and retain both minimum and artifact requirements. Compare issue dependencies using ISSUE numbers, keeping GitHub numbers separately. Revalidate after changes.
 
 Structural coverage cannot establish semantic completeness, source approval, live containment or independent qualification. The audit mapping is secondary. [R01–R12](reconciliation.md) identify remaining evidence and decisions.
+
+## Leaf completion cross-check
+
+Correction to the snapshot count above — the original total of 991 omitted the 221 EF-DER seed keys. The committed graph at 6fe9b4e contained 1,212 keys and 1,584 reciprocal pairs.
+
+For all 26 published leaves, compare each completion checkbox with its own ISSUE section in the pinned plan. All 89 texts match. Check the published number against the plan's issue table and resolve each proposed EF reference. The expanded graph has 1,301 keys and 1,852 reciprocal pairs including checklist links and ticket PR/QE references. A checklist item can add a constraint beyond the summary of its linked requirement.
