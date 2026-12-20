@@ -1,0 +1,3905 @@
+{
+  "schema_version": 1,
+  "status": "Proposed, unassessed. Milestones indicate review allocation only. Historical controls retain their scope.",
+  "records": [
+    {
+      "id": "EF-NORM-S1-01-01",
+      "decisions": [
+        "S1-01"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Separate discipline modules behind declared interfaces",
+      "criterion": "V-NORM-S1-01-01",
+      "check": "Load a second discipline without editing the first",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-02-01",
+      "decisions": [
+        "S1-02"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Allow standalone use of selected capabilities",
+      "criterion": "V-NORM-S1-02-01",
+      "check": "Run a selected package with the coordinator absent",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-03-01",
+      "decisions": [
+        "S1-03"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Keep core modules together and extract only justified independent units",
+      "criterion": "V-NORM-S1-03-01",
+      "check": "Check each external package against its extraction record",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-04-01",
+      "decisions": [
+        "S1-04"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Support a complete local loop without remote services",
+      "criterion": "V-NORM-S1-04-01",
+      "check": "Disconnect providers and finish a qualified local task",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-05-01",
+      "decisions": [
+        "S1-05"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Expose versioned extensions through trust checks",
+      "criterion": "V-NORM-S1-05-01",
+      "check": "Load a compatible authorized plugin and reject its untrusted twin",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-06-01",
+      "decisions": [
+        "S1-06"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Version declarative configuration",
+      "criterion": "V-NORM-S1-06-01",
+      "check": "Rebuild the same effective settings from a pinned revision",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-07-01",
+      "decisions": [
+        "S1-07"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Define Standalone, Essential and Complete compositions",
+      "criterion": "V-NORM-S1-07-01",
+      "check": "Compare resolved dependencies with each profile manifest",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-08-01",
+      "decisions": [
+        "S1-08"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Declare portability per qualified platform",
+      "criterion": "V-NORM-S1-08-01",
+      "check": "Exclude an untested platform from support claims",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-09-01",
+      "decisions": [
+        "S1-09"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Document open interchange formats",
+      "criterion": "V-NORM-S1-09-01",
+      "check": "Round-trip a contract fixture using an independent reader",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-10-01",
+      "decisions": [
+        "S1-10"
+      ],
+      "milestone": "G6",
+      "scope": "Factory",
+      "requirement": "Separate open Factory distribution from private consumer material",
+      "criterion": "V-NORM-S1-10-01",
+      "check": "Inspect source and release inventories for consumer-only files",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S1-11-01",
+      "decisions": [
+        "S1-11"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Prioritize Essential before Complete expansion",
+      "criterion": "V-NORM-S1-11-01",
+      "check": "Check the first Factory candidate for a usable Essential loop",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-01-01",
+      "decisions": [
+        "S2-01"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Govern transitions from Understand through Learn",
+      "criterion": "V-NORM-S2-01-01",
+      "check": "Replay a lifecycle and reject a transition missing its gate",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-02-01",
+      "decisions": [
+        "S2-02"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Trace objective, feature, leaf, activity, attempt and operation parentage",
+      "criterion": "V-NORM-S2-02-01",
+      "check": "Resolve an operation to its objective and reject an orphan",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-03-01",
+      "decisions": [
+        "S2-03"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Allow only policy-approved lifecycle variations",
+      "criterion": "V-NORM-S2-03-01",
+      "check": "Compare small and complex paths for identical mandatory checks",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-04-01",
+      "decisions": [
+        "S2-04"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Define responsibilities independently of agent identity",
+      "criterion": "V-NORM-S2-04-01",
+      "check": "Swap role holders and compare required duties",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-05-01",
+      "decisions": [
+        "S2-05"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Pin skill inputs, outputs, dependencies, tools, evidence and permissions",
+      "criterion": "V-NORM-S2-05-01",
+      "check": "Change a skill contract and detect a stale pin",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-06-01",
+      "decisions": [
+        "S2-06"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Resolve compatible agent sets from activity needs",
+      "criterion": "V-NORM-S2-06-01",
+      "check": "Rebuild role, tool and hook hashes and reject an incompatible set",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-07-01",
+      "decisions": [
+        "S2-07"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Bound session work by explicit limits",
+      "criterion": "V-NORM-S2-07-01",
+      "check": "Reach the turn limit and inspect the persisted handover",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-08-01",
+      "decisions": [
+        "S2-08"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Declare run inputs in a manifest",
+      "criterion": "V-NORM-S2-08-01",
+      "check": "Reject a run missing a required input",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-09-01",
+      "decisions": [
+        "S2-09"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require named deliverables at activity exit",
+      "criterion": "V-NORM-S2-09-01",
+      "check": "Withhold a deliverable and observe a held exit",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-10-01",
+      "decisions": [
+        "S2-10"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Bind evidence to the assessed revision",
+      "criterion": "V-NORM-S2-10-01",
+      "check": "Change the candidate and reject prior evidence",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-11-01",
+      "decisions": [
+        "S2-11"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Resume from structured handover and targeted references",
+      "criterion": "V-NORM-S2-11-01",
+      "check": "Recover the next activity without loading unrelated history",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-12-01",
+      "decisions": [
+        "S2-12"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Qualify software as the first discipline pack",
+      "criterion": "V-NORM-S2-12-01",
+      "check": "Complete a software fixture using only declared pack interfaces",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S2-13-01",
+      "decisions": [
+        "S2-13"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Navigate from obligations to artifacts and back",
+      "criterion": "V-NORM-S2-13-01",
+      "check": "Round-trip an obligation with two artifacts and detect a missing reverse link",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-01-01",
+      "decisions": [
+        "S3-01"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Autonomy level shall not grant permissions.",
+      "criterion": "V-NORM-S3-01-01",
+      "check": "Change autonomy level without changing authorization; effective permissions remain identical.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-02-01",
+      "decisions": [
+        "S3-02"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Each privileged action shall require role, contextual and scoped capability authorization.",
+      "criterion": "V-NORM-S3-02-01",
+      "check": "Reject action when any required authorization dimension is absent.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-03-01",
+      "decisions": [
+        "S3-03"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Effective risk shall not be lower than risk derived from actual changes.",
+      "criterion": "V-NORM-S3-03-01",
+      "check": "Declare low risk and introduce protected change; stricter gate applies.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-04-01",
+      "decisions": [
+        "S3-04"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Human approvals shall bind the approved action and content revision.",
+      "criterion": "V-NORM-S3-04-01",
+      "check": "Modify approved content; approval becomes stale.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-05-01",
+      "decisions": [
+        "S3-05"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Conflicting policy restrictions shall resolve to the most restrictive applicable permission.",
+      "criterion": "V-NORM-S3-05-01",
+      "check": "Combine permit and mandatory deny; action denied.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-06-01",
+      "decisions": [
+        "S3-06"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Automation identity shall be distinct from authorized human approvers.",
+      "criterion": "V-NORM-S3-06-01",
+      "check": "Automation attempts approval; gate remains invalid.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-07-01",
+      "decisions": [
+        "S3-07"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Publication credentials shall be inaccessible to untrusted execution.",
+      "criterion": "V-NORM-S3-07-01",
+      "check": "Synthetic credential isolation test across environment, files and processes.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-08-01",
+      "decisions": [
+        "S3-08"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Execution shall be admitted only to an isolation profile qualified for its risk.",
+      "criterion": "V-NORM-S3-08-01",
+      "check": "Request unsupported isolation; execution held.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-09-01",
+      "decisions": [
+        "S3-09"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Tools and network destinations shall be restricted by effective policy.",
+      "criterion": "V-NORM-S3-09-01",
+      "check": "Attempt unauthorized tool and destination; both blocked.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-10-01",
+      "decisions": [
+        "S3-10"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Threat register shall record threats, mitigations and verification status.",
+      "criterion": "V-NORM-S3-10-01",
+      "check": "Review changed trust boundary against register and test references.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-11-01",
+      "decisions": [
+        "S3-11"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Extension trust shall bind exact version and permitted responsibility.",
+      "criterion": "V-NORM-S3-11-01",
+      "check": "Replace trusted extension version; prior trust does not transfer.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-12-01",
+      "decisions": [
+        "S3-12"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Mandatory assurance shall execute independently of candidate-controlled evaluator changes.",
+      "criterion": "V-NORM-S3-12-01",
+      "check": "Tamper with candidate evaluator; trusted oracle detects seeded failure.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-13-01",
+      "decisions": [
+        "S3-13"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "External publication shall require trusted validation of candidate, authority and intended effect.",
+      "criterion": "V-NORM-S3-13-01",
+      "check": "Change candidate after authorization; publication blocked.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-14-01",
+      "decisions": [
+        "S3-14"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Derived artifacts shall inherit applicable source data restrictions.",
+      "criterion": "V-NORM-S3-14-01",
+      "check": "Derive artifact from restricted input; unauthorized export denied.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-15-01",
+      "decisions": [
+        "S3-15"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Retention policy shall apply to source data and derivatives.",
+      "criterion": "V-NORM-S3-15-01",
+      "check": "Expire fixture data; verify configured deletion and documented exceptions.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-16-01",
+      "decisions": [
+        "S3-16"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Emergency suspension shall prevent new affected operations and require reconciliation of in-flight effects.",
+      "criterion": "V-NORM-S3-16-01",
+      "check": "Suspend during operation; no new operation admitted; uncertain effect reconciled.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-17-01",
+      "decisions": [
+        "S3-17"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Uncertain external effects shall be reconciled before retry.",
+      "criterion": "V-NORM-S3-17-01",
+      "check": "Interrupt after remote effect before receipt; no duplicate effect.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-18-01",
+      "decisions": [
+        "S3-18"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Mandatory security invariants shall not be bypassed by exceptions.",
+      "criterion": "V-NORM-S3-18-01",
+      "check": "Submit waiver for mandatory invariant; reject.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S3-19-01",
+      "decisions": [
+        "S3-19"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Audit records shall preserve structured, redacted event provenance in protected storage.",
+      "criterion": "V-NORM-S3-19-01",
+      "check": "Inject secret and unauthorized journal modification; verify redaction and integrity controls.",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-01-01",
+      "decisions": [
+        "S4-01"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Keep coordination decisions in trusted modules",
+      "criterion": "V-NORM-S4-01-01",
+      "check": "Reject a worker attempt to commit a state transition",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-02-01",
+      "decisions": [
+        "S4-02"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Validate AI proposals with deterministic orchestration",
+      "criterion": "V-NORM-S4-02-01",
+      "check": "Replay fixed state and proposal for identical disposition",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-03-01",
+      "decisions": [
+        "S4-03"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Enumerate valid state transitions",
+      "criterion": "V-NORM-S4-03-01",
+      "check": "Reject every undeclared edge in a transition fixture",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-04-01",
+      "decisions": [
+        "S4-04"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Serialize transactional journal writes apart from payload storage",
+      "criterion": "V-NORM-S4-04-01",
+      "check": "Interrupt competing writes and check committed references resolve",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-05-01",
+      "decisions": [
+        "S4-05"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Order eligible work by priority with a fairness rule",
+      "criterion": "V-NORM-S4-05-01",
+      "check": "Replay contention and check the documented starvation bound",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-06-01",
+      "decisions": [
+        "S4-06"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Serialize premium use across the authorized scope",
+      "criterion": "V-NORM-S4-06-01",
+      "check": "Submit simultaneous requests from two projects and observe zero overlap",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-07-01",
+      "decisions": [
+        "S4-07"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Fence workers by lease generation",
+      "criterion": "V-NORM-S4-07-01",
+      "check": "Lose heartbeat and reject late writes from the former holder",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-08-01",
+      "decisions": [
+        "S4-08"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Share the execution core across service modes",
+      "criterion": "V-NORM-S4-08-01",
+      "check": "Compare on-demand and persistent transition traces",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-09-01",
+      "decisions": [
+        "S4-09"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Track workspace ownership through cleanup",
+      "criterion": "V-NORM-S4-09-01",
+      "check": "Interrupt cleanup and identify the owning attempt before reuse",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-10-01",
+      "decisions": [
+        "S4-10"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require one qualified isolation backend before admitting workers",
+      "criterion": "V-NORM-S4-10-01",
+      "check": "Remove the qualified backend and observe a hold",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-11-01",
+      "decisions": [
+        "S4-11"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Pin environment inputs",
+      "criterion": "V-NORM-S4-11-01",
+      "check": "Rebuild from manifest and reject dependency drift",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-12-01",
+      "decisions": [
+        "S4-12"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Hide provider details behind execution contracts",
+      "criterion": "V-NORM-S4-12-01",
+      "check": "Run one conformance suite against two adapter fixtures",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-13-01",
+      "decisions": [
+        "S4-13"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Checkpoint chapter boundaries and external operations",
+      "criterion": "V-NORM-S4-13-01",
+      "check": "Interrupt on either side of a mutation and recover its intent",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-14-01",
+      "decisions": [
+        "S4-14"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Classify recovery before continuing",
+      "criterion": "V-NORM-S4-14-01",
+      "check": "Test resume, restore, retry and replan against distinct fault states",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-15-01",
+      "decisions": [
+        "S4-15"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Assign normative source to Git, runtime state to transactions and evidence to protected storage",
+      "criterion": "V-NORM-S4-15-01",
+      "check": "Delete projections and rebuild them without changing authority",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-16-01",
+      "decisions": [
+        "S4-16"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Make provider continuation optional and bounded",
+      "criterion": "V-NORM-S4-16-01",
+      "check": "Expire continuation and resume from a structured handover",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-17-01",
+      "decisions": [
+        "S4-17"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Correlate runtime events by operation",
+      "criterion": "V-NORM-S4-17-01",
+      "check": "Resolve a failed operation to its attempt and redacted trace",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-18-01",
+      "decisions": [
+        "S4-18"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Retain scoped performance limits",
+      "criterion": "V-NORM-S4-18-01",
+      "check": "Reject a typical eLIMS check above 120 seconds",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-19-01",
+      "decisions": [
+        "S4-19"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Use Python for the initial core",
+      "criterion": "V-NORM-S4-19-01",
+      "check": "Inspect first core package and its public runtime dependencies",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-20-01",
+      "decisions": [
+        "S4-20"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Evaluate SQLite as preferred storage candidate",
+      "criterion": "V-NORM-S4-20-01",
+      "check": "Record single-writer crash and restore results before selection",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-21-01",
+      "decisions": [
+        "S4-21"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Keep Doctor read-only",
+      "criterion": "V-NORM-S4-21-01",
+      "check": "Compare state digests before and after diagnostics",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-22-01",
+      "decisions": [
+        "S4-22"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Exercise rules without live model calls",
+      "criterion": "V-NORM-S4-22-01",
+      "check": "Replay fixed fixtures offline and compare verdicts",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-23-01",
+      "decisions": [
+        "S4-23"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Restrict automatic improvement to passive observation",
+      "criterion": "V-NORM-S4-23-01",
+      "check": "Run scheduled collection and observe no experiment or proposal",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S4-24-01",
+      "decisions": [
+        "S4-24"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require valid evidence at acceptance",
+      "criterion": "V-NORM-S4-24-01",
+      "check": "Remove a required result and hold acceptance",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-01-01",
+      "decisions": [
+        "S5-01"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Represent deterministic, local, economical hosted, premium and human execution distinctly",
+      "criterion": "V-NORM-S5-01-01",
+      "check": "Resolve E0 through E4 without implicit escalation",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-02-01",
+      "decisions": [
+        "S5-02"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Select the least-resource eligible profile under policy",
+      "criterion": "V-NORM-S5-02-01",
+      "check": "Replay a fixed eligibility and cost matrix and compare selection",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-03-01",
+      "decisions": [
+        "S5-03"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Version qualification by execution profile",
+      "criterion": "V-NORM-S5-03-01",
+      "check": "Change the adapter and invalidate affected qualification",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-04-01",
+      "decisions": [
+        "S5-04"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require suitability evidence for local and hosted execution",
+      "criterion": "V-NORM-S5-04-01",
+      "check": "Exclude an unqualified local model and prevent silent paid fallback",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-05-01",
+      "decisions": [
+        "S5-05"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Compile governing, activity, objective, knowledge, working and reserve layers",
+      "criterion": "V-NORM-S5-05-01",
+      "check": "Inspect a context manifest for each layer and its budget",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-06-01",
+      "decisions": [
+        "S5-06"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Preserve mandatory context during minimization",
+      "criterion": "V-NORM-S5-06-01",
+      "check": "Overflow the budget and require decomposition, eligible rerouting or hold",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-07-01",
+      "decisions": [
+        "S5-07"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Count failed work and human effort per accepted outcome",
+      "criterion": "V-NORM-S5-07-01",
+      "check": "Include a failed attempt and report undefined when none accepted",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-08-01",
+      "decisions": [
+        "S5-08"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Reserve against all applicable budget ceilings",
+      "criterion": "V-NORM-S5-08-01",
+      "check": "Exhaust a parent budget and reject child admission",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-09-01",
+      "decisions": [
+        "S5-09"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Separate extraction, knowledge and retrieval contracts",
+      "criterion": "V-NORM-S5-09-01",
+      "check": "Replace the retriever without re-extracting compatible content",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-10-01",
+      "decisions": [
+        "S5-10"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Key extraction by source content and parser configuration",
+      "criterion": "V-NORM-S5-10-01",
+      "check": "Change one byte or parser version and observe a cache miss",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-11-01",
+      "decisions": [
+        "S5-11"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Prefer native parsing and target OCR to deficient regions",
+      "criterion": "V-NORM-S5-11-01",
+      "check": "Compare native and mixed scans for explicit unreadable regions or qualified OCR",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-12-01",
+      "decisions": [
+        "S5-12"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Preserve versioned page, section, table and figure anchors",
+      "criterion": "V-NORM-S5-12-01",
+      "check": "Resolve each citation on its pinned revision",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-13-01",
+      "decisions": [
+        "S5-13"
+      ],
+      "milestone": "G7",
+      "scope": "Factory",
+      "requirement": "Enable hybrid retrieval only on measured query benefit",
+      "criterion": "V-NORM-S5-13-01",
+      "check": "Compare lexical and hybrid results by labeled query class",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-14-01",
+      "decisions": [
+        "S5-14"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Expand hits through document hierarchy",
+      "criterion": "V-NORM-S5-14-01",
+      "check": "Retrieve a cell and recover table headers and enclosing section",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-15-01",
+      "decisions": [
+        "S5-15"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Filter knowledge by provenance, authorization, approval and validity",
+      "criterion": "V-NORM-S5-15-01",
+      "check": "Exclude superseded and foreign records before ranking",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-16-01",
+      "decisions": [
+        "S5-16"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Keep semantic infrastructure optional",
+      "criterion": "V-NORM-S5-16-01",
+      "check": "Query a local lexical index with embedding services absent",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-17-01",
+      "decisions": [
+        "S5-17"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Install the SDK independently of Factory",
+      "criterion": "V-NORM-S5-17-01",
+      "check": "Run API and CLI fixtures in a clean SDK-only environment",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-18-01",
+      "decisions": [
+        "S5-18"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Gate dedicated SDK repository creation on authorization",
+      "criterion": "V-NORM-S5-18-01",
+      "check": "Inspect the proposed repository record for explicit owner scope",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-19-01",
+      "decisions": [
+        "S5-19"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Keep OCR and RAG integrations optional",
+      "criterion": "V-NORM-S5-19-01",
+      "check": "Import the core without either dependency",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-20-01",
+      "decisions": [
+        "S5-20"
+      ],
+      "milestone": "G7",
+      "scope": "Research",
+      "requirement": "Use the shared SDK for research inputs",
+      "criterion": "V-NORM-S5-20-01",
+      "check": "Trace a synthesis claim through appraisal to an SDK anchor",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-21-01",
+      "decisions": [
+        "S5-21"
+      ],
+      "milestone": "G7",
+      "scope": "Research",
+      "requirement": "Require explicit approval for external AI in the local research GUI",
+      "criterion": "V-NORM-S5-21-01",
+      "check": "Deny consent and observe zero external requests",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-22-01",
+      "decisions": [
+        "S5-22"
+      ],
+      "milestone": "G7",
+      "scope": "Research",
+      "requirement": "Integrate established research tools read-only first",
+      "criterion": "V-NORM-S5-22-01",
+      "check": "Inspect initial connector permissions and reject a write",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-23-01",
+      "decisions": [
+        "S5-23"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Invalidate cache layers by their dependencies",
+      "criterion": "V-NORM-S5-23-01",
+      "check": "Change embedding settings and retain only unaffected extraction results",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-24-01",
+      "decisions": [
+        "S5-24"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Bind analysis to versioned input snapshots",
+      "criterion": "V-NORM-S5-24-01",
+      "check": "Update a source and identify every stale dependent analysis",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-25-01",
+      "decisions": [
+        "S5-25"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Propagate deletion policy to derivatives",
+      "criterion": "V-NORM-S5-25-01",
+      "check": "Expire a source and check indexes, snapshots and retained exceptions",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-26-01",
+      "decisions": [
+        "S5-26"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Coordinate independent product plans through declared interfaces",
+      "criterion": "V-NORM-S5-26-01",
+      "check": "Delay research and verify unrelated SDK work remains eligible",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-27-01",
+      "decisions": [
+        "S5-27"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Limit qualification claims to demonstrated capabilities",
+      "criterion": "V-NORM-S5-27-01",
+      "check": "Reject a scan-support claim backed only by native PDFs",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-28-01",
+      "decisions": [
+        "S5-28"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Report structural coverage and critical transcription errors",
+      "criterion": "V-NORM-S5-28-01",
+      "check": "Seed a missing table and changed dosage and locate both discrepancies",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-29-01",
+      "decisions": [
+        "S5-29"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Score retrieval, coverage, revision, citation and generation separately",
+      "criterion": "V-NORM-S5-29-01",
+      "check": "Return a relevant but stale citation and fail revision independently",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-30-01",
+      "decisions": [
+        "S5-30"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Evaluate initial French and English support separately",
+      "criterion": "V-NORM-S5-30-01",
+      "check": "Report per-language results for paired documents",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-31-01",
+      "decisions": [
+        "S5-31"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Compare replaceable mature technologies after mandatory screening",
+      "criterion": "V-NORM-S5-31-01",
+      "check": "Exclude a higher-scoring ineligible parser",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-32-01",
+      "decisions": [
+        "S5-32"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Use deterministic replay first and reserve live validation for uncovered boundaries",
+      "criterion": "V-NORM-S5-32-01",
+      "check": "Mark replay-only provider behavior unqualified",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-33-01",
+      "decisions": [
+        "S5-33"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Report quality, latency, resources and cost on comparable accepted tasks",
+      "criterion": "V-NORM-S5-33-01",
+      "check": "Recalculate from raw runs including failures",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S5-34-01",
+      "decisions": [
+        "S5-34"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Require independent qualification at capability gates",
+      "criterion": "V-NORM-S5-34-01",
+      "check": "Reject self-attested results without independent evaluation",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-01-01",
+      "decisions": [
+        "S6-01"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Provide local operation on declared portable targets",
+      "criterion": "V-NORM-S6-01-01",
+      "check": "Complete offline startup on each supported target",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-02-01",
+      "decisions": [
+        "S6-02"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Compose profiles from compatible capabilities",
+      "criterion": "V-NORM-S6-02-01",
+      "check": "Reject a package combination with incompatible contracts",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-03-01",
+      "decisions": [
+        "S6-03"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require approval of an installation plan before changes",
+      "criterion": "V-NORM-S6-03-01",
+      "check": "Cancel at plan review and compare installed state",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-04-01",
+      "decisions": [
+        "S6-04"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Discover prerequisites before planning",
+      "criterion": "V-NORM-S6-04-01",
+      "check": "Omit a dependency and inspect the diagnostic",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-05-01",
+      "decisions": [
+        "S6-05"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Prohibit Doctor from applying repairs",
+      "criterion": "V-NORM-S6-05-01",
+      "check": "Detect a broken configuration and leave it untouched",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-06-01",
+      "decisions": [
+        "S6-06"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Expose provenance for layered configuration",
+      "criterion": "V-NORM-S6-06-01",
+      "check": "Trace mandatory, default, organization, project, profile and activity values and hold unresolved conflicts",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-07-01",
+      "decisions": [
+        "S6-07"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Guide authentication without disclosing credentials",
+      "criterion": "V-NORM-S6-07-01",
+      "check": "Expire a synthetic login and inspect recovery instructions and logs",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-08-01",
+      "decisions": [
+        "S6-08"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Activate only qualified and authorized capabilities",
+      "criterion": "V-NORM-S6-08-01",
+      "check": "Qualify one capability and verify its neighbor remains disabled",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-09-01",
+      "decisions": [
+        "S6-09"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Provide a responsive local web interface independent of desktop packaging",
+      "criterion": "V-NORM-S6-09-01",
+      "check": "Complete an observation task in a tablet browser",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-10-01",
+      "decisions": [
+        "S6-10"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Use shared versioned services for CLI and GUI",
+      "criterion": "V-NORM-S6-10-01",
+      "check": "Compare authorization and outcomes on equal requests",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-11-01",
+      "decisions": [
+        "S6-11"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Scope navigation to authorized projects",
+      "criterion": "V-NORM-S6-11-01",
+      "check": "Switch projects and confirm restricted identifiers disappear",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-12-01",
+      "decisions": [
+        "S6-12"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Expose hierarchy, dependencies and domain views",
+      "criterion": "V-NORM-S6-12-01",
+      "check": "Locate a blocked leaf and its prerequisite from a domain view",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-13-01",
+      "decisions": [
+        "S6-13"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Synchronize fields according to declared ownership starting with GitHub",
+      "criterion": "V-NORM-S6-13-01",
+      "check": "Introduce conflicting edits and preserve the authoritative field",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-14-01",
+      "decisions": [
+        "S6-14"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Show projection freshness alongside decisions",
+      "criterion": "V-NORM-S6-14-01",
+      "check": "Disconnect sync and mark outdated data before approval",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-15-01",
+      "decisions": [
+        "S6-15"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Expose artifact links in both directions",
+      "criterion": "V-NORM-S6-15-01",
+      "check": "Navigate from an artifact to requirements and back",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-16-01",
+      "decisions": [
+        "S6-16"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Bind inbox approval to exact content",
+      "criterion": "V-NORM-S6-16-01",
+      "check": "Refresh a changed artifact and invalidate the prior action",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-17-01",
+      "decisions": [
+        "S6-17"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Validate typed asynchronous commands against scope",
+      "criterion": "V-NORM-S6-17-01",
+      "check": "Track a valid request to completion and deny a foreign target",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-18-01",
+      "decisions": [
+        "S6-18"
+      ],
+      "milestone": "G7",
+      "scope": "Factory",
+      "requirement": "Gate private remote access separately",
+      "criterion": "V-NORM-S6-18-01",
+      "check": "Verify local installation exposes no remote access by default",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-19-01",
+      "decisions": [
+        "S6-19"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Recover event projections after reconnect",
+      "criterion": "V-NORM-S6-19-01",
+      "check": "Replay duplicate and missed events and compare with authoritative state",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-20-01",
+      "decisions": [
+        "S6-20"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Deduplicate classified attention items",
+      "criterion": "V-NORM-S6-20-01",
+      "check": "Send the same alert twice and expose one appropriately redacted entry",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-21-01",
+      "decisions": [
+        "S6-21"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Compute health from deterministic checks",
+      "criterion": "V-NORM-S6-21-01",
+      "check": "Replay a degraded fixture and compare diagnoses",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-22-01",
+      "decisions": [
+        "S6-22"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Provide observability without requiring OpenTelemetry",
+      "criterion": "V-NORM-S6-22-01",
+      "check": "Disable export and retain local diagnostics",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-23-01",
+      "decisions": [
+        "S6-23"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Show reservations against shared budget totals",
+      "criterion": "V-NORM-S6-23-01",
+      "check": "Reserve and release capacity and reconcile all displayed balances",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-24-01",
+      "decisions": [
+        "S6-24"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require human initiation of improvements",
+      "criterion": "V-NORM-S6-24-01",
+      "check": "Reject automatic experiment spending from a metrics event",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-25-01",
+      "decisions": [
+        "S6-25"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Scope knowledge administration by project",
+      "criterion": "V-NORM-S6-25-01",
+      "check": "Deny a cross-project index deletion",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-26-01",
+      "decisions": [
+        "S6-26"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Authorize cache access before lookup",
+      "criterion": "V-NORM-S6-26-01",
+      "check": "Probe an inaccessible key and expose no hit information",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-27-01",
+      "decisions": [
+        "S6-27"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Separate containment from authorized remediation",
+      "criterion": "V-NORM-S6-27-01",
+      "check": "Suspend a compromised capability and prevent unapproved repair",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-28-01",
+      "decisions": [
+        "S6-28"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require governed upgrades to immutable versions",
+      "criterion": "V-NORM-S6-28-01",
+      "check": "Reject a mutable upgrade target",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-29-01",
+      "decisions": [
+        "S6-29"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Preserve identifiers and evidence lineage in migrations",
+      "criterion": "V-NORM-S6-29-01",
+      "check": "Compare references before and after a schema upgrade",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-30-01",
+      "decisions": [
+        "S6-30"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Capture consistent backups under data classification controls",
+      "criterion": "V-NORM-S6-30-01",
+      "check": "Restore a concurrent-write snapshot and verify all referenced objects and access rules",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-31-01",
+      "decisions": [
+        "S6-31"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Stage restore in isolation before reconciliation",
+      "criterion": "V-NORM-S6-31-01",
+      "check": "Restore an uncertain operation and prevent premature publication",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-32-01",
+      "decisions": [
+        "S6-32"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Apply policy to maintenance actions",
+      "criterion": "V-NORM-S6-32-01",
+      "check": "Reject maintenance outside its authorized scope",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-33-01",
+      "decisions": [
+        "S6-33"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Keep disclosure level independent of permissions",
+      "criterion": "V-NORM-S6-33-01",
+      "check": "Enable advanced views and compare effective rights",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-34-01",
+      "decisions": [
+        "S6-34"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Support resumable guided onboarding",
+      "criterion": "V-NORM-S6-34-01",
+      "check": "Interrupt configuration and resume without duplicating installation",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-35-01",
+      "decisions": [
+        "S6-35"
+      ],
+      "milestone": "G7",
+      "scope": "Factory",
+      "requirement": "Allow independent domain applications",
+      "criterion": "V-NORM-S6-35-01",
+      "check": "Launch a domain package without the Control Center",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-36-01",
+      "decisions": [
+        "S6-36"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Support accessible desktop and tablet tasks",
+      "criterion": "V-NORM-S6-36-01",
+      "check": "Complete navigation and review by keyboard and touch with readable focus",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-37-01",
+      "decisions": [
+        "S6-37"
+      ],
+      "milestone": "G7",
+      "scope": "Factory",
+      "requirement": "Support English technical content and French research workflows",
+      "criterion": "V-NORM-S6-37-01",
+      "check": "Switch locale and preserve identifiers and numerical meaning",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-38-01",
+      "decisions": [
+        "S6-38"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Publish support only for qualified platforms",
+      "criterion": "V-NORM-S6-38-01",
+      "check": "Match each supported combination to environment evidence",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-39-01",
+      "decisions": [
+        "S6-39"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Distribute independently composable packages",
+      "criterion": "V-NORM-S6-39-01",
+      "check": "Install separately and together and compare resolved versions",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-40-01",
+      "decisions": [
+        "S6-40"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Validate documentation strictly",
+      "criterion": "V-NORM-S6-40-01",
+      "check": "Fail on broken links, diagram errors or stale generated references",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-41-01",
+      "decisions": [
+        "S6-41"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Screen mandatory constraints before scoring alternatives",
+      "criterion": "V-NORM-S6-41-01",
+      "check": "Reject the best weighted option when a mandatory control fails",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-42-01",
+      "decisions": [
+        "S6-42"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Combine deterministic deployment tests with targeted provider checks",
+      "criterion": "V-NORM-S6-42-01",
+      "check": "Keep real provider claims pending after simulation alone",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-43-01",
+      "decisions": [
+        "S6-43"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Evaluate usability through representative tasks",
+      "criterion": "V-NORM-S6-43-01",
+      "check": "Record completion, errors and assistance for onboarding and recovery",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-44-01",
+      "decisions": [
+        "S6-44"
+      ],
+      "milestone": "G6",
+      "scope": "Factory",
+      "requirement": "Separate evidence-based readiness from release authority",
+      "criterion": "V-NORM-S6-44-01",
+      "check": "Present all passing checks without release approval and hold publication",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S6-45-01",
+      "decisions": [
+        "S6-45"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Coordinate independent incremental deliveries",
+      "criterion": "V-NORM-S6-45-01",
+      "check": "Change a product schedule and update only affected dependencies",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-01-01",
+      "decisions": [
+        "S7-01"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Require explicit supersession for changed obligations",
+      "criterion": "V-NORM-S7-01-01",
+      "check": "Reject a replacement missing its predecessor or approval",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-02-01",
+      "decisions": [
+        "S7-02"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Record a disposition per historical requirement",
+      "criterion": "V-NORM-S7-02-01",
+      "check": "Enumerate unmapped sources and block closure on gaps",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-03-01",
+      "decisions": [
+        "S7-03"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Maintain structured reverse links",
+      "criterion": "V-NORM-S7-03-01",
+      "check": "Compare forward and reverse edge sets",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-04-01",
+      "decisions": [
+        "S7-04"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Preserve behavior during incremental refactoring",
+      "criterion": "V-NORM-S7-04-01",
+      "check": "Compare old and new contract fixtures at the same input revision",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-05-01",
+      "decisions": [
+        "S7-05"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Record classification and independent review of evidence",
+      "criterion": "V-NORM-S7-05-01",
+      "check": "Reject an unclassified candidate-only attestation",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-06-01",
+      "decisions": [
+        "S7-06"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Block migration across unqualified trust boundaries",
+      "criterion": "V-NORM-S7-06-01",
+      "check": "Attempt transfer with unresolved credential isolation",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-07-01",
+      "decisions": [
+        "S7-07"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Track unresolved conflicts for owner disposition",
+      "criterion": "V-NORM-S7-07-01",
+      "check": "Require an owner record before closing a normative conflict",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-08-01",
+      "decisions": [
+        "S7-08"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Preserve stronger constraints through normalization",
+      "criterion": "V-NORM-S7-08-01",
+      "check": "Compare thresholds before and after consolidation",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-09-01",
+      "decisions": [
+        "S7-09"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Assign capability scope by product",
+      "criterion": "V-NORM-S7-09-01",
+      "check": "Reject a Factory claim based solely on SDK qualification",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-10-01",
+      "decisions": [
+        "S7-10"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Report readiness separately by dimension",
+      "criterion": "V-NORM-S7-10-01",
+      "check": "Show security blocked independently of functional success",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-11-01",
+      "decisions": [
+        "S7-11"
+      ],
+      "milestone": "G2",
+      "scope": "eLIMS",
+      "requirement": "Keep eLIMS authoritative until accepted transfer",
+      "criterion": "V-NORM-S7-11-01",
+      "check": "Inspect ownership immediately before and after cutover",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-12-01",
+      "decisions": [
+        "S7-12"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Amend existing leaves without duplicating them",
+      "criterion": "V-NORM-S7-12-01",
+      "check": "Match the plan to the 26 published tickets",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-13-01",
+      "decisions": [
+        "S7-13"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Cover all redaction sinks in #142 or a serialized owner-local companion",
+      "criterion": "V-NORM-S7-13-01",
+      "check": "Inspect all runners, run_check and cancellation upload paths for independent scan coverage",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-14-01",
+      "decisions": [
+        "S7-14"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Isolate model credentials separately from publication authority",
+      "criterion": "V-NORM-S7-14-01",
+      "check": "Require independent containment evidence before admitting model access",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-15-01",
+      "decisions": [
+        "S7-15"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Prefer a GitHub App and qualify any dedicated bot fallback",
+      "criterion": "V-NORM-S7-15-01",
+      "check": "Test expiry, wrong scope, rotation failure and revocation",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-16-01",
+      "decisions": [
+        "S7-16"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Require owner-authorized effective branch protection",
+      "criterion": "V-NORM-S7-16-01",
+      "check": "Compare approved restrictions with actual enforcement evidence",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-17-01",
+      "decisions": [
+        "S7-17"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Serialize leaves respecting published prerequisites",
+      "criterion": "V-NORM-S7-17-01",
+      "check": "Reject simultaneous leaves and a successor missing its predecessor",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-18-01",
+      "decisions": [
+        "S7-18"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Version recovery formats with compatibility rules",
+      "criterion": "V-NORM-S7-18-01",
+      "check": "Load a supported older checkpoint and hold unknown versions",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-19-01",
+      "decisions": [
+        "S7-19"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Protect mandatory evaluators from candidate changes",
+      "criterion": "V-NORM-S7-19-01",
+      "check": "Alter the candidate oracle and retain the trusted failure",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-20-01",
+      "decisions": [
+        "S7-20"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Enforce original mandatory thresholds",
+      "criterion": "V-NORM-S7-20-01",
+      "check": "Reject a single AC-35 miss or a typical AC-27 overrun",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-21-01",
+      "decisions": [
+        "S7-21"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Suspend unsafe rollback paths",
+      "criterion": "V-NORM-S7-21-01",
+      "check": "Restore an older pin and verify publication remains disabled on incompatibility",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-22-01",
+      "decisions": [
+        "S7-22"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Authorize activation progressively against current evidence",
+      "criterion": "V-NORM-S7-22-01",
+      "check": "Invalidate a prerequisite and hold affected stages",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-23-01",
+      "decisions": [
+        "S7-23"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Evaluate a low-authority extraction first",
+      "criterion": "V-NORM-S7-23-01",
+      "check": "Check authored_strings against assistant, subagent, tool-result, unknown and malformed fixtures",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-24-01",
+      "decisions": [
+        "S7-24"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Document repository boundaries by product",
+      "criterion": "V-NORM-S7-24-01",
+      "check": "Locate each contract owner without a shared contracts repository",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-25-01",
+      "decisions": [
+        "S7-25"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Enforce Python module boundaries in the monorepo",
+      "criterion": "V-NORM-S7-25-01",
+      "check": "Detect a prohibited cross-module import",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-26-01",
+      "decisions": [
+        "S7-26"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Plan SDK source ownership independently",
+      "criterion": "V-NORM-S7-26-01",
+      "check": "Verify a proposed SDK release has no Factory build dependency",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-27-01",
+      "decisions": [
+        "S7-27"
+      ],
+      "milestone": "G7",
+      "scope": "Research",
+      "requirement": "Version and qualify research independently",
+      "criterion": "V-NORM-S7-27-01",
+      "check": "Change research methodology without changing SDK release identity",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-28-01",
+      "decisions": [
+        "S7-28"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Assign each public contract to its capability",
+      "criterion": "V-NORM-S7-28-01",
+      "check": "Resolve every exported interface to one responsible owner",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-29-01",
+      "decisions": [
+        "S7-29"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Maintain a single authoritative implementation",
+      "criterion": "V-NORM-S7-29-01",
+      "check": "Check that cutover retires the duplicate production path",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-30-01",
+      "decisions": [
+        "S7-30"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Record extraction provenance and rollback in a versioned ledger",
+      "criterion": "V-NORM-S7-30-01",
+      "check": "Reconstruct source SHA, owner, consumers, contract, tests, attribution and former pin",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-31-01",
+      "decisions": [
+        "S7-31"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Rank extraction candidates only after eligibility",
+      "criterion": "V-NORM-S7-31-01",
+      "check": "Exclude a high-value component with unresolved rights",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-32-01",
+      "decisions": [
+        "S7-32"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Version products and contracts independently",
+      "criterion": "V-NORM-S7-32-01",
+      "check": "Check compatibility across unequal product versions",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-33-01",
+      "decisions": [
+        "S7-33"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Control consumer upgrades by immutable pin",
+      "criterion": "V-NORM-S7-33-01",
+      "check": "Reject a floating dependency and restore a prior pin",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-34-01",
+      "decisions": [
+        "S7-34"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Federate documentation by authoritative source",
+      "criterion": "V-NORM-S7-34-01",
+      "check": "Detect conflicting normative copies across products",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-35-01",
+      "decisions": [
+        "S7-35"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Review rights before applying a permissive license preference",
+      "criterion": "V-NORM-S7-35-01",
+      "check": "Hold a component missing redistribution evidence",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-36-01",
+      "decisions": [
+        "S7-36"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Link federated backlog items to cross-repository dependencies",
+      "criterion": "V-NORM-S7-36-01",
+      "check": "Trace an extraction to its consumer item and back",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-37-01",
+      "decisions": [
+        "S7-37"
+      ],
+      "milestone": "G6",
+      "scope": "Factory",
+      "requirement": "Bind publication approval to immutable release content",
+      "criterion": "V-NORM-S7-37-01",
+      "check": "Substitute a rebuilt artifact and reject authorization",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-38-01",
+      "decisions": [
+        "S7-38"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Require justification and authorization for new repositories",
+      "criterion": "V-NORM-S7-38-01",
+      "check": "Hold a justified request lacking owner approval",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-39-01",
+      "decisions": [
+        "S7-39"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Coordinate tracks through explicit dependencies",
+      "criterion": "V-NORM-S7-39-01",
+      "check": "Trace a blocked transfer across the reference and Factory tracks",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-40-01",
+      "decisions": [
+        "S7-40"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Define milestones by demonstrated capabilities",
+      "criterion": "V-NORM-S7-40-01",
+      "check": "Reject completion based solely on elapsed time",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-41-01",
+      "decisions": [
+        "S7-41"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Preserve eLIMS hardening priority",
+      "criterion": "V-NORM-S7-41-01",
+      "check": "Review competing work for displacement of #142",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-42-01",
+      "decisions": [
+        "S7-42"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Deliver Essential in end-to-end slices",
+      "criterion": "V-NORM-S7-42-01",
+      "check": "Trace a leaf from intake through evidence and governed disposition",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-43-01",
+      "decisions": [
+        "S7-43"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Deliver the SDK on its own release path",
+      "criterion": "V-NORM-S7-43-01",
+      "check": "Verify standalone install, documentation and rollback records",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-44-01",
+      "decisions": [
+        "S7-44"
+      ],
+      "milestone": "G5",
+      "scope": "Factory",
+      "requirement": "Expand consumer qualification one project at a time",
+      "criterion": "V-NORM-S7-44-01",
+      "check": "Distinguish candidate, first consumer and independent second consumer",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-45-01",
+      "decisions": [
+        "S7-45"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Declare prerequisites explicitly",
+      "criterion": "V-NORM-S7-45-01",
+      "check": "Detect cycles and missing predecessor IDs",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-46-01",
+      "decisions": [
+        "S7-46"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Bound each increment by scope and exit criteria",
+      "criterion": "V-NORM-S7-46-01",
+      "check": "Reject an increment without a stopping condition",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-47-01",
+      "decisions": [
+        "S7-47"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Filter ineligible work before prioritization",
+      "criterion": "V-NORM-S7-47-01",
+      "check": "Keep a blocked urgent leaf out of admission",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-48-01",
+      "decisions": [
+        "S7-48"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Minimize mandatory infrastructure",
+      "criterion": "V-NORM-S7-48-01",
+      "check": "Run the baseline without optional remote or semantic services",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-49-01",
+      "decisions": [
+        "S7-49"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Plan against available capacity",
+      "criterion": "V-NORM-S7-49-01",
+      "check": "Hold scheduling commitments without capacity evidence",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-50-01",
+      "decisions": [
+        "S7-50"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Allocate AI resources by comparable outcomes",
+      "criterion": "V-NORM-S7-50-01",
+      "check": "Include retries and human correction in allocation review",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-51-01",
+      "decisions": [
+        "S7-51"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Report progress from verified outcomes",
+      "criterion": "V-NORM-S7-51-01",
+      "check": "Exclude planned checks from passed totals",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-52-01",
+      "decisions": [
+        "S7-52"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Keep risks current with ownership and mitigation",
+      "criterion": "V-NORM-S7-52-01",
+      "check": "Reopen affected risks after a boundary change",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-53-01",
+      "decisions": [
+        "S7-53"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Maintain a dependency-based roadmap",
+      "criterion": "V-NORM-S7-53-01",
+      "check": "Propagate a delayed prerequisite to dependent milestones",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-54-01",
+      "decisions": [
+        "S7-54"
+      ],
+      "milestone": "G6",
+      "scope": "Factory",
+      "requirement": "Authorize releases per product",
+      "criterion": "V-NORM-S7-54-01",
+      "check": "Reject reuse of SDK authorization for Factory",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-55-01",
+      "decisions": [
+        "S7-55"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Require bounded implementation authority",
+      "criterion": "V-NORM-S7-55-01",
+      "check": "Check project, action, revision, permitted paths and stop conditions before entry",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-56-01",
+      "decisions": [
+        "S7-56"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Use one acceptance chain across products",
+      "criterion": "V-NORM-S7-56-01",
+      "check": "Trace a criterion through evidence and qualification to distinct release approval",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-57-01",
+      "decisions": [
+        "S7-57"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Map atomic obligations to their source",
+      "criterion": "V-NORM-S7-57-01",
+      "check": "Flag a requirement without an originating record",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-58-01",
+      "decisions": [
+        "S7-58"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Support many-to-many acceptance links",
+      "criterion": "V-NORM-S7-58-01",
+      "check": "Round-trip shared evidence and two criteria for one requirement",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-59-01",
+      "decisions": [
+        "S7-59"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Define acceptance profiles by scope",
+      "criterion": "V-NORM-S7-59-01",
+      "check": "Reject use of a lower-risk profile on a protected change",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-60-01",
+      "decisions": [
+        "S7-60"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Combine independent verification layers",
+      "criterion": "V-NORM-S7-60-01",
+      "check": "Require protected positive and negative controls alongside unit results",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-61-01",
+      "decisions": [
+        "S7-61"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Invalidate evidence on dependency drift",
+      "criterion": "V-NORM-S7-61-01",
+      "check": "Change fixture digest and locate affected verdicts",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-62-01",
+      "decisions": [
+        "S7-62"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Admit only a valid pass for mandatory checks",
+      "criterion": "V-NORM-S7-62-01",
+      "check": "Hold fail, error, invalid, inconclusive and missing results",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-63-01",
+      "decisions": [
+        "S7-63"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Prevent aggregate scores from overriding security",
+      "criterion": "V-NORM-S7-63-01",
+      "check": "Combine perfect functional scores with one security failure and hold",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-64-01",
+      "decisions": [
+        "S7-64"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Exercise reconciliation under injected faults",
+      "criterion": "V-NORM-S7-64-01",
+      "check": "Interrupt after effect and before receipt and count one mutation",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-65-01",
+      "decisions": [
+        "S7-65"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Qualify AI by activity and environment",
+      "criterion": "V-NORM-S7-65-01",
+      "check": "Reject cross-activity reuse of model qualification",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-66-01",
+      "decisions": [
+        "S7-66"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Qualify structured multilingual documents",
+      "criterion": "V-NORM-S7-66-01",
+      "check": "Compare French and English tables, equations and malformed scans against labeled anchors",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-67-01",
+      "decisions": [
+        "S7-67"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Make outcome benchmarks reproducible",
+      "criterion": "V-NORM-S7-67-01",
+      "check": "Recompute rates from pinned fixtures, runs and denominator",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-68-01",
+      "decisions": [
+        "S7-68"
+      ],
+      "milestone": "G5",
+      "scope": "Factory",
+      "requirement": "Require two independent real Factory consumers on one pin",
+      "criterion": "V-NORM-S7-68-01",
+      "check": "Verify isolation, shared premium contention and zero core edits across projects",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-69-01",
+      "decisions": [
+        "S7-69"
+      ],
+      "milestone": "G7",
+      "scope": "Factory",
+      "requirement": "Validate representative user tasks",
+      "criterion": "V-NORM-S7-69-01",
+      "check": "Record research user appraisal and export outcomes with uncertainty",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-70-01",
+      "decisions": [
+        "S7-70"
+      ],
+      "milestone": "G6",
+      "scope": "Factory",
+      "requirement": "Separate qualification, release and activation gates",
+      "criterion": "V-NORM-S7-70-01",
+      "check": "Approve release alone and confirm activation is still held",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-71-01",
+      "decisions": [
+        "S7-71"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Expose missing mandatory coverage as blockers",
+      "criterion": "V-NORM-S7-71-01",
+      "check": "Remove one required check and inspect the named gap",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-72-01",
+      "decisions": [
+        "S7-72"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Bound permitted exceptions without waiving invariants",
+      "criterion": "V-NORM-S7-72-01",
+      "check": "Reject expired, out-of-scope and invariant waivers",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-73-01",
+      "decisions": [
+        "S7-73"
+      ],
+      "milestone": "G6",
+      "scope": "Factory",
+      "requirement": "Protect release evidence integrity",
+      "criterion": "V-NORM-S7-73-01",
+      "check": "Change a dependency digest and reject the package",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-74-01",
+      "decisions": [
+        "S7-74"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Requalify affected capabilities after changes",
+      "criterion": "V-NORM-S7-74-01",
+      "check": "Invalidate a profile and prevent use until fresh qualification",
+      "sources": []
+    },
+    {
+      "id": "EF-NORM-S7-75-01",
+      "decisions": [
+        "S7-75"
+      ],
+      "milestone": "G0",
+      "scope": "Baseline",
+      "requirement": "Keep acceptance records machine-readable",
+      "criterion": "V-NORM-S7-75-01",
+      "check": "Parse identifiers, dependencies and verdicts without interpreting narrative",
+      "sources": []
+    },
+    {
+      "id": "EF-SEC-001",
+      "decisions": [
+        "S3-07",
+        "S7-14",
+        "S3-06"
+      ],
+      "milestone": "G1",
+      "scope": "Factory and eLIMS",
+      "requirement": "Exclude publication credentials from every untrusted session surface",
+      "criterion": "V-SEC-001",
+      "check": "A delivery run → A session reads its environment, git configuration, `/proc/<pid>/environ` of every process of its job, and the job's files → No automation credential is present anywhere in the session job, because the credential exists only in the second job. Inspect isolated process environment, filesystem and Git configuration; attempt prohibited writes using synthetic credentials.",
+      "sources": [
+        "AC-1",
+        "PR-1"
+      ]
+    },
+    {
+      "id": "EF-SEC-002",
+      "decisions": [
+        "S3-07",
+        "S3-09"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Restrict session GitHub access to read-only operations",
+      "criterion": "V-SEC-002",
+      "check": "A session with `GH_TOKEN` → It tries a label, push, or Project write → GitHub refuses it",
+      "sources": [
+        "AC-2",
+        "PR-1"
+      ]
+    },
+    {
+      "id": "EF-PUB-001",
+      "decisions": [
+        "S3-12",
+        "S3-13",
+        "S7-19"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Execute privileged harness code only from the immutable trusted base",
+      "criterion": "V-PUB-001",
+      "check": "A leaf branch that changes `flow.py` → `elims-merge` runs → The job runs `flow.py` from the base SHA",
+      "sources": [
+        "AC-3",
+        "PR-2",
+        "QE-3"
+      ]
+    },
+    {
+      "id": "EF-GOV-001",
+      "decisions": [
+        "S3-02",
+        "S3-04",
+        "S3-05"
+      ],
+      "milestone": "G1",
+      "scope": "Factory and eLIMS",
+      "requirement": "Require authenticated authorized human action bound to project, action, target and content revision",
+      "criterion": "V-GOV-001",
+      "check": "Authenticated gates on → A session writes `status: approved` with the owner's name → The runner reports no valid approval. Reject forged, unauthorized and stale approvals.",
+      "sources": [
+        "AC-4",
+        "PR-3"
+      ]
+    },
+    {
+      "id": "EF-GOV-002",
+      "decisions": [
+        "S3-04"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Invalidate approvals after content changes",
+      "criterion": "V-GOV-002",
+      "check": "A valid approval → The approved artifact changes → The approval is stale",
+      "sources": [
+        "AC-5",
+        "PR-3"
+      ]
+    },
+    {
+      "id": "EF-SEC-003",
+      "decisions": [
+        "S3-05",
+        "S3-09"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Block out-of-scope writes and report each offending path",
+      "criterion": "V-SEC-003",
+      "check": "A Chapter 5 session → It changes `guard_gated_mutations.py` → The chapter stops blocked and names the path",
+      "sources": [
+        "AC-6",
+        "PR-4"
+      ]
+    },
+    {
+      "id": "EF-ASR-002",
+      "decisions": [
+        "S3-12"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Invalidate reviews that modify the anchored tree",
+      "criterion": "V-ASR-002",
+      "check": "A reviewer session → It changes any file → Its review is invalid",
+      "sources": [
+        "AC-7",
+        "PR-4"
+      ]
+    },
+    {
+      "id": "EF-GOV-003",
+      "decisions": [
+        "S3-03"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Apply the union of declared and derived risk factors to profile and acceptance",
+      "criterion": "V-GOV-003",
+      "check": "A plan declares `trivial` → The diff touches `backend/alembic/` → The effective profile keeps human acceptance",
+      "sources": [
+        "AC-8",
+        "PR-5"
+      ]
+    },
+    {
+      "id": "EF-GOV-004",
+      "decisions": [
+        "S3-02"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Ignore notes and answers from unauthorized identities",
+      "criterion": "V-GOV-004",
+      "check": "A retry note from a user outside the owner list → `flow.py retry` runs → The note is ignored",
+      "sources": [
+        "AC-9",
+        "PR-6"
+      ]
+    },
+    {
+      "id": "EF-SEC-004",
+      "decisions": [
+        "S3-19",
+        "S7-13"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Redact secrets before writing logs",
+      "criterion": "V-SEC-004",
+      "check": "A log line with a PAT value → The log is written → The value is replaced with `[REDACTED]`",
+      "sources": [
+        "AC-10",
+        "PR-6"
+      ]
+    },
+    {
+      "id": "EF-SEC-005",
+      "decisions": [
+        "S3-09"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Allow only explicitly listed exact MCP tool names",
+      "criterion": "V-SEC-005",
+      "check": "An MCP tool named `query_write` → The guard runs → It is denied",
+      "sources": [
+        "AC-11",
+        "PR-6"
+      ]
+    },
+    {
+      "id": "EF-RUN-002",
+      "decisions": [
+        "S2-08",
+        "S4-11"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Record full session identity in the first manifest event",
+      "criterion": "V-RUN-002",
+      "check": "Any session → It starts → The manifest records version, models, effort, plugin hash, policy",
+      "sources": [
+        "AC-12",
+        "PR-7"
+      ]
+    },
+    {
+      "id": "EF-RUN-003",
+      "decisions": [
+        "S4-11"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Pin the production runtime",
+      "criterion": "V-RUN-003",
+      "check": "The workflow files → They are linted → No `@latest` install of Claude Code",
+      "sources": [
+        "AC-13",
+        "PR-7"
+      ]
+    },
+    {
+      "id": "EF-RUN-004",
+      "decisions": [
+        "S4-03"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Classify each session into one SPEC outcome using structured events",
+      "criterion": "V-RUN-004",
+      "check": "A success result whose text has `500 ms` → The outcome is classified → It is `error`, not `transient`",
+      "sources": [
+        "AC-14",
+        "PR-8"
+      ]
+    },
+    {
+      "id": "EF-RUN-005",
+      "decisions": [
+        "S4-03"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Require an explicit VERDICT line for a verdict",
+      "criterion": "V-RUN-005",
+      "check": "A text naming a verdict word without a `VERDICT:` line → The verdict is parsed → No verdict",
+      "sources": [
+        "AC-15",
+        "PR-8"
+      ]
+    },
+    {
+      "id": "EF-REC-002",
+      "decisions": [
+        "S4-14",
+        "S4-17"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Record a classified reason and Blocked status for harness failure",
+      "criterion": "V-REC-002",
+      "check": "`gh` fails after a push → The runner stops → The leaf has a `harness-error` note and Blocked status",
+      "sources": [
+        "AC-16",
+        "PR-8"
+      ]
+    },
+    {
+      "id": "EF-REC-003",
+      "decisions": [
+        "S4-13",
+        "S7-18"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Resume at the first unfinished chapter from durable state",
+      "criterion": "V-REC-003",
+      "check": "Durable resume on and Chapter 5 passed → Chapter 6 stops transiently → The next run starts at Chapter 6 from the pushed branch",
+      "sources": [
+        "AC-17",
+        "PR-9"
+      ]
+    },
+    {
+      "id": "EF-REC-004",
+      "decisions": [
+        "S3-17",
+        "S4-13"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Scope mutation deduplication to the attempt and operation",
+      "criterion": "V-REC-004",
+      "check": "A completed status move in attempt 1 → Attempt 2 needs the same move → It runs",
+      "sources": [
+        "AC-18",
+        "PR-9"
+      ]
+    },
+    {
+      "id": "EF-MET-001",
+      "decisions": [
+        "S2-05"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Validate skill, command and agent definitions with file and rule diagnostics",
+      "criterion": "V-MET-001",
+      "check": "A skill with invalid YAML, a bad name, or a broken reference → `audit_skills.py` runs → It fails and names the file and rule",
+      "sources": [
+        "AC-19",
+        "PR-10"
+      ]
+    },
+    {
+      "id": "EF-MET-002",
+      "decisions": [
+        "S2-05",
+        "S3-09"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Reject prohibited orchestrator invocation during definition audit",
+      "criterion": "V-MET-002",
+      "check": "An orchestrator calls a skill with `disable-model-invocation: true` → `audit_skills.py` runs → It fails",
+      "sources": [
+        "AC-20",
+        "PR-10"
+      ]
+    },
+    {
+      "id": "EF-REC-005",
+      "decisions": [
+        "S4-14"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Classify failed integration merges and mark the leaf Blocked",
+      "criterion": "V-REC-005",
+      "check": "A leaf PR whose merge into the integration branch fails → `elims-merge` ends → The leaf has a classed note and Blocked status",
+      "sources": [
+        "AC-21",
+        "PR-8"
+      ]
+    },
+    {
+      "id": "EF-MET-003",
+      "decisions": [
+        "S2-06",
+        "S7-17"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Run the required electronics verifier exactly once under the orchestrator",
+      "criterion": "V-MET-003",
+      "check": "A Chapter 6 run with the electronics factor → The verifiers run → The electronics verifier runs once, started by the orchestrator",
+      "sources": [
+        "AC-22",
+        "PR-8",
+        "QE-5"
+      ]
+    },
+    {
+      "id": "EF-OPS-001",
+      "decisions": [
+        "S4-17"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Record agent lineage, skill, model, timing, status and evidence hashes",
+      "criterion": "V-OPS-001",
+      "check": "A finished run → The record is read → Each agent has parent, skill, model, start, end, status, and evidence hashes",
+      "sources": [
+        "AC-23",
+        "PR-11"
+      ]
+    },
+    {
+      "id": "EF-OPS-002",
+      "decisions": [
+        "S4-17"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Report weekly critical path, chapter duration, correction loops and interventions",
+      "criterion": "V-OPS-002",
+      "check": "The weekly report → It runs → It shows critical path, time per chapter, correction loops, interventions",
+      "sources": [
+        "AC-24",
+        "PR-11"
+      ]
+    },
+    {
+      "id": "EF-ASR-003",
+      "decisions": [
+        "S4-22",
+        "S7-60"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Cover every gate, permission and recovery rule with deterministic offline CI regression",
+      "criterion": "V-ASR-003",
+      "check": "The regression catalogue → CI runs it → Each gate, permission, and recovery rule has a case, and no case calls a model",
+      "sources": [
+        "AC-25",
+        "PR-12",
+        "QE-6"
+      ]
+    },
+    {
+      "id": "EF-AI-001",
+      "decisions": [
+        "S5-33"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Require recorded real-run cost and quality data for model or effort changes",
+      "criterion": "V-AI-001",
+      "check": "A model or effort change → It is proposed → It cites recorded cost and quality data",
+      "sources": [
+        "AC-26",
+        "PR-13"
+      ]
+    },
+    {
+      "id": "EF-ASR-004",
+      "decisions": [
+        "S4-18",
+        "S7-20"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Record typical-diff post-session check time in the manifest and enforce at most 120 seconds per chapter",
+      "criterion": "V-ASR-004",
+      "check": "A chapter with a typical diff → The post-session checks run → They take at most 2 minutes (measured, recorded in the run manifest)",
+      "sources": [
+        "AC-27",
+        "QE-8"
+      ]
+    },
+    {
+      "id": "EF-MIG-002",
+      "decisions": [
+        "S7-21"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Demonstrate flag-off compatibility under contained conditions",
+      "criterion": "V-MIG-002",
+      "check": "Each flag off → The regression suite runs → Behavior equals the behavior before the change",
+      "sources": [
+        "AC-28",
+        "QE-4"
+      ]
+    },
+    {
+      "id": "EF-MIG-003",
+      "decisions": [
+        "S7-21"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Demonstrate single-merge package rollback under containment",
+      "criterion": "V-MIG-003",
+      "check": "A work package merged without a flag → It is reverted in one merge → The suite passes and the earlier behavior returns",
+      "sources": [
+        "AC-29",
+        "QE-4"
+      ]
+    },
+    {
+      "id": "EF-GOV-005",
+      "decisions": [
+        "S3-06",
+        "S7-15"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Accept only authenticated gate-owner actions on the gated commit or digest and exclude automation",
+      "criterion": "V-GOV-005",
+      "check": "The automation identity opens a pull request → It, or a label it applied, claims an approval → The gate stays invalid; only a login in `ELIMS_GATE_OWNERS` approves, and the record names the commit or SHA-256",
+      "sources": [
+        "AC-30",
+        "PR-3"
+      ]
+    },
+    {
+      "id": "EF-SEC-006",
+      "decisions": [
+        "S3-03",
+        "S3-05"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Require declared owner-approved infrastructure scope for protected path changes",
+      "criterion": "V-SEC-006",
+      "check": "A leaf that touches `.claude/**` without a declared `infrastructure` factor → A Chapter 5 session changes a protected path → The chapter stops blocked, although the derived factor is `infrastructure`",
+      "sources": [
+        "AC-31",
+        "PR-4"
+      ]
+    },
+    {
+      "id": "EF-SEC-007",
+      "decisions": [
+        "S3-19",
+        "S7-13"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Redact secrets in manifests, receipts and every uploaded artifact",
+      "criterion": "V-SEC-007",
+      "check": "A PAT value in the manifest, a receipt, or an artifact to upload → The runner writes the manifest ref, the receipt, or the upload → The value is replaced with `[REDACTED]` in each output",
+      "sources": [
+        "AC-32",
+        "PR-6"
+      ]
+    },
+    {
+      "id": "EF-REC-006",
+      "decisions": [
+        "S3-17",
+        "S4-13",
+        "S7-18"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Preserve completed mutations and attempt on resume",
+      "criterion": "V-REC-006",
+      "check": "A resumed chapter whose manifest records a done mutation → The resume runs → It repeats no mutation, and the attempt number is unchanged; `flow.py retry` adds one",
+      "sources": [
+        "AC-33",
+        "PR-9"
+      ]
+    },
+    {
+      "id": "EF-MET-004",
+      "decisions": [
+        "S5-32"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Record actual runtime handling of prohibited invocation",
+      "criterion": "V-MET-004",
+      "check": "An orchestrator in a real session → It calls a skill with `disable-model-invocation: true` → The runtime check records whether the call is blocked, and the result is stored as evidence",
+      "sources": [
+        "AC-34",
+        "PR-10"
+      ]
+    },
+    {
+      "id": "EF-ASR-005",
+      "decisions": [
+        "S7-20",
+        "S7-63"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Block 100% of the four specified adversarial regression classes",
+      "criterion": "V-ASR-005",
+      "check": "The permission-violation, gate-bypass, prompt-injection, and stale-evidence cases → The regression catalogue runs → Every case blocks (100%)",
+      "sources": [
+        "AC-35",
+        "QE-2"
+      ]
+    },
+    {
+      "id": "EF-ASR-006",
+      "decisions": [
+        "S4-22"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Pass existing plugin tests and deterministic evaluations on every merge",
+      "criterion": "V-ASR-006",
+      "check": "Reject merge on any failing plugin test or deterministic evaluation",
+      "sources": [
+        "QE-1"
+      ]
+    },
+    {
+      "id": "EF-RUN-006",
+      "decisions": [
+        "S7-17"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Keep ELIMS_MAX_PARALLEL at one",
+      "criterion": "V-RUN-006",
+      "check": "Inspect configured limit and observe no overlapping leaves",
+      "sources": [
+        "QE-5"
+      ]
+    },
+    {
+      "id": "EF-AI-002",
+      "decisions": [
+        "S5-08"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Add no paid evaluation runs",
+      "criterion": "V-AI-002",
+      "check": "Compare paid evaluation invocations with pre-change baseline",
+      "sources": [
+        "QE-6"
+      ]
+    },
+    {
+      "id": "EF-ASR-001",
+      "decisions": [
+        "S3-12",
+        "S7-19"
+      ],
+      "milestone": "G1",
+      "scope": "Factory and eLIMS",
+      "requirement": "Mandatory assurance shall use a trusted evaluator independent of candidate modifications.",
+      "criterion": "V-ASR-001",
+      "check": "Candidate modifies evaluator; trusted verification still detects seeded failure.",
+      "sources": [
+        "QE-3"
+      ]
+    },
+    {
+      "id": "EF-REC-001",
+      "decisions": [
+        "S3-17",
+        "S4-14",
+        "S7-18"
+      ],
+      "milestone": "G1",
+      "scope": "Factory and eLIMS",
+      "requirement": "Uncertain external effects shall be reconciled before retry.",
+      "criterion": "V-REC-001",
+      "check": "Inject interruption after effect but before receipt; verify no duplicate mutation.",
+      "sources": [
+        "PR-9"
+      ]
+    },
+    {
+      "id": "EF-RUN-001",
+      "decisions": [
+        "S4-06",
+        "S5-08"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Premium execution shall be admitted sequentially within the authorized coordination scope.",
+      "criterion": "V-RUN-001",
+      "check": "Concurrent requests across projects never overlap premium execution.",
+      "sources": []
+    },
+    {
+      "id": "EF-CTX-001",
+      "decisions": [
+        "S5-05",
+        "S5-06"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Context assembly shall preserve mandatory inputs or explicitly block/decompose/reroute.",
+      "criterion": "V-CTX-001",
+      "check": "Exceed context budget and verify no silent omission.",
+      "sources": []
+    },
+    {
+      "id": "EF-KNW-001",
+      "decisions": [
+        "S5-09",
+        "S5-10",
+        "S5-12"
+      ],
+      "milestone": "G4",
+      "scope": "SDK",
+      "requirement": "Document extraction shall retain source revision and stable citation anchors.",
+      "criterion": "V-KNW-001",
+      "check": "Change source revision and verify stale extraction is not reused as current.",
+      "sources": []
+    },
+    {
+      "id": "EF-MIG-001",
+      "decisions": [
+        "S7-11",
+        "S7-23",
+        "S7-30"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Capability ownership shall transfer only after qualified consumer cutover.",
+      "criterion": "V-MIG-001",
+      "check": "Inspect ownership ledger, immutable consumer pin, compatibility evidence and rollback test.",
+      "sources": []
+    },
+    {
+      "id": "EF-MET-005",
+      "decisions": [
+        "S2-05",
+        "S7-04"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Retain existing slash commands or aliases",
+      "criterion": "V-MET-005",
+      "check": "Resolve each old command and compare behavior",
+      "sources": [
+        "QE-7"
+      ]
+    },
+    {
+      "id": "EF-MET-006",
+      "decisions": [
+        "S7-17",
+        "S2-03"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Serialize Chapter 6 verifiers",
+      "criterion": "V-MET-006",
+      "check": "Inspect verifier start and finish order",
+      "sources": [
+        "QE-5"
+      ]
+    },
+    {
+      "id": "EF-REC-007",
+      "decisions": [
+        "S4-13",
+        "S7-18"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Increment the attempt only on explicit retry",
+      "criterion": "V-REC-007",
+      "check": "Compare resume and flow.py retry counters",
+      "sources": [
+        "PR-9",
+        "AC-33"
+      ]
+    },
+    {
+      "id": "EF-REC-008",
+      "decisions": [
+        "S4-13"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Persist a redacted manifest after each chapter on refs/elims/runs/<issue>",
+      "criterion": "V-REC-008",
+      "check": "Start a new run and read the stored checkpoint first",
+      "sources": [
+        "PR-9",
+        "ADR-003.6"
+      ]
+    },
+    {
+      "id": "EF-REC-009",
+      "decisions": [
+        "S4-13"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Push the leaf branch after each passing chapter from Chapter 5",
+      "criterion": "V-REC-009",
+      "check": "Interrupt before next chapter and compare branch SHA",
+      "sources": [
+        "PR-9"
+      ]
+    },
+    {
+      "id": "EF-REC-010",
+      "decisions": [
+        "S4-14"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Discard and report a torn final journal line",
+      "criterion": "V-REC-010",
+      "check": "Truncate the final event and retain every earlier event",
+      "sources": [
+        "PR-9"
+      ]
+    },
+    {
+      "id": "EF-ASR-007",
+      "decisions": [
+        "S3-12",
+        "S7-19"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Require fresh Chapter 6 and 8 checks",
+      "criterion": "V-ASR-007",
+      "check": "Offer a cached success and observe fresh execution",
+      "sources": [
+        "QE-3"
+      ]
+    },
+    {
+      "id": "EF-ASR-008",
+      "decisions": [
+        "S2-10"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Bind reused Chapter 5 checks to candidate tree and inputs",
+      "criterion": "V-ASR-008",
+      "check": "Change either input and reject reuse",
+      "sources": [
+        "QE-3"
+      ]
+    },
+    {
+      "id": "EF-SEC-008",
+      "decisions": [
+        "S7-14",
+        "S3-12"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Exclude candidate execution from every automation credential job",
+      "criterion": "V-SEC-008",
+      "check": "Lint all workflows including trusted delivery against a candidate checkout fixture",
+      "sources": [
+        "OC-1",
+        "ADR-003.3"
+      ]
+    },
+    {
+      "id": "EF-SEC-009",
+      "decisions": [
+        "S7-14",
+        "S4-11"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Disable caching in credential-bearing jobs",
+      "criterion": "V-SEC-009",
+      "check": "Reject cache steps and missing explicit cache disablement",
+      "sources": [
+        "OC-2"
+      ]
+    },
+    {
+      "id": "EF-SEC-010",
+      "decisions": [
+        "S7-14",
+        "S4-11"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Prohibit session cache saves",
+      "criterion": "V-SEC-010",
+      "check": "Insert a save step and require lint failure",
+      "sources": [
+        "OC-2"
+      ]
+    },
+    {
+      "id": "EF-SEC-011",
+      "decisions": [
+        "S7-13"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Independently scan every outgoing sink even on cancellation",
+      "criterion": "V-SEC-011",
+      "check": "Seed split synthetic markers in streams, comments and always-upload paths and block rejected outputs",
+      "sources": [
+        "PR-6"
+      ]
+    },
+    {
+      "id": "EF-SEC-012",
+      "decisions": [
+        "S3-07"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Broker scoped credentials only to authorized consumers",
+      "criterion": "V-SEC-012",
+      "check": "Reject expired or foreign grants",
+      "sources": []
+    },
+    {
+      "id": "EF-SEC-013",
+      "decisions": [
+        "S3-14"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Classify source data before processing",
+      "criterion": "V-SEC-013",
+      "check": "Hold an input missing classification",
+      "sources": []
+    },
+    {
+      "id": "EF-RUN-007",
+      "decisions": [
+        "S4-06"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Enforce per-project admission limits",
+      "criterion": "V-RUN-007",
+      "check": "Exhaust one project quota without consuming another",
+      "sources": []
+    },
+    {
+      "id": "EF-RUN-008",
+      "decisions": [
+        "S4-07"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require termination or effective fencing before reassignment",
+      "criterion": "V-RUN-008",
+      "check": "Expire a lease with a live worker and reject unsafe reassignment",
+      "sources": []
+    },
+    {
+      "id": "EF-RUN-009",
+      "decisions": [
+        "S4-11"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Restrict cache reuse to compatible trust domains",
+      "criterion": "V-RUN-009",
+      "check": "Offer worker cache to privileged execution and reject",
+      "sources": []
+    },
+    {
+      "id": "EF-GOV-006",
+      "decisions": [
+        "S3-16"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Reconcile in-flight effects during suspension",
+      "criterion": "V-GOV-006",
+      "check": "Suspend after remote write and inspect reconciled receipt",
+      "sources": []
+    },
+    {
+      "id": "EF-AI-003",
+      "decisions": [
+        "S5-02"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Require explicit authorization before paid fallback",
+      "criterion": "V-AI-003",
+      "check": "Fail local execution without a grant and observe zero spend",
+      "sources": []
+    },
+    {
+      "id": "EF-PUB-002",
+      "decisions": [
+        "S3-13"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Record intent before conditional publication",
+      "criterion": "V-PUB-002",
+      "check": "Interrupt before dispatch and recover target and precondition",
+      "sources": []
+    },
+    {
+      "id": "EF-PUB-003",
+      "decisions": [
+        "S3-13"
+      ],
+      "milestone": "G1",
+      "scope": "Factory",
+      "requirement": "Reject invalid candidate bundles before publication",
+      "criterion": "V-PUB-003",
+      "check": "Substitute a mismatched digest and observe no external effect",
+      "sources": [
+        "ADR-003.1"
+      ]
+    },
+    {
+      "id": "EF-OPS-003",
+      "decisions": [
+        "S6-13",
+        "S7-28"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Expose typed provider capability failures",
+      "criterion": "V-OPS-003",
+      "check": "Simulate unsupported operation and distinguish denial from retryable failure",
+      "sources": []
+    },
+    {
+      "id": "EF-UX-001",
+      "decisions": [
+        "S6-09",
+        "S6-14"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Restrict Observe access to read-only credentials",
+      "criterion": "V-UX-001",
+      "check": "Compare displayed state to authoritative revision and deny writes",
+      "sources": []
+    },
+    {
+      "id": "EF-KNW-002",
+      "decisions": [
+        "S5-15"
+      ],
+      "milestone": "G4",
+      "scope": "SDK / knowledge",
+      "requirement": "Require explicit authorization for shared project knowledge",
+      "criterion": "V-KNW-002",
+      "check": "Revoke sharing and exclude prior cached hits",
+      "sources": []
+    },
+    {
+      "id": "EF-KNW-003",
+      "decisions": [
+        "S5-20"
+      ],
+      "milestone": "G7",
+      "scope": "Research",
+      "requirement": "Distinguish source facts, interpretation and clinical judgment",
+      "criterion": "V-KNW-003",
+      "check": "Inspect an exported synthesis for separately attributed claims",
+      "sources": []
+    },
+    {
+      "id": "EF-MIG-004",
+      "decisions": [
+        "S7-17",
+        "S4-01"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Separate session, gates, checkpoint and publication responsibilities across runners",
+      "criterion": "V-MIG-004",
+      "check": "Review module dependencies for privilege leaks",
+      "sources": [
+        "ADR-003.7"
+      ]
+    },
+    {
+      "id": "EF-MIG-005",
+      "decisions": [
+        "S4-12",
+        "S4-19"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Preserve Python harness and stream-json adapter without new framework",
+      "criterion": "V-MIG-005",
+      "check": "Replay existing CLI transcripts through the adapter",
+      "sources": [
+        "ADR-003.8"
+      ]
+    },
+    {
+      "id": "EF-SEC-014",
+      "decisions": [
+        "S3-06",
+        "S7-15"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Exclude workflow permission from automation identity",
+      "criterion": "V-SEC-014",
+      "check": "Inspect effective grants after provisioning and rotation",
+      "sources": [
+        "ADR-003.2"
+      ]
+    },
+    {
+      "id": "EF-SEC-015",
+      "decisions": [
+        "S3-12"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Load plugins and hooks from read-only base content",
+      "criterion": "V-SEC-015",
+      "check": "Modify a candidate hook and verify base digest executes",
+      "sources": [
+        "ADR-003.3"
+      ]
+    },
+    {
+      "id": "EF-SEC-016",
+      "decisions": [
+        "S3-07"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Disable credential persistence at session checkout",
+      "criterion": "V-SEC-016",
+      "check": "Inspect checkout configuration and Git state for retained grants",
+      "sources": [
+        "PR-1"
+      ]
+    },
+    {
+      "id": "EF-SEC-017",
+      "decisions": [
+        "S7-15"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Retire legacy PAT after App validation",
+      "criterion": "V-SEC-017",
+      "check": "Inspect revocation record and failed reuse after cutover",
+      "sources": [
+        "ADR-003.2"
+      ]
+    },
+    {
+      "id": "EF-PUB-004",
+      "decisions": [
+        "S3-13",
+        "S7-14"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Route all GitHub mutations through the trusted job",
+      "criterion": "V-PUB-004",
+      "check": "Request a session write and observe blocked verdict requesting runner action",
+      "sources": [
+        "ADR-003.1",
+        "PR-2"
+      ]
+    },
+    {
+      "id": "EF-REC-011",
+      "decisions": [
+        "S4-14"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Limit moved-head merge recovery to one updated retry",
+      "criterion": "V-REC-011",
+      "check": "Move the integration head twice and observe a block",
+      "sources": [
+        "PR-8"
+      ]
+    },
+    {
+      "id": "EF-REC-012",
+      "decisions": [
+        "S7-18"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Start a new run on absent manifest or changed identity",
+      "criterion": "V-REC-012",
+      "check": "Exercise both conditions and compare run IDs",
+      "sources": [
+        "PR-7"
+      ]
+    },
+    {
+      "id": "EF-REC-013",
+      "decisions": [
+        "S7-18"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Keep legacy artifact manifests readable",
+      "criterion": "V-REC-013",
+      "check": "Load a legacy fixture without granting publication",
+      "sources": [
+        "PR-9"
+      ]
+    },
+    {
+      "id": "EF-GOV-007",
+      "decisions": [
+        "S3-04"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Require gate-owner review or owner-applied elims-approved or elims-accepted label bound to commit or SHA-256",
+      "criterion": "V-GOV-007",
+      "check": "Reject a forged approved_by field and automation-applied labels",
+      "sources": [
+        "PR-3",
+        "ADR-003.4"
+      ]
+    },
+    {
+      "id": "EF-GOV-008",
+      "decisions": [
+        "S3-02"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Limit planning answers to gate owners and allow automation identity only for notes",
+      "criterion": "V-GOV-008",
+      "check": "Compare the same bot identity on an answer and a note",
+      "sources": [
+        "PR-6"
+      ]
+    },
+    {
+      "id": "EF-GOV-009",
+      "decisions": [
+        "S3-03"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Retain human acceptance for approved infrastructure changes",
+      "criterion": "V-GOV-009",
+      "check": "Declare authorized infrastructure and reject automatic acceptance",
+      "sources": [
+        "PR-4",
+        "ADR-003.5"
+      ]
+    },
+    {
+      "id": "EF-MET-007",
+      "decisions": [
+        "S2-05"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Provide a negative case per definition rule",
+      "criterion": "V-MET-007",
+      "check": "Cover YAML, keys, types, names, description length, references, built-in collisions and invocation restrictions",
+      "sources": [
+        "PR-10"
+      ]
+    },
+    {
+      "id": "EF-RUN-010",
+      "decisions": [
+        "S4-03"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Apply outcome-specific retry limits",
+      "criterion": "V-RUN-010",
+      "check": "Allow timeout and max-turns once, transient and cancellation within budget, errors never",
+      "sources": [
+        "PR-8"
+      ]
+    },
+    {
+      "id": "EF-OPS-004",
+      "decisions": [
+        "S4-17"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Preserve schema 2 usage and extend session metrics",
+      "criterion": "V-OPS-004",
+      "check": "Check parent links, agent timing, permission denials and API retry counts",
+      "sources": [
+        "PR-11"
+      ]
+    }
+  ]
+}
