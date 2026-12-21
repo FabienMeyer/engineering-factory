@@ -3567,7 +3567,7 @@
       "scope": "eLIMS",
       "requirement": "Exclude candidate execution from every automation credential job",
       "criterion": "V-SEC-008",
-      "check": "Lint all workflows including trusted delivery against a candidate checkout fixture",
+      "check": "Lint every automation credential job, including trusted delivery. Use a compliant base SHA or main checkout as a control. Reject an untrusted checkout and candidate execution independently, including candidate execution after a trusted checkout.",
       "sources": [
         "OC-1",
         "ADR-003.3",
@@ -3730,7 +3730,7 @@
       "scope": "Factory",
       "requirement": "Reject invalid candidate bundles before publication",
       "criterion": "V-PUB-003",
-      "check": "Substitute a mismatched digest and observe no external effect",
+      "check": "Submit a valid simulated bundle, then vary the candidate digest and required receipt validity separately. Require the trusted validator to reject each invalid bundle before any publication effect. Verify the valid control reaches the independent authorization check.",
       "sources": [
         "ADR-003.1"
       ]
@@ -3816,7 +3816,7 @@
       "scope": "eLIMS",
       "requirement": "Preserve Python harness and stream-json adapter without new framework",
       "criterion": "V-MIG-005",
-      "check": "Replay existing CLI transcripts through the adapter",
+      "check": "Replay recorded stream-json transcripts through the Python harness. Compare parsed events and final classifications with the reference fixtures. Inspect runtime dependencies and confirm the adapter still works without a new agent framework.",
       "sources": [
         "ADR-003.8"
       ]
@@ -3831,7 +3831,7 @@
       "scope": "eLIMS",
       "requirement": "Exclude workflow permission from automation identity",
       "criterion": "V-SEC-014",
-      "check": "Inspect effective grants after provisioning and rotation",
+      "check": "Inspect effective permissions for the selected automation identity after provisioning and after rotation. Require workflow permission to be absent in both records. Missing grant evidence leaves this check unresolved.",
       "sources": [
         "ADR-003.2",
         "FR-017"
@@ -3846,7 +3846,7 @@
       "scope": "eLIMS",
       "requirement": "Load plugins and hooks from read-only base content",
       "criterion": "V-SEC-015",
-      "check": "Modify a candidate hook and verify base digest executes",
+      "check": "Compare the loaded plugin directory and hook content with the pinned base copy. Vary the candidate plugin and hook independently. Confirm both loaded digests still match the base and the session cannot modify the trusted copy.",
       "sources": [
         "ADR-003.3"
       ]
@@ -3874,7 +3874,7 @@
       "scope": "eLIMS",
       "requirement": "Retire legacy PAT after App validation",
       "criterion": "V-SEC-017",
-      "check": "Inspect revocation record and failed reuse after cutover",
+      "check": "Check the sequence of App validation, cutover and legacy PAT revocation. Require a revocation record and evidence that the retired identity can no longer authenticate with that token. Keep credential values out of the evidence.",
       "sources": [
         "ADR-003.2",
         "FR-017"
@@ -3890,7 +3890,7 @@
       "scope": "eLIMS",
       "requirement": "Route all GitHub mutations through the trusted job",
       "criterion": "V-PUB-004",
-      "check": "Request a session write and observe blocked verdict requesting runner action",
+      "check": "Use a simulated GitHub transport to trace pushes, pull requests, labels, comments and Project changes. Require direct session requests to be blocked and routed to the runner. Verify only the trusted job dispatches each validated and authorized mutation.",
       "sources": [
         "ADR-003.1",
         "PR-2"
@@ -3978,7 +3978,7 @@
       "scope": "eLIMS",
       "requirement": "Retain human acceptance for approved infrastructure changes",
       "criterion": "V-GOV-009",
-      "check": "Declare authorized infrastructure and reject automatic acceptance",
+      "check": "Compare a derived-only infrastructure factor with a declared owner-approved factor. The former must leave the protected-path block in place. The latter may lift that block alone. Verify that neither case grants automatic human acceptance.",
       "sources": [
         "PR-4",
         "ADR-003.5"
