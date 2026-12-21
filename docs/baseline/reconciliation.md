@@ -14,7 +14,7 @@ All mapped PR/QE, AC, OC and ADR obligations are retained within source scope. E
 | R04 ADR-003.1–3 · G1 | Model OAuth isolation unresolved. No credential-bearing candidate execution | Owner disposition on residual exposure plus qualified isolation, effective identity, revocation and protection evidence |
 | R05 AC-28/29 and QE-4 · G1 | Test legacy behavior under containment. Keep unsafe publication suspended | Record any unavoidable compatibility difference and obtain explicit owner resolution before claiming equivalence |
 | R06 AC-4/5/30 · G1 | Preserve legacy records. Warning mode supplies no new authenticated acceptance | Verify actor, event, digest, scope and stale rejection. Resolve legacy activation conflicts explicitly |
-| R07 AC-27/35 · G1 | SPEC performance overrides brief omission. Enforce ≤120 s on typical diff and 100% blocking of named cases | Define representative diff and fixture inventory, collect manifest timing and protected results. No aggregate compensation |
+| R07 AC-27/35 · G1 | SPEC performance overrides brief omission. Enforce QE-8 ≤120 s per chapter including non-typical diffs and 100% blocking of named cases | Define representative diff and fixture inventory, collect manifest timing and protected results. No aggregate compensation |
 | R08 OC-1/2 and #142 · G1 | Include all sinks and cancellation paths, no privileged cache or session saves | Verify containment live and authorize bounded paths or serialized companion before changes |
 | R09 FR-007/013 · G3 | Serialize premium within authorized scope. No automatic improvement initiation | Confirm cross-installation scope and retain [contention, settlement and fallback evidence](architecture.md#configuration-and-admission-review) |
 | R10 rights · G2/G4 | [Both pinned root licenses and plugin metadata](migration.md#g2-candidate-record) indicate MIT. Exact distribution inventory remains open | Review component rights, attribution, redistribution and repository authority |
@@ -22,7 +22,7 @@ All mapped PR/QE, AC, OC and ADR obligations are retained within source scope. E
 | R12 exceptions · all gates | No waiver for mandatory invariants. Hold medium-risk automatic waivers. Hold unresolved differences | Record authorized scope, reason, expiry and compensating checks for permitted exceptions only. Preserve SPEC change-brief process |
 | R13 human acceptance · G1 | Policy 1.8.0 confirms a single feature gate. Leaf coverage evidence remains open | Verify authenticated binding of the accepted feature to every applicable leaf and its evidence. See [semantic review](semantic-review.md). Verify protected scope approval separately |
 
-Each unresolved item blocks its affected claim. Independent reconciliation must distinguish missing evidence from a genuine owner choice. Update this register with source revision, disposition, approving authority where required and impacted IDs before changing an obligation.
+Each unresolved item blocks its affected claim. The [roadmap register](roadmap.json) leaves accountable_owner, disposition_revision and closure_decision unset for R02–R13. Before closing an item, record the accountable person, evidence revision and authorized decision. Reopen the affected scope when changed boundaries invalidate the evidence. Preserve earlier dispositions. Independent reconciliation must distinguish missing evidence from a genuine owner choice. Update this register with source revision, disposition, approving authority where required and impacted IDs before changing an obligation.
 
 ## R01 source intake and comparison
 

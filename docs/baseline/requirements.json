@@ -766,7 +766,7 @@
       "scope": "eLIMS",
       "requirement": "Retain scoped performance limits",
       "criterion": "V-NORM-S4-18-01",
-      "check": "Reject a typical eLIMS check above 120 seconds",
+      "check": "Reject any measured eLIMS chapter above 120 seconds of deterministic post-session checks, including outside the typical sample.",
       "sources": []
     },
     {
@@ -2059,7 +2059,7 @@
       "scope": "eLIMS",
       "requirement": "Enforce original mandatory thresholds",
       "criterion": "V-NORM-S7-20-01",
-      "check": "Reject a single AC-35 miss or a typical AC-27 overrun",
+      "check": "Reject a single AC-35 miss or a QE-8 chapter overrun. Require the AC-27 typical-diff manifest record separately.",
       "sources": []
     },
     {
@@ -2453,7 +2453,7 @@
       "scope": "Baseline",
       "requirement": "Keep risks current with ownership and mitigation",
       "criterion": "V-NORM-S7-52-01",
-      "check": "Reopen affected risks after a boundary change",
+      "check": "Require an accountable owner, evidence revision and decision before closing an affected risk. Reopen it when a boundary change invalidates its disposition.",
       "sources": []
     },
     {
@@ -3162,9 +3162,9 @@
       ],
       "milestone": "G1",
       "scope": "eLIMS",
-      "requirement": "Record typical-diff post-session check time in the manifest and enforce at most 120 seconds per chapter",
+      "requirement": "Limit deterministic post-session checks to 120 seconds per eLIMS chapter and record the typical-diff AC-27 measurement in the manifest",
       "criterion": "V-ASR-004",
-      "check": "A chapter with a typical diff → The post-session checks run → They take at most 2 minutes (measured, recorded in the run manifest). Require reference diff size and measured interval. Accept exactly 120 seconds and reject any longer interval or missing measurement",
+      "check": "A chapter with a typical diff → The post-session checks run → They take at most 2 minutes (measured, recorded in the run manifest). Require reference diff size and measured interval. Accept exactly 120 seconds and reject any longer interval or missing measurement for AC-27. Also review a non-typical chapter exceeding the limit. Hold G1 on any confirmed overrun even when the typical sample passes.",
       "sources": [
         "AC-27",
         "QE-8",

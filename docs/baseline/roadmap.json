@@ -20,7 +20,7 @@
       "name": "secure reference",
       "entry": "G0 and bounded eLIMS authority, starting with #142",
       "exit": "Track A dependencies, protected evaluation, redaction across all sinks, identity, isolation, recovery and applicable AC/OC evidence",
-      "hold": "Any unsafe job, unverified effective access, stale result or failed mandatory control",
+      "hold": "Any unsafe job, unverified effective access, stale result or failed mandatory control or any confirmed QE-8 overrun, including outside the typical sample",
       "prior_reviews": [
         "G0"
       ],
@@ -217,7 +217,10 @@
         "EF-NORM-S3-05-01",
         "EF-NORM-S1-06-01"
       ],
-      "evidence": "Approved precedence and effective-value examples for conflicting layers"
+      "evidence": "Approved precedence and effective-value examples for conflicting layers",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R03",
@@ -237,7 +240,10 @@
         "EF-UX-002",
         "EF-NORM-S7-44-01"
       ],
-      "evidence": "Minimum Essential GUI disposition and independent consumer reports"
+      "evidence": "Minimum Essential GUI disposition and independent consumer reports",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R04",
@@ -254,7 +260,10 @@
         "EF-SEC-017",
         "EF-PUB-005"
       ],
-      "evidence": "Model credential isolation, actual grants and owner disposition"
+      "evidence": "Model credential isolation, actual grants and owner disposition",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R05",
@@ -269,7 +278,10 @@
         "EF-REC-013",
         "EF-DEP-002"
       ],
-      "evidence": "Contained flag and revert reports with unsafe publication disabled"
+      "evidence": "Contained flag and revert reports with unsafe publication disabled",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R06",
@@ -285,7 +297,10 @@
         "EF-NORM-S3-13-01",
         "EF-PUB-002"
       ],
-      "evidence": "Authorized event and digest with forged, stale and automation rejection records"
+      "evidence": "Authorized event and digest with forged, stale and automation rejection records",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R07",
@@ -297,7 +312,10 @@
         "EF-ASR-005",
         "EF-NORM-S7-20-01"
       ],
-      "evidence": "Reference diff, measured interval and protected case inventory with outcomes"
+      "evidence": "QE-8 ceiling per chapter, AC-27 typical-diff manifest timing, non-typical overrun check and protected AC-35 results",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R08",
@@ -312,7 +330,10 @@
         "EF-SEC-011",
         "EF-SEC-018"
       ],
-      "evidence": "Authorized writer coverage, independent scan and upload selection evidence"
+      "evidence": "Authorized writer coverage, independent scan and upload selection evidence",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R09",
@@ -333,7 +354,10 @@
         "EF-NORM-S7-68-01",
         "EF-RUN-008"
       ],
-      "evidence": "Authorized coordination boundary, two-project overlap and fencing traces, reconciled reservations, paid fallback decisions and passive collection controls"
+      "evidence": "Authorized coordination boundary, two-project overlap and fencing traces, reconciled reservations, paid fallback decisions and passive collection controls",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R10",
@@ -352,7 +376,10 @@
         "EF-MIG-001",
         "EF-MIG-006"
       ],
-      "evidence": "Component rights, attribution, permitted distribution and repository scope"
+      "evidence": "Component rights, attribution, permitted distribution and repository scope",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R11",
@@ -369,7 +396,10 @@
         "EF-NORM-S7-49-01",
         "EF-NORM-S7-69-01"
       ],
-      "evidence": "Platform evidence, restore objectives, corpus, user tasks and available capacity by claim"
+      "evidence": "Platform evidence, restore objectives, corpus, user tasks and available capacity by claim",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R12",
@@ -388,7 +418,10 @@
         "EF-NORM-S7-72-01",
         "EF-NORM-S7-63-01"
       ],
-      "evidence": "Exception authority, expiry, compensating evidence and invariant rejection cases"
+      "evidence": "Exception authority, expiry, compensating evidence and invariant rejection cases",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     },
     {
       "id": "R13",
@@ -402,7 +435,10 @@
         "EF-SEC-006",
         "EF-NORM-S7-55-01"
       ],
-      "evidence": "Protected scope approval and authenticated feature acceptance covering exact leaf evidence"
+      "evidence": "Protected scope approval and authenticated feature acceptance covering exact leaf evidence",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
     }
   ],
   "reference": {
@@ -410,5 +446,6 @@
     "factory_documentation": "f3aaa95b5ef6eda955ad40352d41abc2457f8a4c",
     "elims": "77522f62c591793031af76857e43702f616854c5",
     "decision": "Owner selected GitHub documents as the official consolidation reference. Historical gaps retained. No original archive or session transcript required for G0."
-  }
+  },
+  "review_item_tracking": "R02–R13 null fields denote unrecorded assignments and decisions. Before closure record the named accountable owner, evidence revision and authorized disposition. Reopen affected claims when a boundary changes. Preserve prior decisions in history."
 }

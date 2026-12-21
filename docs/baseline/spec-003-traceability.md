@@ -42,7 +42,7 @@ Source: eLIMS SPEC-003, pinned revision 77522f62c591793031af76857e43702f616854c5
 
 ## Reconciliation findings
 
-- AC-27 explicitly requires typical-diff post-session checks within 120 seconds, measured and recorded. Retain for eLIMS; no universal Factory threshold inferred.
+- PRD-003 QE-8 and SPEC-003 post-session rules limit deterministic overhead to 120 seconds per eLIMS chapter. AC-27 additionally requires a measured typical diff recorded in the manifest. A passing sample cannot offset a confirmed overrun elsewhere. Hold G1, retain the offending interval and diff, investigate and reassess. A missing AC-27 record leaves coverage incomplete. No universal Factory threshold is inferred.
 - AC-35 requires 100% blocking of specified adversarial regression cases; not a claim of universal security.
 - AC-28/29 compatibility must be reconciled with fail-closed publication suspension; no insecure activation authorized.
 - AC-34 requires real runtime evidence; offline tests alone are insufficient.
