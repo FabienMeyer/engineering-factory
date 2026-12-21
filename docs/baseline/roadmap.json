@@ -228,7 +228,13 @@
         "EF-NORM-S6-09-01",
         "EF-NORM-S6-10-01",
         "EF-UX-001",
-        "EF-NORM-S7-68-01"
+        "EF-NORM-S7-68-01",
+        "EF-NORM-S6-11-01",
+        "EF-NORM-S6-14-01",
+        "EF-NORM-S6-19-01",
+        "EF-NORM-S6-36-01",
+        "EF-UX-002",
+        "EF-NORM-S7-44-01"
       ],
       "evidence": "Minimum Essential GUI disposition and independent consumer reports"
     },
@@ -241,7 +247,11 @@
         "EF-NORM-S7-14-01",
         "EF-NORM-S3-08-01",
         "EF-SEC-001",
-        "EF-SEC-014"
+        "EF-SEC-014",
+        "EF-NORM-S7-15-01",
+        "EF-NORM-S7-16-01",
+        "EF-SEC-017",
+        "EF-PUB-005"
       ],
       "evidence": "Model credential isolation, actual grants and owner disposition"
     },
@@ -254,7 +264,9 @@
         "EF-MIG-002",
         "EF-MIG-003",
         "EF-NORM-S7-21-01",
-        "EF-SEC-017"
+        "EF-SEC-017",
+        "EF-REC-013",
+        "EF-DEP-002"
       ],
       "evidence": "Contained flag and revert reports with unsafe publication disabled"
     },
@@ -267,7 +279,10 @@
         "EF-GOV-001",
         "EF-GOV-002",
         "EF-GOV-005",
-        "EF-GOV-007"
+        "EF-GOV-007",
+        "EF-NORM-S6-16-01",
+        "EF-NORM-S3-13-01",
+        "EF-PUB-002"
       ],
       "evidence": "Authorized event and digest with forged, stale and automation rejection records"
     },
@@ -328,7 +343,13 @@
       "controls": [
         "EF-NORM-S7-35-01",
         "EF-NORM-S5-18-01",
-        "EF-NORM-S7-38-01"
+        "EF-NORM-S7-38-01",
+        "EF-NORM-S7-23-01",
+        "EF-NORM-S7-28-01",
+        "EF-NORM-S7-29-01",
+        "EF-NORM-S7-30-01",
+        "EF-MIG-001",
+        "EF-MIG-006"
       ],
       "evidence": "Component rights, attribution, permitted distribution and repository scope"
     },

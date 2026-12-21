@@ -43,3 +43,17 @@ Before scheduling #142, resolve [output ownership and verification](redaction-re
 The allocation covers 318 records once. It does not count passes. Review earlier results for continued validity and apply later controls early when a product already claims the capability. For example G5 reviews the two-consumer demonstration behind R03 at G6 and inherits the premium coordination constraints from G3. R12 governs exception handling across all milestones. Its presence does not require requesting a waiver.
 
 G7 has six claim-specific routes. Hybrid retrieval belongs to SDK and knowledge capabilities. Its evaluation does not gate the lexical SDK baseline. Remote access, independent applications and user studies inherit their own applicable product controls. Empty predecessor lists convey no authorization. Complete expansion still needs scoped requirements before a readiness claim.
+
+## Essential review boundaries
+
+The [audit](../audits/2026-12-17-factory-v0.3-audit.md) sections 3, 6 and 10 support a read-only Observe capability. The proposed tasks below make R03 testable without deciding the minimum GUI release scope. S6-16 and S6-17 describe separately governed capabilities. A visible approval request gives the viewer no approval authority.
+
+| Claim | Proposed demonstration | Hold the claim if |
+|---|---|---|
+| G3 governed loop | Follow a leaf from intake through its evidence and disposition. Compare equivalent CLI and local web queries using the same project, service version and principal. | The projection disagrees with authoritative state or the candidate cannot identify the revision shown. |
+| Observe | Locate a blocked leaf, its reason, dependency, evidence and freshness on desktop and tablet. Disconnect, reconnect and revoke project access. | A stale result appears current, a previous project remains visible after revocation, or the viewer can mutate state. |
+| Optional operator actions | If claimed, route the typed request through a trusted service. Compare a valid event with an expired grant and changed target. | A direct state write, stale decision or inherited viewer privilege is accepted. |
+| G5 independent adoption | Compare two distinct real projects using the same immutable Factory release candidate. Review integration changes, data boundaries and contention under R09. | The second consumer is a copy, uses only the SDK, needs a core edit or has a different pin. |
+| G6 release | Confirm the approved GUI scope, current two-consumer evidence, rights, documentation and rollback. Obtain the separate release decision. | Any applicable boundary remains unassessed. Release approval alone cannot activate remote access or a workflow. |
+
+For each consumer retain an authorized project reference, product role, candidate digest, integration revision, configuration provenance, contract version, isolated workspace, storage and credential evidence, exercised task, acceptance record and rollback pin. Use redacted references in shared records. Compare both consumers against the same artifact and collect a joint contention trace. An isolated trial in each project cannot show contention. The project owner retains responsibility for project-specific system and physical acceptance.

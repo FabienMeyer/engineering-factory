@@ -10,7 +10,7 @@ All mapped PR/QE, AC, OC and ADR obligations are retained within source scope. E
 |---|---|---|
 | R01 source fidelity · G0 | Keep original-source coverage open | Verify archive digest and members, compare session records clause by clause, record additions, differences and independent review |
 | R02 FR-005 · G3 | Mandatory restrictions prevail. Hold ambiguous settings | Confirm permitted overrides, precedence and unset semantics against the [configuration cases](architecture.md#configuration-and-admission-review) |
-| R03 FR-009/014 · G3/G6 | CLI first, Observe read-only, Essential candidate distinct from release | Confirm minimum GUI functions. Demonstrate two independent Factory consumers for release |
+| R03 FR-009/014 · G3/G6 | CLI first, Observe read-only, Essential candidate distinct from release | Review [Observe tasks and consumer evidence](roadmap.md#essential-review-boundaries). Confirm minimum GUI functions and demonstrate two independent Factory consumers for release |
 | R04 ADR-003.1–3 · G1 | Model OAuth isolation unresolved. No credential-bearing candidate execution | Owner disposition on residual exposure plus qualified isolation, effective identity, revocation and protection evidence |
 | R05 AC-28/29 and QE-4 · G1 | Test legacy behavior under containment. Keep unsafe publication suspended | Record any unavoidable compatibility difference and obtain explicit owner resolution before claiming equivalence |
 | R06 AC-4/5/30 · G1 | Preserve legacy records. Warning mode supplies no new authenticated acceptance | Verify actor, event, digest, scope and stale rejection. Resolve legacy activation conflicts explicitly |

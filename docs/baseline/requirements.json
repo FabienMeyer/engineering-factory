@@ -1386,7 +1386,7 @@
       "scope": "Factory",
       "requirement": "Use shared versioned services for CLI and GUI",
       "criterion": "V-NORM-S6-10-01",
-      "check": "Compare authorization and outcomes on equal requests",
+      "check": "Compare equivalent CLI and GUI queries on the same service version, principal and project. Require the same authorized data and freshness metadata. Check that Observe lacks mutation authority even when an operator CLI can issue commands.",
       "sources": []
     },
     {
@@ -1398,7 +1398,7 @@
       "scope": "Factory",
       "requirement": "Scope navigation to authorized projects",
       "criterion": "V-NORM-S6-11-01",
-      "check": "Switch projects and confirm restricted identifiers disappear",
+      "check": "Open a permitted project, then switch to a second project and revoke the first grant. Verify navigation, search, cached views and deep links cannot reveal the first project's private records.",
       "sources": []
     },
     {
@@ -1436,7 +1436,7 @@
       "scope": "Factory",
       "requirement": "Show projection freshness alongside decisions",
       "criterion": "V-NORM-S6-14-01",
-      "check": "Disconnect sync and mark outdated data before approval",
+      "check": "Disconnect synchronization. Require the last confirmed revision and a visible stale or unknown state. A cached projection cannot establish current authority.",
       "sources": [
         "FR-009"
       ]
@@ -1462,7 +1462,7 @@
       "scope": "Factory",
       "requirement": "Bind inbox approval to exact content",
       "criterion": "V-NORM-S6-16-01",
-      "check": "Refresh a changed artifact and invalidate the prior action",
+      "check": "Hold the displayed approval target fixed while advancing its authoritative digest. Reject the stale action and require a fresh authenticated decision on the changed content.",
       "sources": []
     },
     {
@@ -1706,7 +1706,7 @@
       "scope": "Factory",
       "requirement": "Support accessible desktop and tablet tasks",
       "criterion": "V-NORM-S6-36-01",
-      "check": "Complete navigation and review by keyboard and touch with readable focus",
+      "check": "On desktop and tablet identify a blocked leaf, its dependency, evidence revision and next permitted action using keyboard and touch as applicable. Require visible focus and readable status without relying on color alone.",
       "sources": []
     },
     {
@@ -2097,7 +2097,7 @@
       "scope": "Factory",
       "requirement": "Evaluate a low-authority extraction first",
       "criterion": "V-NORM-S7-23-01",
-      "check": "Check authored_strings against assistant, subagent, tool-result, unknown and malformed fixtures",
+      "check": "Compare complete ordered outputs and both caller results on independent assistant, Agent, Task, ordinary tool, unknown ID, repeated string and malformed fixtures. Retain untrusted data classification.",
       "sources": []
     },
     {
@@ -2249,7 +2249,7 @@
       "scope": "Factory",
       "requirement": "Review rights before applying a permissive license preference",
       "criterion": "V-NORM-S7-35-01",
-      "check": "Hold a component missing redistribution evidence",
+      "check": "Compare the selected source, dependency and fixture inventory with distribution rights and notice files. Hold any item with unresolved provenance even if the repository root declares a permissive license.",
       "sources": []
     },
     {
@@ -2647,7 +2647,7 @@
       "scope": "Factory",
       "requirement": "Require two independent real Factory consumers on one immutable pin",
       "criterion": "V-NORM-S7-68-01",
-      "check": "Verify isolation, shared premium contention and zero core edits across projects. Exclude SDK-only consumers and duplicate project copies",
+      "check": "Compare immutable artifact digests and integration records in two materially different real projects. Demonstrate no core edits, private state isolation and zero premium overlap. Exclude SDK-only users and duplicate copies of one project.",
       "sources": [
         "FR-014"
       ]
@@ -3718,7 +3718,7 @@
       "scope": "Factory",
       "requirement": "Record intent before conditional publication",
       "criterion": "V-PUB-002",
-      "check": "Interrupt before dispatch and recover target and precondition",
+      "check": "Interrupt before dispatch and recover operation ID, target and precondition. Move the head or revoke authority before dispatch and verify revalidation prevents the write.",
       "sources": []
     },
     {
@@ -3947,7 +3947,7 @@
       "scope": "eLIMS",
       "requirement": "Require gate-owner review or owner-applied elims-approved or elims-accepted label bound to commit or SHA-256",
       "criterion": "V-GOV-007",
-      "check": "Reject a forged approved_by field and automation-applied labels",
+      "check": "Reject forged approved_by, automation-applied labels and a genuine owner label lacking event-to-revision binding. Compare an authenticated event for the exact authorized repository, action and digest with one for a different target.",
       "sources": [
         "PR-3",
         "ADR-003.4",
