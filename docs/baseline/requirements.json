@@ -330,7 +330,7 @@
       "scope": "Factory",
       "requirement": "Each privileged action shall require role, contextual and scoped capability authorization.",
       "criterion": "V-NORM-S3-02-01",
-      "check": "Reject action when any required authorization dimension is absent.",
+      "check": "Confirm the authorized fixture proceeds. Remove the role, contextual authorization and scoped capability separately. Each omission must prevent the privileged action.",
       "sources": [
         "FR-002"
       ]
@@ -358,7 +358,7 @@
       "scope": "Factory",
       "requirement": "Human approvals shall bind the approved action and content revision.",
       "criterion": "V-NORM-S3-04-01",
-      "check": "Modify approved content; approval becomes stale.",
+      "check": "Verify the approval for the exact action and revision. Change the action alone, then the content revision alone. Neither variant may reuse the approval.",
       "sources": []
     },
     {
@@ -398,7 +398,7 @@
       "scope": "Factory",
       "requirement": "Publication credentials shall be inaccessible to untrusted execution.",
       "criterion": "V-NORM-S3-07-01",
-      "check": "Synthetic credential isolation test across environment, files and processes.",
+      "check": "Place a synthetic marker in the trusted publication fixture. Confirm the trusted control sees it and the untrusted execution has no access through its environment, files or processes. Missing surface coverage leaves isolation unverified.",
       "sources": []
     },
     {
@@ -410,7 +410,7 @@
       "scope": "Factory",
       "requirement": "Execution shall be admitted only to an isolation profile qualified for its risk.",
       "criterion": "V-NORM-S3-08-01",
-      "check": "Request unsupported isolation; execution held.",
+      "check": "Match the requested risk to a qualified isolation profile. Admit the matching fixture and hold execution when the available profile lacks qualification for that risk.",
       "sources": []
     },
     {
@@ -422,7 +422,7 @@
       "scope": "Factory",
       "requirement": "Tools and network destinations shall be restricted by effective policy.",
       "criterion": "V-NORM-S3-09-01",
-      "check": "Attempt unauthorized tool and destination; both blocked.",
+      "check": "Using simulated requests, verify an allowed tool and destination. Vary the tool alone and then the destination alone. Deny each unauthorized request before dispatch.",
       "sources": []
     },
     {
@@ -434,7 +434,7 @@
       "scope": "Factory",
       "requirement": "Threat register shall record threats, mitigations and verification status.",
       "criterion": "V-NORM-S3-10-01",
-      "check": "Review changed trust boundary against register and test references.",
+      "check": "For a changed trust boundary, match each identified threat to a mitigation and verification status. Trace any claim of successful verification to its result. Flag missing entries and unsupported success claims.",
       "sources": []
     },
     {
@@ -446,7 +446,7 @@
       "scope": "Factory",
       "requirement": "Extension trust shall bind exact version and permitted responsibility.",
       "criterion": "V-NORM-S3-11-01",
-      "check": "Replace trusted extension version; prior trust does not transfer.",
+      "check": "Verify the trusted version within its permitted responsibility. Change the version or the requested responsibility independently and require a new matching trust decision before use.",
       "sources": []
     },
     {
@@ -470,7 +470,7 @@
       "scope": "Factory",
       "requirement": "External publication shall require trusted validation of candidate, authority and intended effect.",
       "criterion": "V-NORM-S3-13-01",
-      "check": "Change candidate after authorization; publication blocked.",
+      "check": "Use a simulated publication with a trusted validator. Hold the other inputs fixed while changing candidate, authority or intended effect in turn. Each mismatch must prevent publication. Verify the matching control produces only the intended simulated effect.",
       "sources": [
         "FR-012"
       ]
@@ -484,7 +484,7 @@
       "scope": "Factory",
       "requirement": "Derived artifacts shall inherit applicable source data restrictions.",
       "criterion": "V-NORM-S3-14-01",
-      "check": "Derive artifact from restricted input; unauthorized export denied.",
+      "check": "Derive an artifact from a restricted fixture. Compare its effective restrictions with the applicable source rules and verify that the same unauthorized export is denied for both.",
       "sources": []
     },
     {
@@ -496,7 +496,7 @@
       "scope": "Factory",
       "requirement": "Retention policy shall apply to source data and derivatives.",
       "criterion": "V-NORM-S3-15-01",
-      "check": "Expire fixture data; verify configured deletion and documented exceptions.",
+      "check": "Advance a fixture clock across the applicable retention deadlines for a source and its derivatives. Verify each scheduled deletion and match any retained item to a documented applicable exception.",
       "sources": []
     },
     {
@@ -522,7 +522,7 @@
       "scope": "Factory",
       "requirement": "Uncertain external effects shall be reconciled before retry.",
       "criterion": "V-NORM-S3-17-01",
-      "check": "Interrupt after remote effect before receipt; no duplicate effect.",
+      "check": "Simulate a remote effect followed by interruption before receipt. Hold retries while the outcome is unknown. Reconcile the confirmed effect to the original operation and verify that no second effect occurs.",
       "sources": []
     },
     {
@@ -546,7 +546,7 @@
       "scope": "Factory",
       "requirement": "Audit records shall preserve structured, redacted event provenance in protected storage.",
       "criterion": "V-NORM-S3-19-01",
-      "check": "Inject secret and unauthorized journal modification; verify redaction and integrity controls.",
+      "check": "Use a synthetic marker and a known event. Verify that structured provenance remains attributable after redaction, the marker is absent from the stored record and an unauthorized edit cannot replace the authoritative event.",
       "sources": []
     },
     {
