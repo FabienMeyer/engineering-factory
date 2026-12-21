@@ -1,6 +1,6 @@
 # G1 reference review — eLIMS ISSUE-301
 
-**Disposition: reconcile existing work before scheduling.** This read-only follow-up is outside the accepted G0 snapshot. The [published ticket #142](https://github.com/FabienMeyer/elims/issues/142) is open. [PR #170](https://github.com/FabienMeyer/elims/pull/170) was already merged into eLIMS main at 2026-12-19T15:52:12Z. The merge and the ticket state are separate facts. Do not recreate the patch, close the ticket or advance its successors from the merge alone.
+**Qualification revision confirmed. G1 remains open.** See the [owner decision](#qualification-revision-for-issue-301). This read-only follow-up is outside the accepted G0 snapshot. The [published ticket #142](https://github.com/FabienMeyer/elims/issues/142) is open. [PR #170](https://github.com/FabienMeyer/elims/pull/170) was already merged into eLIMS main at 2026-12-19T15:52:12Z. The merge and the ticket state are separate facts. Do not recreate the patch, close the ticket or advance its successors from the merge alone.
 
 ## Revision inventory
 
@@ -125,6 +125,14 @@ Temporary evidence fingerprints (SHA-256) identify this run. The private fixture
 | Independent reader | `6c1c3a511165b1bbbd3b45178da4c92dfcf7fe4aca705a78e24c78544b2dc8e6` |
 | Final pytest log | `72bfc93242a61518ef3aece8bf9ec5a80fe01f07250484ac5dc380e6c8c4edb5` |
 
-The [GitHub comparison](https://github.com/FabienMeyer/elims/compare/77522f62c591793031af76857e43702f616854c5...a67c8f0f7baaf59d3020611f4f87fc9ad1568251) places main four commits ahead and zero behind integration/141-software-factory-v2-harness. The integration tip is the merge base. Evidence applies to main only. The owner must identify the intended acceptance revision before carrying these results into #142.
+The [GitHub comparison](https://github.com/FabienMeyer/elims/compare/77522f62c591793031af76857e43702f616854c5...a67c8f0f7baaf59d3020611f4f87fc9ad1568251) places main four commits ahead and zero behind integration/141-software-factory-v2-harness. The integration tip is the merge base. Evidence applies to main only. The owner subsequently selected the qualification revision below.
 
 R08, #142 and G1 remain open. Local interrupts model control flow only. No upload, hosted cancellation, post-scan mutation check or authenticated feature acceptance took place. Provider evidence must establish what happens when cancellation follows marker emission. R13 remains separate. Neither eLIMS branch changed during this work.
+
+### Qualification revision for ISSUE-301
+
+The owner confirmed [eLIMS main at a67c8f0f7baaf59d3020611f4f87fc9ad1568251](https://github.com/FabienMeyer/elims/tree/a67c8f0f7baaf59d3020611f4f87fc9ad1568251) in the working conversation. Use this exact commit for #142 qualification. Both the 72-case replay and the 24 supplementary simulations refer to that revision. The integration tip remains a historical comparator. Results do not carry forward automatically to later commits.
+
+This resolves the choice of revision. R08 still needs hosted cancellation evidence. For cancellation before and after marker emission, record the run revision, step outcome, marker state and actual artifact availability. If an artifact exists, verify its contents independently before drawing a safety conclusion. A local marker alone cannot establish whether an upload occurred.
+
+G1 and #142 remain open. R13 still requires authenticated feature acceptance. This decision authorizes no workflow execution, branch changes in eLIMS or ticket closure.
