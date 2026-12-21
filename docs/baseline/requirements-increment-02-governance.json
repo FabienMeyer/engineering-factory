@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EF-NORM-S3-01-01",
+      "source_decision": "S3-01",
+      "requirement": "Autonomy level shall not grant permissions.",
+      "verification": "Change autonomy level without changing authorization; effective permissions remain identical.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-02-01",
+      "source_decision": "S3-02",
+      "requirement": "Each privileged action shall require role, contextual and scoped capability authorization.",
+      "verification": "Reject action when any required authorization dimension is absent.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-03-01",
+      "source_decision": "S3-03",
+      "requirement": "Effective risk shall not be lower than risk derived from actual changes.",
+      "verification": "Declare low risk and introduce protected change; stricter gate applies.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-04-01",
+      "source_decision": "S3-04",
+      "requirement": "Human approvals shall bind the approved action and content revision.",
+      "verification": "Modify approved content; approval becomes stale.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-05-01",
+      "source_decision": "S3-05",
+      "requirement": "Conflicting policy restrictions shall resolve to the most restrictive applicable permission.",
+      "verification": "Combine permit and mandatory deny; action denied.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-06-01",
+      "source_decision": "S3-06",
+      "requirement": "Automation identity shall be distinct from authorized human approvers.",
+      "verification": "Automation attempts approval; gate remains invalid.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-07-01",
+      "source_decision": "S3-07",
+      "requirement": "Publication credentials shall be inaccessible to untrusted execution.",
+      "verification": "Synthetic credential isolation test across environment, files and processes.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-08-01",
+      "source_decision": "S3-08",
+      "requirement": "Execution shall be admitted only to an isolation profile qualified for its risk.",
+      "verification": "Request unsupported isolation; execution held.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-09-01",
+      "source_decision": "S3-09",
+      "requirement": "Tools and network destinations shall be restricted by effective policy.",
+      "verification": "Attempt unauthorized tool and destination; both blocked.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-10-01",
+      "source_decision": "S3-10",
+      "requirement": "Threat register shall record threats, mitigations and verification status.",
+      "verification": "Review changed trust boundary against register and test references.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-11-01",
+      "source_decision": "S3-11",
+      "requirement": "Extension trust shall bind exact version and permitted responsibility.",
+      "verification": "Replace trusted extension version; prior trust does not transfer.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-12-01",
+      "source_decision": "S3-12",
+      "requirement": "Mandatory assurance shall execute independently of candidate-controlled evaluator changes.",
+      "verification": "Tamper with candidate evaluator; trusted oracle detects seeded failure.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-13-01",
+      "source_decision": "S3-13",
+      "requirement": "External publication shall require trusted validation of candidate, authority and intended effect.",
+      "verification": "Change candidate after authorization; publication blocked.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-14-01",
+      "source_decision": "S3-14",
+      "requirement": "Derived artifacts shall inherit applicable source data restrictions.",
+      "verification": "Derive artifact from restricted input; unauthorized export denied.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-15-01",
+      "source_decision": "S3-15",
+      "requirement": "Retention policy shall apply to source data and derivatives.",
+      "verification": "Expire fixture data; verify configured deletion and documented exceptions.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-16-01",
+      "source_decision": "S3-16",
+      "requirement": "Emergency suspension shall prevent new affected operations and require reconciliation of in-flight effects.",
+      "verification": "Suspend during operation; no new operation admitted; uncertain effect reconciled.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-17-01",
+      "source_decision": "S3-17",
+      "requirement": "Uncertain external effects shall be reconciled before retry.",
+      "verification": "Interrupt after remote effect before receipt; no duplicate effect.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-18-01",
+      "source_decision": "S3-18",
+      "requirement": "Mandatory security invariants shall not be bypassed by exceptions.",
+      "verification": "Submit waiver for mandatory invariant; reject.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    },
+    {
+      "id": "EF-NORM-S3-19-01",
+      "source_decision": "S3-19",
+      "requirement": "Audit records shall preserve structured, redacted event provenance in protected storage.",
+      "verification": "Inject secret and unauthorized journal modification; verify redaction and integrity controls.",
+      "status": "proposed_unassessed",
+      "scope": "applicable Factory trust boundary",
+      "note": "First atomic candidate; additional obligations may be required."
+    }
+  ]
+}

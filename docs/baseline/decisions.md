@@ -1,0 +1,224 @@
+# Decision register
+
+Condensed reconstructions, not verbatim transcripts.
+- **S1-01** — Modular multidisciplinary platform
+- **S1-02** — Selective standalone capabilities
+- **S1-03** — Hybrid modular monorepo and selective extraction
+- **S1-04** — Local-first optional remote
+- **S1-05** — Open extension contracts with trust controls
+- **S1-06** — Declarative version-controlled configuration
+- **S1-07** — Standalone Essential Complete profiles
+- **S1-08** — Incremental portability
+- **S1-09** — Open standards
+- **S1-10** — Open-source Factory private consumer data
+- **S1-11** — Essential first
+- **S2-01** — Governed adaptive lifecycle
+- **S2-02** — Hierarchical work decomposition
+- **S2-03** — Policy-controlled methodology adaptation
+- **S2-04** — Explicit roles
+- **S2-05** — Versioned skills
+- **S2-06** — Dynamic agent composition
+- **S2-07** — Bounded sessions and handovers
+- **S2-08** — Declarative manifests
+- **S2-09** — Artifact-driven engineering
+- **S2-10** — Revision-bound evidence
+- **S2-11** — Structured handovers and targeted retrieval
+- **S2-12** — Multidisciplinary domain packs software first
+- **S2-13** — Bidirectional traceability
+- **S3-01** — Autonomy independent of authority
+- **S3-02** — Hybrid RBAC ABAC scoped authorization
+- **S3-03** — Derived risk cannot be lowered by AI
+- **S3-04** — Bounded human governance
+- **S3-05** — Layered restrictive policy
+- **S3-06** — Separate identities
+- **S3-07** — Brokered credentials
+- **S3-08** — Adaptive qualified isolation
+- **S3-09** — Restricted tools and network
+- **S3-10** — Living threat model
+- **S3-11** — Versioned extension trust
+- **S3-12** — Independent assurance
+- **S3-13** — Trusted publication
+- **S3-14** — Classified data
+- **S3-15** — Retention governance
+- **S3-16** — Granular emergency controls
+- **S3-17** — Reconciled recovery
+- **S3-18** — Mandatory invariants
+- **S3-19** — Structured protected audit
+- **S4-01** — Modular trusted coordinator
+- **S4-02** — Deterministic AI-assisted orchestration
+- **S4-03** — Explicit state machines
+- **S4-04** — Transactional journal separate artifacts
+- **S4-05** — Dependency priority fairness
+- **S4-06** — Global sequential premium and project limits
+- **S4-07** — Leases heartbeat fencing
+- **S4-08** — On-demand and persistent same core
+- **S4-09** — Managed workspaces
+- **S4-10** — Pluggable isolation one qualified initial backend
+- **S4-11** — Declarative pinned environments controlled caches
+- **S4-12** — Neutral execution adapters
+- **S4-13** — Boundary and operation checkpoints
+- **S4-14** — Classified continuation restore retry replan
+- **S4-15** — Git transactional state protected artifacts
+- **S4-16** — Structured handovers optional bounded provider continuation
+- **S4-17** — Observability
+- **S4-18** — Performance obligations
+- **S4-19** — Python first
+- **S4-20** — SQLite preferred candidate
+- **S4-21** — Read-only Doctor
+- **S4-22** — Deterministic testing
+- **S4-23** — Passive improvement
+- **S4-24** — Evidence-based acceptance
+- **S5-01** — Heterogeneous deterministic local hosted human execution
+- **S5-02** — Deterministic policy routing
+- **S5-03** — Versioned qualified profiles
+- **S5-04** — Local and hosted suitability
+- **S5-05** — Context Compiler
+- **S5-06** — Completeness-aware minimization
+- **S5-07** — Resources per accepted outcome
+- **S5-08** — Hierarchical budgets
+- **S5-09** — Layered document intelligence knowledge retrieval
+- **S5-10** — Content-addressed revision-aware extraction
+- **S5-11** — Adaptive native parsing selective OCR
+- **S5-12** — Structured versioned anchors
+- **S5-13** — Hybrid query-aware retrieval
+- **S5-14** — Hierarchical expansion
+- **S5-15** — Provenance approval validity supersession isolation
+- **S5-16** — Lightweight local optional semantic infrastructure
+- **S5-17** — Independent Document Intelligence SDK
+- **S5-18** — Dedicated repository subject to authorization
+- **S5-19** — Lightweight core optional OCR RAG integration
+- **S5-20** — Research app shared SDK scientific methodology
+- **S5-21** — Local GUI optional approved external AI
+- **S5-22** — Established tools read-only first
+- **S5-23** — Layered cache identities invalidation
+- **S5-24** — Versioned snapshots analysis dependencies
+- **S5-25** — Retention and derivative deletion
+- **S5-26** — Coordinated independent tracks
+- **S5-27** — Capability qualification
+- **S5-28** — Structured content anchors coverage critical correctness
+- **S5-29** — Independent retrieval coverage revision citation generation evaluation
+- **S5-30** — French and English initial
+- **S5-31** — Mature replaceable technology comparative mandatory eligibility
+- **S5-32** — Deterministic-first replay targeted live
+- **S5-33** — Quality latency resources cost per accepted outcome
+- **S5-34** — Gated independent qualification
+- **S6-01** — Portable local-first
+- **S6-02** — Composable profiles
+- **S6-03** — Governed installation
+- **S6-04** — Discovery
+- **S6-05** — Read-only Doctor
+- **S6-06** — Layered configuration
+- **S6-07** — Guided authentication
+- **S6-08** — Progressive activation
+- **S6-09** — Local responsive web optional desktop
+- **S6-10** — Shared versioned CLI GUI contracts
+- **S6-11** — Scoped navigation
+- **S6-12** — Hierarchy dependencies domain views
+- **S6-13** — Federated field ownership sync GitHub first
+- **S6-14** — Decision projections with freshness
+- **S6-15** — Artifact bidirectional traceability
+- **S6-16** — Content-bound approval inbox
+- **S6-17** — Typed scoped asynchronous commands
+- **S6-18** — Progressive private remote access
+- **S6-19** — Event projections reconnect
+- **S6-20** — Attention inbox classified deduplicated notifications
+- **S6-21** — Continuous deterministic health
+- **S6-22** — Observability optional OpenTelemetry
+- **S6-23** — Unified budgets reservations
+- **S6-24** — Passive analysis human improvement
+- **S6-25** — Scoped knowledge administration
+- **S6-26** — Cache governance
+- **S6-27** — Protective containment governed remediation
+- **S6-28** — Pinned governed upgrades
+- **S6-29** — Compatibility migrations preserve IDs evidence
+- **S6-30** — Consistent classified backups
+- **S6-31** — Staged restore and reconciliation
+- **S6-32** — Policy maintenance
+- **S6-33** — Progressive disclosure not authority
+- **S6-34** — Guided resumable onboarding
+- **S6-35** — Independent domain apps
+- **S6-36** — Accessible responsive desktop tablet
+- **S6-37** — Internationalization English technical French research
+- **S6-38** — Platform qualification
+- **S6-39** — Independent composable packages
+- **S6-40** — Strict documentation
+- **S6-41** — Mandatory eligibility then comparative scoring
+- **S6-42** — Deterministic deployment tests targeted real provider
+- **S6-43** — Task-based usability
+- **S6-44** — Evidence-gated readiness separate release authority
+- **S6-45** — Coordinated incremental independent delivery
+- **S7-01** — Controlled reconciliation explicit supersession
+- **S7-02** — Requirement-by-requirement reconciliation
+- **S7-03** — Bidirectional structured traceability
+- **S7-04** — Evolutionary preservation refactor
+- **S7-05** — Classified evidence independent verification
+- **S7-06** — Security-gated migration
+- **S7-07** — Explicit conflict register owner resolution
+- **S7-08** — Normalized catalogue preserve obligations
+- **S7-09** — Product capability scope
+- **S7-10** — Multidimensional readiness
+- **S7-11** — eLIMS reference until accepted transfer
+- **S7-12** — Preserve amend existing leaves
+- **S7-13** — Minimum expanded #142 scope owner-local companion
+- **S7-14** — Enforced job separation separate model credential qualification
+- **S7-15** — GitHub App preferred qualified bot fallback
+- **S7-16** — Owner-authorized effective branch protections
+- **S7-17** — Existing dependencies serialized leaves
+- **S7-18** — Versioned compatible recovery
+- **S7-19** — Protected independent evaluators
+- **S7-20** — Preserve mandatory thresholds
+- **S7-21** — Compatible rollback fail-closed suspension
+- **S7-22** — Progressive evidence-gated activation
+- **S7-23** — Low-authority first extraction
+- **S7-24** — Hybrid repository architecture
+- **S7-25** — Modular Python monorepo enforceable boundaries
+- **S7-26** — Independent SDK repository
+- **S7-27** — Independent research lifecycle
+- **S7-28** — Capability-owned public contracts
+- **S7-29** — Single authoritative implementation
+- **S7-30** — Versioned extraction ledger
+- **S7-31** — Mandatory eligibility then evidence ranking
+- **S7-32** — Independent product contract versioning
+- **S7-33** — Immutable pins governed upgrades
+- **S7-34** — Federated authoritative docs
+- **S7-35** — Permissive preference subject to review
+- **S7-36** — Federated backlogs cross-repo traceability
+- **S7-37** — Immutable release artifacts authorized publication
+- **S7-38** — Justified authorized repository creation
+- **S7-39** — Coordinated development tracks
+- **S7-40** — Capability milestones
+- **S7-41** — Preserve eLIMS priority
+- **S7-42** — Essential vertical slices
+- **S7-43** — Independent SDK delivery
+- **S7-44** — Progressive consumer expansion
+- **S7-45** — Explicit dependencies
+- **S7-46** — Bounded increments
+- **S7-47** — Eligibility before priority
+- **S7-48** — Minimal infrastructure
+- **S7-49** — Capacity-based planning
+- **S7-50** — Outcome-oriented AI resources
+- **S7-51** — Evidence-based progress
+- **S7-52** — Living risk register
+- **S7-53** — Dependency roadmap
+- **S7-54** — Independent releases
+- **S7-55** — Bounded implementation authorization
+- **S7-56** — Unified acceptance architecture
+- **S7-57** — Atomic normalization source mappings
+- **S7-58** — Bidirectional many-to-many traceability
+- **S7-59** — Scoped acceptance profiles
+- **S7-60** — Layered independent verification
+- **S7-61** — Dependency-aware evidence validity
+- **S7-62** — Explicit verdicts fail closed
+- **S7-63** — Noncompensatory security
+- **S7-64** — Fault injection reconciliation
+- **S7-65** — Activity-specific AI profiles
+- **S7-66** — Structured multilingual document qualification
+- **S7-67** — Reproducible outcome benchmarks
+- **S7-68** — Independent real consumers
+- **S7-69** — Representative user tasks
+- **S7-70** — Progressive qualification release activation
+- **S7-71** — Mandatory blockers transparent coverage
+- **S7-72** — Bounded exceptions nonwaivable invariants
+- **S7-73** — Integrity-protected release evidence
+- **S7-74** — Continuous validity governed requalification
+- **S7-75** — Lightweight machine-readable acceptance infrastructure

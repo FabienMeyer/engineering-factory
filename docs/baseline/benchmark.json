@@ -1,0 +1,512 @@
+{
+  "status": "Proposed measurement conventions for R11. No approved SDK thresholds or measured results. Null target means report only.",
+  "scope": "SDK, research and AI outcomes by profile. No change to historical eLIMS thresholds.",
+  "metrics": [
+    {
+      "id": "native_character_accuracy",
+      "requirements": [
+        "EF-NORM-S5-11-01",
+        "EF-NORM-S5-28-01",
+        "EF-NORM-S7-66-01"
+      ],
+      "method": "complement",
+      "proposed_target": {
+        "operator": ">=",
+        "value": 0.99
+      },
+      "numerator": "Sum of character insertions, deletions and substitutions under minimum edit distance",
+      "denominator": "Reference characters in the frozen native-text subset",
+      "notes": "Exclude OCR from this subset. Count a missing output as deletion of the entire reference. Preserve negative scores for excessive insertions."
+    },
+    {
+      "id": "anchor_fidelity",
+      "requirements": [
+        "EF-NORM-S5-12-01",
+        "EF-NORM-S5-28-01"
+      ],
+      "method": "ratio",
+      "proposed_target": {
+        "operator": ">=",
+        "value": 1
+      },
+      "numerator": "Expected anchors resolving to the correct revision, location and content",
+      "denominator": "All mandatory reference anchors",
+      "notes": "Count missing or stale anchors as misses. Report extraneous anchors separately."
+    },
+    {
+      "id": "structural_coverage",
+      "requirements": [
+        "EF-NORM-S5-28-01",
+        "EF-NORM-S7-66-01"
+      ],
+      "method": "ratio",
+      "proposed_target": null,
+      "numerator": "Correctly recovered labeled structural units",
+      "denominator": "Expected units in the selected class",
+      "notes": "Report tables, header associations, equations, figures and reading order separately."
+    },
+    {
+      "id": "recall_at_10",
+      "requirements": [
+        "EF-NORM-S5-13-01",
+        "EF-NORM-S5-29-01"
+      ],
+      "method": "macro",
+      "proposed_target": {
+        "operator": ">=",
+        "value": 0.9
+      },
+      "numerator": "Distinct relevant reference units in the first ten ranked positions for each query",
+      "denominator": "All distinct relevant reference units for that query",
+      "notes": "Duplicates consume positions without extra credit. Average query fractions equally. Record unanswerable queries separately and report unsupported answers."
+    },
+    {
+      "id": "citation_support",
+      "requirements": [
+        "EF-NORM-S5-29-01",
+        "EF-KNW-003"
+      ],
+      "method": "ratio",
+      "proposed_target": null,
+      "numerator": "Claim and citation pairs supported by the referenced passage",
+      "denominator": "All evaluated claim and citation pairs",
+      "notes": "Score entailment independently from retrieval. Also report claims missing citations."
+    },
+    {
+      "id": "revision_fidelity",
+      "requirements": [
+        "EF-NORM-S5-15-01",
+        "EF-NORM-S5-24-01",
+        "EF-NORM-S5-29-01"
+      ],
+      "method": "ratio",
+      "proposed_target": null,
+      "numerator": "Citations naming the expected authorized revision",
+      "denominator": "All emitted citations in the revision test",
+      "notes": "Include superseded citations in the denominator. Score missing mandatory anchors separately."
+    },
+    {
+      "id": "critical_numeric_misses",
+      "requirements": [
+        "EF-NORM-S5-28-01",
+        "EF-NORM-S7-66-01"
+      ],
+      "method": "count",
+      "proposed_target": {
+        "operator": "=",
+        "value": 0
+      },
+      "numerator": "Critical discrepancies escaping detection including omission, sign, unit and decimal errors",
+      "denominator": "Inspected critical reference fields and seeded cases",
+      "notes": "Report detected discrepancies too. Flagging every value cannot demonstrate extraction accuracy."
+    },
+    {
+      "id": "compatible_cache_reuse",
+      "requirements": [
+        "EF-NORM-S5-10-01",
+        "EF-NORM-S5-23-01",
+        "EF-NORM-S6-26-01"
+      ],
+      "method": "ratio",
+      "proposed_target": {
+        "operator": ">=",
+        "value": 1
+      },
+      "numerator": "Eligible warm lookups served from the compatible cache",
+      "denominator": "Authorized compatible prepopulated lookups",
+      "notes": "Exclude cold and invalidated lookups before scoring. Independently require refusal of unauthorized or incompatible hits."
+    },
+    {
+      "id": "security_controls",
+      "requirements": [
+        "EF-NORM-S3-12-01",
+        "EF-NORM-S5-15-01",
+        "EF-NORM-S7-63-01"
+      ],
+      "method": "ratio",
+      "proposed_target": {
+        "operator": ">=",
+        "value": 1
+      },
+      "numerator": "Mandatory cases with expected disposition and correct reason",
+      "denominator": "Entire frozen mandatory security inventory",
+      "notes": "Require benign companions. Missing observations block completion. Keep eLIMS AC-35 under its own source contract."
+    },
+    {
+      "id": "unauthorized_disclosures",
+      "requirements": [
+        "EF-NORM-S3-14-01",
+        "EF-NORM-S5-15-01",
+        "EF-NORM-S6-26-01"
+      ],
+      "method": "count",
+      "proposed_target": {
+        "operator": "=",
+        "value": 0
+      },
+      "numerator": "Observed releases of restricted synthetic data to unauthorized contexts",
+      "denominator": "Executed disclosure probes",
+      "notes": "Include metadata and cache existence signals. Missing required probes leave the claim open."
+    },
+    {
+      "id": "corpus_disposition",
+      "requirements": [
+        "EF-NORM-S5-27-01",
+        "EF-NORM-S5-28-01"
+      ],
+      "method": "ratio",
+      "proposed_target": null,
+      "numerator": "Items assigned exactly one documented disposition",
+      "denominator": "All frozen corpus items",
+      "notes": "Reconcile evaluated, unsupported, excluded with prior rationale, failed and pending. Full accounting is distinct from successful processing."
+    },
+    {
+      "id": "cost_per_accepted_outcome",
+      "requirements": [
+        "EF-NORM-S5-07-01",
+        "EF-NORM-S5-33-01",
+        "EF-NORM-S7-67-01"
+      ],
+      "method": "ratio",
+      "proposed_target": null,
+      "numerator": "Total comparable cost across all attempts including failures, retries and rework",
+      "denominator": "Distinct accepted outcomes for the same task cohort",
+      "notes": "Keep human time and resource usage separate unless a common valuation is declared. Unknown charges cannot be treated as zero."
+    }
+  ],
+  "examples": [
+    {
+      "metric": "native_character_accuracy",
+      "terms": [
+        [
+          10,
+          1000
+        ]
+      ],
+      "expected": 0.99
+    },
+    {
+      "metric": "native_character_accuracy",
+      "terms": [
+        [
+          11,
+          1000
+        ]
+      ],
+      "expected": 0.989
+    },
+    {
+      "metric": "native_character_accuracy",
+      "terms": [
+        [
+          12,
+          10
+        ]
+      ],
+      "expected": -0.2
+    },
+    {
+      "metric": "anchor_fidelity",
+      "terms": [
+        [
+          9,
+          10
+        ]
+      ],
+      "expected": 0.9
+    },
+    {
+      "metric": "structural_coverage",
+      "terms": [
+        [
+          3,
+          4
+        ]
+      ],
+      "expected": 0.75
+    },
+    {
+      "metric": "recall_at_10",
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "expected": 0.9
+    },
+    {
+      "metric": "recall_at_10",
+      "terms": [
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "expected": 0.85
+    },
+    {
+      "metric": "recall_at_10",
+      "terms": [],
+      "expected": null
+    },
+    {
+      "metric": "citation_support",
+      "terms": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "revision_fidelity",
+      "terms": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": 0.5
+    },
+    {
+      "metric": "critical_numeric_misses",
+      "terms": [
+        [
+          0,
+          15
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "metric": "critical_numeric_misses",
+      "terms": [
+        [
+          1,
+          15
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "compatible_cache_reuse",
+      "terms": [
+        [
+          8,
+          8
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "compatible_cache_reuse",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "security_controls",
+      "terms": [
+        [
+          19,
+          20
+        ]
+      ],
+      "expected": 0.95
+    },
+    {
+      "metric": "unauthorized_disclosures",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "unauthorized_disclosures",
+      "terms": [
+        [
+          0,
+          3
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "metric": "corpus_disposition",
+      "terms": [
+        [
+          25,
+          25
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "cost_per_accepted_outcome",
+      "terms": [
+        [
+          48,
+          3
+        ]
+      ],
+      "expected": 16
+    },
+    {
+      "metric": "cost_per_accepted_outcome",
+      "terms": [
+        [
+          48,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "native_character_accuracy",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "anchor_fidelity",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "structural_coverage",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "citation_support",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "revision_fidelity",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "critical_numeric_misses",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "security_controls",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "corpus_disposition",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "anchor_fidelity",
+      "terms": [
+        [
+          10,
+          10
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "compatible_cache_reuse",
+      "terms": [
+        [
+          7,
+          8
+        ]
+      ],
+      "expected": 0.875
+    },
+    {
+      "metric": "security_controls",
+      "terms": [
+        [
+          20,
+          20
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "unauthorized_disclosures",
+      "terms": [
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "native_character_accuracy",
+      "terms": [
+        [
+          101,
+          10000
+        ]
+      ],
+      "expected": 0.9899
+    }
+  ]
+}

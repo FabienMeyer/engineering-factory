@@ -1,0 +1,459 @@
+{
+  "status": "G0 documentary baseline accepted. G1–G7 remain open. No execution or release authority.",
+  "semantics": "prior_reviews identifies relevant predecessor reviews, limited by entry and boundary text. Apply G7 routes separately. Consult reconciliation.md for dispositions. Review items identify affected claims, not universal blockers.",
+  "milestones": [
+    {
+      "id": "G0",
+      "name": "baseline",
+      "entry": "Pinned GitHub reference and recorded historical limitations",
+      "exit": "Reconciled dispositions, resolved applicable conflicts, independent review of sources, checks and links",
+      "hold": "Unresolved baseline conflict or missing independent review of the pinned scope",
+      "prior_reviews": [],
+      "review_items": [
+        "R01",
+        "R12"
+      ],
+      "first_review_count": 30,
+      "acceptance": {
+        "status": "accepted",
+        "scope": "documentary baseline only",
+        "revision": "998fa40f40616571ec850de7c2c14880759789fa",
+        "decision_source": "Explicit owner instruction following independent review",
+        "review_record": "c7311848e891f1929ebf21a9c0481f8d7224454e",
+        "implementation_authorized": false
+      }
+    },
+    {
+      "id": "G1",
+      "name": "secure reference",
+      "entry": "G0 and bounded eLIMS authority, starting with #142",
+      "exit": "Track A dependencies, protected evaluation, redaction across all sinks, identity, isolation, recovery and applicable AC/OC evidence",
+      "hold": "Any unsafe job, unverified effective access, stale result or failed mandatory control or any confirmed QE-8 overrun, including outside the typical sample",
+      "prior_reviews": [
+        "G0"
+      ],
+      "review_items": [
+        "R04",
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R12",
+        "R13"
+      ],
+      "first_review_count": 114
+    },
+    {
+      "id": "G2",
+      "name": "first extraction",
+      "entry": "Applicable G1 trust and recovery controls, rights and component authorization",
+      "exit": "Independent contract fixtures, ownership ledger, pinned consumer cutover and rollback",
+      "hold": "Duplicate authority, incompatible pin or unknown rights",
+      "prior_reviews": [
+        "G1"
+      ],
+      "review_items": [
+        "R10",
+        "R12"
+      ],
+      "first_review_count": 18
+    },
+    {
+      "id": "G3",
+      "name": "Essential candidate",
+      "entry": "G2 and qualified local execution",
+      "exit": "End-to-end governed leaf, CLI service parity for applicable UI, diagnostics, restore and first consumer evidence",
+      "hold": "Missing profile scope, unsafe recovery or unresolved GUI minimum for the claim",
+      "prior_reviews": [
+        "G2"
+      ],
+      "review_items": [
+        "R02",
+        "R03",
+        "R09",
+        "R11",
+        "R12"
+      ],
+      "first_review_count": 108
+    },
+    {
+      "id": "G4",
+      "name": "standalone SDK",
+      "entry": "Independent scope, rights, corpus and authorization after applicable G0 review",
+      "exit": "Clean API/CLI install, multilingual native PDF anchors, cache isolation, lexical retrieval, coverage and failure reports",
+      "hold": "Unqualified format, missing representative corpus or unresolved threshold",
+      "prior_reviews": [
+        "G0"
+      ],
+      "review_items": [
+        "R10",
+        "R11",
+        "R12"
+      ],
+      "first_review_count": 28
+    },
+    {
+      "id": "G5",
+      "name": "second consumer",
+      "entry": "G3 and independent project access",
+      "exit": "Same immutable pin in two real projects, no core edits, private state isolation and serialized premium use",
+      "hold": "SDK-only use or two copies of one project",
+      "prior_reviews": [
+        "G3"
+      ],
+      "review_items": [
+        "R12"
+      ],
+      "first_review_count": 2
+    },
+    {
+      "id": "G6",
+      "name": "Essential release",
+      "entry": "G3 and G5, current applicable Q1–Q5",
+      "exit": "Protected release package, verified rights, rollback, human acceptance and Q6 authorization",
+      "hold": "Missing evidence or authority. Q7 remains separate",
+      "prior_reviews": [
+        "G3",
+        "G5"
+      ],
+      "review_items": [
+        "R03",
+        "R12"
+      ],
+      "first_review_count": 8
+    },
+    {
+      "id": "G7",
+      "name": "expansion",
+      "entry": "Research integration depends on G4. Complete depends on applicable Essential capabilities. Remote access needs its own security profile",
+      "exit": "Independent task studies, capability-specific qualification and separate product decisions",
+      "hold": "Missing representative users, model permissions or operational controls",
+      "prior_reviews": [],
+      "review_items": [
+        "R11",
+        "R12"
+      ],
+      "first_review_count": 10
+    }
+  ],
+  "expansion_routes": [
+    {
+      "claim": "Research integration",
+      "prior_reviews": [
+        "G4"
+      ],
+      "controls": [
+        "EF-NORM-S5-20-01",
+        "EF-NORM-S5-21-01",
+        "EF-NORM-S5-22-01",
+        "EF-NORM-S7-27-01",
+        "EF-KNW-003"
+      ],
+      "boundary": "SDK integration only. Research discovery can start independently under its own mandate."
+    },
+    {
+      "claim": "Hybrid retrieval",
+      "prior_reviews": [
+        "G4"
+      ],
+      "controls": [
+        "EF-NORM-S5-13-01"
+      ],
+      "boundary": "Compare against the qualified lexical baseline for the claimed query classes."
+    },
+    {
+      "claim": "Remote access",
+      "prior_reviews": [],
+      "controls": [
+        "EF-NORM-S6-18-01"
+      ],
+      "boundary": "Require the applicable local product baseline and a separately qualified remote security profile."
+    },
+    {
+      "claim": "Domain applications",
+      "prior_reviews": [],
+      "controls": [
+        "EF-NORM-S6-35-01"
+      ],
+      "boundary": "Use only the dependencies of the selected application."
+    },
+    {
+      "claim": "Language and task validation",
+      "prior_reviews": [],
+      "controls": [
+        "EF-NORM-S6-37-01",
+        "EF-NORM-S7-69-01"
+      ],
+      "boundary": "Apply to each claimed product, including earlier milestones when relevant."
+    },
+    {
+      "claim": "Complete expansion",
+      "prior_reviews": [
+        "G3"
+      ],
+      "controls": [
+        "EF-NORM-S1-07-01",
+        "EF-NORM-S1-11-01",
+        "EF-NORM-S7-44-01"
+      ],
+      "boundary": "Review applicable Essential capabilities and define incremental scope before claiming Complete. No blanket dependency on research."
+    }
+  ],
+  "review_items": [
+    {
+      "id": "R01",
+      "milestones": [
+        "G0"
+      ],
+      "controls": [
+        "EF-NORM-S7-01-01",
+        "EF-NORM-S7-02-01",
+        "EF-NORM-S7-07-01",
+        "EF-NORM-S7-08-01",
+        "EF-NORM-S7-57-01"
+      ],
+      "evidence": "Pinned GitHub inventory, owner source decision and preserved historical limitations in reconciliation.md",
+      "status": "resolved_with_documented_limitations"
+    },
+    {
+      "id": "R02",
+      "milestones": [
+        "G3"
+      ],
+      "controls": [
+        "EF-NORM-S6-06-01",
+        "EF-NORM-S3-05-01",
+        "EF-NORM-S1-06-01"
+      ],
+      "evidence": "Approved precedence and effective-value examples for conflicting layers",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R03",
+      "milestones": [
+        "G3",
+        "G6"
+      ],
+      "controls": [
+        "EF-NORM-S6-09-01",
+        "EF-NORM-S6-10-01",
+        "EF-UX-001",
+        "EF-NORM-S7-68-01",
+        "EF-NORM-S6-11-01",
+        "EF-NORM-S6-14-01",
+        "EF-NORM-S6-19-01",
+        "EF-NORM-S6-36-01",
+        "EF-UX-002",
+        "EF-NORM-S7-44-01"
+      ],
+      "evidence": "Minimum Essential GUI disposition and independent consumer reports",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R04",
+      "milestones": [
+        "G1"
+      ],
+      "controls": [
+        "EF-NORM-S7-14-01",
+        "EF-NORM-S3-08-01",
+        "EF-SEC-001",
+        "EF-SEC-014",
+        "EF-NORM-S7-15-01",
+        "EF-NORM-S7-16-01",
+        "EF-SEC-017",
+        "EF-PUB-005"
+      ],
+      "evidence": "Model credential isolation, actual grants and owner disposition",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R05",
+      "milestones": [
+        "G1"
+      ],
+      "controls": [
+        "EF-MIG-002",
+        "EF-MIG-003",
+        "EF-NORM-S7-21-01",
+        "EF-SEC-017",
+        "EF-REC-013",
+        "EF-DEP-002"
+      ],
+      "evidence": "Contained flag and revert reports with unsafe publication disabled",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R06",
+      "milestones": [
+        "G1"
+      ],
+      "controls": [
+        "EF-GOV-001",
+        "EF-GOV-002",
+        "EF-GOV-005",
+        "EF-GOV-007",
+        "EF-NORM-S6-16-01",
+        "EF-NORM-S3-13-01",
+        "EF-PUB-002"
+      ],
+      "evidence": "Authorized event and digest with forged, stale and automation rejection records",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R07",
+      "milestones": [
+        "G1"
+      ],
+      "controls": [
+        "EF-ASR-004",
+        "EF-ASR-005",
+        "EF-NORM-S7-20-01"
+      ],
+      "evidence": "QE-8 ceiling per chapter, AC-27 typical-diff manifest timing, non-typical overrun check and protected AC-35 results",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R08",
+      "milestones": [
+        "G1"
+      ],
+      "controls": [
+        "EF-NORM-S7-13-01",
+        "EF-SEC-008",
+        "EF-SEC-009",
+        "EF-SEC-010",
+        "EF-SEC-011",
+        "EF-SEC-018"
+      ],
+      "evidence": "Authorized writer coverage, independent scan and upload selection evidence",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R09",
+      "milestones": [
+        "G3"
+      ],
+      "controls": [
+        "EF-RUN-001",
+        "EF-RUN-007",
+        "EF-NORM-S6-24-01",
+        "EF-AI-003",
+        "EF-NORM-S4-06-01",
+        "EF-NORM-S5-08-01",
+        "EF-NORM-S6-23-01",
+        "EF-NORM-S5-02-01",
+        "EF-NORM-S4-23-01",
+        "EF-NORM-S3-16-01",
+        "EF-NORM-S7-68-01",
+        "EF-RUN-008"
+      ],
+      "evidence": "Authorized coordination boundary, two-project overlap and fencing traces, reconciled reservations, paid fallback decisions and passive collection controls",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R10",
+      "milestones": [
+        "G2",
+        "G4"
+      ],
+      "controls": [
+        "EF-NORM-S7-35-01",
+        "EF-NORM-S5-18-01",
+        "EF-NORM-S7-38-01",
+        "EF-NORM-S7-23-01",
+        "EF-NORM-S7-28-01",
+        "EF-NORM-S7-29-01",
+        "EF-NORM-S7-30-01",
+        "EF-MIG-001",
+        "EF-MIG-006"
+      ],
+      "evidence": "Component rights, attribution, permitted distribution and repository scope",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R11",
+      "milestones": [
+        "G3",
+        "G4",
+        "G7"
+      ],
+      "controls": [
+        "EF-NORM-S6-38-01",
+        "EF-NORM-S6-30-01",
+        "EF-NORM-S6-31-01",
+        "EF-NORM-S5-28-01",
+        "EF-NORM-S7-49-01",
+        "EF-NORM-S7-69-01"
+      ],
+      "evidence": "Platform evidence, restore objectives, corpus, user tasks and available capacity by claim",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R12",
+      "milestones": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "controls": [
+        "EF-NORM-S3-18-01",
+        "EF-NORM-S7-72-01",
+        "EF-NORM-S7-63-01"
+      ],
+      "evidence": "Exception authority, expiry, compensating evidence and invariant rejection cases",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    },
+    {
+      "id": "R13",
+      "milestones": [
+        "G1"
+      ],
+      "controls": [
+        "EF-GOV-001",
+        "EF-GOV-007",
+        "EF-GOV-009",
+        "EF-SEC-006",
+        "EF-NORM-S7-55-01"
+      ],
+      "evidence": "Protected scope approval and authenticated feature acceptance covering exact leaf evidence",
+      "accountable_owner": null,
+      "disposition_revision": null,
+      "closure_decision": null
+    }
+  ],
+  "reference": {
+    "factory_main": "d92777d62fe6271062b61659dbc35a44f856d4e4",
+    "factory_documentation": "f3aaa95b5ef6eda955ad40352d41abc2457f8a4c",
+    "elims": "77522f62c591793031af76857e43702f616854c5",
+    "decision": "Owner selected GitHub documents as the official consolidation reference. Historical gaps retained. No original archive or session transcript required for G0."
+  },
+  "review_item_tracking": "R02–R13 null fields denote unrecorded assignments and decisions. Before closure record the named accountable owner, evidence revision and authorized disposition. Reopen affected claims when a boundary changes. Preserve prior decisions in history."
+}

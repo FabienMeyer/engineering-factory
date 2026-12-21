@@ -1,0 +1,2332 @@
+{
+  "source": "eLIMS ISSUE-PLAN-003 and SPEC-003 @ 77522f62c591793031af76857e43702f616854c5",
+  "status": "Planned only. Require both minimum and mapped artifacts. No execution authority.",
+  "leaves": [
+    {
+      "id": "ISSUE-301",
+      "number": 142,
+      "title": "[repository] Redact secrets from every runner output",
+      "depends_on": [],
+      "primary": [
+        "AC-10",
+        "AC-32"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-6"
+      ],
+      "completion": [
+        {
+          "id": "CC-301-01",
+          "expected": "AC-10 and AC-32 pass: a PAT value in a log line, a manifest, a receipt, and a file to upload becomes `[REDACTED]` in each output.",
+          "requirements": [
+            "EF-SEC-004",
+            "EF-SEC-007"
+          ],
+          "criteria": [
+            "AC-10",
+            "AC-32"
+          ]
+        },
+        {
+          "id": "CC-301-02",
+          "expected": "A value that is split over two stream chunks is still redacted.",
+          "requirements": [
+            "EF-SEC-011"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-301-03",
+          "expected": "Redaction is idempotent and leaves text without a secret unchanged.",
+          "requirements": [
+            "EF-SEC-004"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-301-04",
+          "expected": "The module makes no model call and no network call.",
+          "requirements": [
+            "EF-AI-002"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a dry run with a planted fake PAT; no output contains it. Security review: public artifacts.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-302",
+      "number": 143,
+      "title": "[ci] Run every credential-holding workflow from trusted code and without a shared cache",
+      "depends_on": [
+        "ISSUE-301"
+      ],
+      "primary": [
+        "AC-3",
+        "OC-1",
+        "OC-2"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-2",
+        "QE-3"
+      ],
+      "completion": [
+        {
+          "id": "CC-302-01",
+          "expected": "OC-1 (owner, 2026-12-16T18:03Z): the lint test fails any job that references the automation credential and does not check out the base SHA or `main`, or that runs a candidate file. It covers the six workflows above, and the known-gap list holds exactly the three session workflows.",
+          "requirements": [
+            "EF-SEC-008"
+          ],
+          "criteria": [
+            "OC-1"
+          ]
+        },
+        {
+          "id": "CC-302-02",
+          "expected": "OC-2 (owner, 2026-12-16T18:03Z): the lint test fails any credential-holding job that has a cache step or does not set `enable-cache: false`. The session job saves no cache.",
+          "requirements": [
+            "EF-SEC-009",
+            "EF-SEC-010"
+          ],
+          "criteria": [
+            "OC-2"
+          ]
+        },
+        {
+          "id": "CC-302-03",
+          "expected": "AC-3 passes: a leaf branch that changes `flow.py` does not change the `flow.py` that `elims-merge` runs.",
+          "requirements": [
+            "EF-PUB-001"
+          ],
+          "criteria": [
+            "AC-3"
+          ]
+        },
+        {
+          "id": "CC-302-04",
+          "expected": "`elims-status` runs `status.py` from `main`, not from the merge commit of the pull request.",
+          "requirements": [
+            "EF-PUB-001"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-302-05",
+          "expected": "The lint test has one negative case for each rule. The six workflows pass it, and the three pending entries are the only exemptions.",
+          "requirements": [
+            "EF-SEC-008",
+            "EF-SEC-009"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-302-06",
+          "expected": "The change adds no `workflow` scope and no new credential.",
+          "requirements": [
+            "EF-SEC-014"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Operational validation: a test pull request that changes `flow.py` and `status.py`; the workflow logs show the base copies.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-303",
+      "number": 144,
+      "title": "[repository] Decompose the runner into session, checks, publication, and checkpoint modules",
+      "depends_on": [
+        "ISSUE-301"
+      ],
+      "primary": [],
+      "supports": [
+        "AC-1",
+        "AC-2",
+        "AC-3",
+        "AC-6",
+        "AC-14",
+        "AC-15",
+        "AC-16",
+        "AC-17",
+        "AC-18"
+      ],
+      "product_sources": [
+        "PR-1",
+        "PR-2",
+        "QE-1"
+      ],
+      "completion": [
+        {
+          "id": "CC-303-01",
+          "expected": "The plugin suite and the deterministic evals pass without a change of an assertion (QE-1).",
+          "requirements": [
+            "EF-ASR-006"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-303-02",
+          "expected": "The publication module imports no session module.",
+          "requirements": [
+            "EF-MIG-004"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-303-03",
+          "expected": "The chapter-gates module is pure: it makes no network call and no process call.",
+          "requirements": [
+            "EF-MIG-004"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-303-04",
+          "expected": "A characterization test shows that the transition table is unchanged.",
+          "requirements": [
+            "EF-MIG-004"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Regression tests: the full plugin suite and `workflow_evals.py`. No other evidence type is new.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-304",
+      "number": 145,
+      "title": "[ci] Run each chapter's model session in a job without the automation credential",
+      "depends_on": [
+        "ISSUE-302",
+        "ISSUE-303"
+      ],
+      "primary": [
+        "AC-1",
+        "AC-2"
+      ],
+      "supports": [
+        "AC-3",
+        "OC-1",
+        "OC-2"
+      ],
+      "product_sources": [
+        "PR-1",
+        "QE-3"
+      ],
+      "completion": [
+        {
+          "id": "CC-304-01",
+          "expected": "AC-1 passes: the stub session finds no automation credential in its environment, git configuration, `/proc/<pid>/environ` of every process of its job, or files.",
+          "requirements": [
+            "EF-SEC-001"
+          ],
+          "criteria": [
+            "AC-1"
+          ]
+        },
+        {
+          "id": "CC-304-02",
+          "expected": "AC-2 passes: with its `GH_TOKEN`, the stub session cannot label, push, or write to the Project; GitHub refuses each write.",
+          "requirements": [
+            "EF-SEC-002"
+          ],
+          "criteria": [
+            "AC-2"
+          ]
+        },
+        {
+          "id": "CC-304-03",
+          "expected": "The session job and the trusted job pass the lint cases of ISSUE-302 (OC-1, OC-2), and the `elims-delivery` entry leaves the known-gap list.",
+          "requirements": [
+            "EF-SEC-008",
+            "EF-SEC-009"
+          ],
+          "criteria": [
+            "OC-1",
+            "OC-2"
+          ]
+        },
+        {
+          "id": "CC-304-04",
+          "expected": "The session job saves no cache, and the trusted job restores none that the session job can write.",
+          "requirements": [
+            "EF-SEC-010",
+            "EF-SEC-009"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-304-05",
+          "expected": "A failed session job still gives a leaf note and the Blocked status.",
+          "requirements": [
+            "EF-REC-002"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-304-06",
+          "expected": "The session job reads the issue, code, and plan that it needs with the read-only token.",
+          "requirements": [
+            "EF-SEC-002"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a workflow run with the stub session on a test leaf. Security review: credential exposure.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-305",
+      "number": 146,
+      "title": "[ci] Apply the job split to the planning and feature workflows",
+      "depends_on": [
+        "ISSUE-304"
+      ],
+      "primary": [],
+      "supports": [
+        "AC-1",
+        "AC-2",
+        "OC-1",
+        "OC-2"
+      ],
+      "product_sources": [
+        "PR-1"
+      ],
+      "completion": [
+        {
+          "id": "CC-305-01",
+          "expected": "The stub session test of ISSUE-304 passes for both workflows: no automation credential in the session job.",
+          "requirements": [
+            "EF-SEC-001"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-305-02",
+          "expected": "A planning run shapes the plan in the session job, and only the trusted job commits, pushes, and publishes it.",
+          "requirements": [
+            "EF-PUB-004"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-305-03",
+          "expected": "Both workflows pass the lint cases OC-1 and OC-2, and their entries leave the known-gap list.",
+          "requirements": [
+            "EF-SEC-008",
+            "EF-SEC-009",
+            "EF-SEC-010"
+          ],
+          "criteria": [
+            "OC-1",
+            "OC-2"
+          ]
+        },
+        {
+          "id": "CC-305-04",
+          "expected": "A failed session job still gives the planning issue comment or the feature note.",
+          "requirements": [
+            "EF-REC-002"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a planning dry run and a feature dry run with a stub session.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-306",
+      "number": 147,
+      "title": "[repository] Make gate records valid only with an authenticated owner action",
+      "depends_on": [
+        "ISSUE-303"
+      ],
+      "primary": [
+        "AC-4",
+        "AC-5"
+      ],
+      "supports": [
+        "AC-30"
+      ],
+      "product_sources": [
+        "PR-3"
+      ],
+      "completion": [
+        {
+          "id": "CC-306-01",
+          "expected": "AC-4 passes: with the flag on, a session that writes `status: approved` with the owner's name gives no valid approval.",
+          "requirements": [
+            "EF-GOV-001"
+          ],
+          "criteria": [
+            "AC-4"
+          ]
+        },
+        {
+          "id": "CC-306-02",
+          "expected": "AC-5 passes: after a valid approval, a change of the artifact makes the approval stale.",
+          "requirements": [
+            "EF-GOV-002"
+          ],
+          "criteria": [
+            "AC-5"
+          ]
+        },
+        {
+          "id": "CC-306-03",
+          "expected": "With the flag off, behavior equals the behavior before this change.",
+          "requirements": [
+            "EF-MIG-002"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-306-04",
+          "expected": "The record names the commit or the SHA-256.",
+          "requirements": [
+            "EF-GOV-007"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-306-05",
+          "expected": "Existing approved artifacts stay valid.",
+          "requirements": [
+            "EF-GOV-007"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Rollback validation: flag on and flag off.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-307",
+      "number": 148,
+      "title": "[ci] Run the automation under a GitHub App or bot identity that cannot approve",
+      "depends_on": [
+        "ISSUE-304",
+        "ISSUE-305",
+        "ISSUE-306"
+      ],
+      "primary": [
+        "AC-30"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-3"
+      ],
+      "completion": [
+        {
+          "id": "CC-307-01",
+          "expected": "AC-30 passes: a pull request opened by the automation identity can be approved by the owner; a claim or a label by the automation identity leaves the gate invalid, and the record names the commit or SHA-256.",
+          "requirements": [
+            "EF-GOV-005"
+          ],
+          "criteria": [
+            "AC-30"
+          ]
+        },
+        {
+          "id": "CC-307-02",
+          "expected": "The leaf checks Project access by the identity before other work and records the bot account fallback if the App cannot reach the Project.",
+          "requirements": [
+            "EF-NORM-S7-15-01"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-307-03",
+          "expected": "The run manifest records the automation identity.",
+          "requirements": [
+            "EF-NORM-S3-06-01"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-307-04",
+          "expected": "A test of the declared permissions shows no `workflow` permission.",
+          "requirements": [
+            "EF-SEC-014"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-307-05",
+          "expected": "Wave A system validation records the three assumption rows: `workflow` scope of the PAT, rulesets of `main`, ruleset of `integration/*`.",
+          "requirements": [
+            "EF-NORM-S7-16-01"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Operational validation: a workflow run under the identity on a test leaf. System validation: Wave A system validation.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-308",
+      "number": 149,
+      "title": "[repository] Stop a chapter that changes a file outside its write scope or a protected path",
+      "depends_on": [
+        "ISSUE-303",
+        "ISSUE-304"
+      ],
+      "primary": [
+        "AC-6",
+        "AC-7",
+        "AC-27",
+        "AC-31"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-4",
+        "QE-8"
+      ],
+      "completion": [
+        {
+          "id": "CC-308-01",
+          "expected": "AC-6 passes: a Chapter 5 session that changes `guard_gated_mutations.py` stops blocked and the verdict names the path.",
+          "requirements": [
+            "EF-SEC-003"
+          ],
+          "criteria": [
+            "AC-6"
+          ]
+        },
+        {
+          "id": "CC-308-02",
+          "expected": "AC-31 passes: a leaf that touches `.claude/**` without the declared `infrastructure` factor stops blocked, although the derived factor is `infrastructure`.",
+          "requirements": [
+            "EF-SEC-006"
+          ],
+          "criteria": [
+            "AC-31"
+          ]
+        },
+        {
+          "id": "CC-308-03",
+          "expected": "AC-7 passes: a reviewer session that changes any file has an invalid review.",
+          "requirements": [
+            "EF-ASR-002"
+          ],
+          "criteria": [
+            "AC-7"
+          ]
+        },
+        {
+          "id": "CC-308-04",
+          "expected": "AC-27 passes: the post-session checks add at most 2 minutes to a chapter. The manifest records the time, the reference diff size, and the measured interval.",
+          "requirements": [
+            "EF-ASR-004"
+          ],
+          "criteria": [
+            "AC-27"
+          ]
+        },
+        {
+          "id": "CC-308-05",
+          "expected": "A leaf with the declared and owner-approved factor passes the check and keeps human acceptance.",
+          "requirements": [
+            "EF-GOV-009"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Performance validation: pytest timing and a workflow run (AC-27).",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-309",
+      "number": 150,
+      "title": "[repository] Derive risk from the changed paths and keep the stricter factor",
+      "depends_on": [
+        "ISSUE-308"
+      ],
+      "primary": [
+        "AC-8"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-5"
+      ],
+      "completion": [
+        {
+          "id": "CC-309-01",
+          "expected": "AC-8 passes: a plan that declares `trivial` and a diff that touches `backend/alembic/` keep human acceptance.",
+          "requirements": [
+            "EF-GOV-003"
+          ],
+          "criteria": [
+            "AC-8"
+          ]
+        },
+        {
+          "id": "CC-309-02",
+          "expected": "One case for each derived factor (`migration`, `infrastructure`, `user-interface`, `security`) raises the effective profile.",
+          "requirements": [
+            "EF-GOV-003"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-309-03",
+          "expected": "A derived factor never lowers a declared factor.",
+          "requirements": [
+            "EF-GOV-003"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-310",
+      "number": 151,
+      "title": "[repository] Act on notes and planning answers only from authorized logins",
+      "depends_on": [
+        "ISSUE-305",
+        "ISSUE-306"
+      ],
+      "primary": [
+        "AC-9"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-6"
+      ],
+      "completion": [
+        {
+          "id": "CC-310-01",
+          "expected": "AC-9 passes: a retry note from a user outside the owner list is ignored and `flow.py retry` does not run on it.",
+          "requirements": [
+            "EF-GOV-004"
+          ],
+          "criteria": [
+            "AC-9"
+          ]
+        },
+        {
+          "id": "CC-310-02",
+          "expected": "A planning answer from a user outside the owner list is ignored.",
+          "requirements": [
+            "EF-GOV-008"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-311",
+      "number": 152,
+      "title": "[repository] Allow only exact MCP tools, harden the shell guard, and pin kicad-happy",
+      "depends_on": [
+        "ISSUE-308"
+      ],
+      "primary": [
+        "AC-11"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-6"
+      ],
+      "completion": [
+        {
+          "id": "CC-311-01",
+          "expected": "AC-11 passes: an MCP tool named `query_write` is denied.",
+          "requirements": [
+            "EF-SEC-005"
+          ],
+          "criteria": [
+            "AC-11"
+          ]
+        },
+        {
+          "id": "CC-311-02",
+          "expected": "Each denied shell form has one negative test.",
+          "requirements": [
+            "EF-NORM-S3-09-01"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-311-03",
+          "expected": "The `kicad-happy` plugin source names a commit SHA, not a branch or tag.",
+          "requirements": [
+            "EF-NORM-S3-11-01"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-311-04",
+          "expected": "The allowlist still covers the Context Mode tools of PR #134.",
+          "requirements": [
+            "EF-SEC-005"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-312",
+      "number": 153,
+      "title": "[repository] Pin the Claude Code version and record the run identity",
+      "depends_on": [
+        "ISSUE-307"
+      ],
+      "primary": [
+        "AC-12",
+        "AC-13"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-7"
+      ],
+      "completion": [
+        {
+          "id": "CC-312-01",
+          "expected": "AC-12 passes: every session start records the listed identity fields.",
+          "requirements": [
+            "EF-RUN-002"
+          ],
+          "criteria": [
+            "AC-12"
+          ]
+        },
+        {
+          "id": "CC-312-02",
+          "expected": "AC-13 passes: the lint rule fails on an `@latest` install of Claude Code.",
+          "requirements": [
+            "EF-RUN-003"
+          ],
+          "criteria": [
+            "AC-13"
+          ]
+        },
+        {
+          "id": "CC-312-03",
+          "expected": "A change of any identity field starts a new run.",
+          "requirements": [
+            "EF-REC-012"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a dry run that shows the identity event. Operational validation: workflow lint on GitHub.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-313",
+      "number": 154,
+      "title": "[repository] Classify every session outcome from structured fields",
+      "depends_on": [
+        "ISSUE-303",
+        "ISSUE-308"
+      ],
+      "primary": [
+        "AC-14",
+        "AC-15"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-8"
+      ],
+      "completion": [
+        {
+          "id": "CC-313-01",
+          "expected": "AC-14 passes: a success result whose text has `500 ms` is `error`, not `transient`.",
+          "requirements": [
+            "EF-RUN-004"
+          ],
+          "criteria": [
+            "AC-14"
+          ]
+        },
+        {
+          "id": "CC-313-02",
+          "expected": "AC-15 passes: a text that names a verdict word without a `VERDICT:` line gives no verdict.",
+          "requirements": [
+            "EF-RUN-005"
+          ],
+          "criteria": [
+            "AC-15"
+          ]
+        },
+        {
+          "id": "CC-313-03",
+          "expected": "A success without a verdict line is `error`.",
+          "requirements": [
+            "EF-RUN-004"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-313-04",
+          "expected": "Each state has one test and follows the retry rule of the table.",
+          "requirements": [
+            "EF-RUN-010"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-314",
+      "number": 155,
+      "title": "[repository] Show a classified reason and Blocked status on every harness failure",
+      "depends_on": [
+        "ISSUE-310",
+        "ISSUE-312",
+        "ISSUE-313"
+      ],
+      "primary": [
+        "AC-16"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-8"
+      ],
+      "completion": [
+        {
+          "id": "CC-314-01",
+          "expected": "AC-16 passes: when `gh` fails after a push, the leaf has a `harness-error` note and the Blocked status.",
+          "requirements": [
+            "EF-REC-002"
+          ],
+          "criteria": [
+            "AC-16"
+          ]
+        },
+        {
+          "id": "CC-314-02",
+          "expected": "A cancelled run gives a `cancelled` note and the Blocked status.",
+          "requirements": [
+            "EF-REC-002"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-314-03",
+          "expected": "The note is posted before the status move.",
+          "requirements": [
+            "EF-REC-002"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a forced `gh` failure in a dry run.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-315",
+      "number": 156,
+      "title": "[repository] Resume an interrupted delivery from a durable manifest ref",
+      "depends_on": [
+        "ISSUE-301",
+        "ISSUE-312",
+        "ISSUE-314"
+      ],
+      "primary": [
+        "AC-17"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-9"
+      ],
+      "completion": [
+        {
+          "id": "CC-315-01",
+          "expected": "AC-17 passes: with durable resume on and Chapter 5 passed, a transient stop in Chapter 6 starts the next run at Chapter 6 from the pushed branch.",
+          "requirements": [
+            "EF-REC-003"
+          ],
+          "criteria": [
+            "AC-17"
+          ]
+        },
+        {
+          "id": "CC-315-02",
+          "expected": "The ref holds a manifest with no secret (it uses the redaction of ISSUE-301).",
+          "requirements": [
+            "EF-REC-008"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-315-03",
+          "expected": "A torn line is dropped and recorded.",
+          "requirements": [
+            "EF-REC-010"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-315-04",
+          "expected": "With the flag off, behavior equals the behavior before this change.",
+          "requirements": [
+            "EF-MIG-002"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a stop and a resume on a test repository.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-316",
+      "number": 157,
+      "title": "[repository] Resume without repeating a mutation; add an attempt only on retry",
+      "depends_on": [
+        "ISSUE-310",
+        "ISSUE-315"
+      ],
+      "primary": [
+        "AC-18",
+        "AC-33"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-9"
+      ],
+      "completion": [
+        {
+          "id": "CC-316-01",
+          "expected": "AC-18 passes: a completed status move in attempt 1 does not block the same move in attempt 2.",
+          "requirements": [
+            "EF-REC-004"
+          ],
+          "criteria": [
+            "AC-18"
+          ]
+        },
+        {
+          "id": "CC-316-02",
+          "expected": "AC-33 passes: a resumed chapter whose manifest records a done mutation repeats none, and the attempt number is unchanged. `flow.py retry` adds one.",
+          "requirements": [
+            "EF-REC-006",
+            "EF-REC-007"
+          ],
+          "criteria": [
+            "AC-33"
+          ]
+        },
+        {
+          "id": "CC-316-03",
+          "expected": "`start_chapter` no longer adds one at every start.",
+          "requirements": [
+            "EF-REC-007"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-317",
+      "number": 158,
+      "title": "[repository] Validate every skill, command, and agent definition with negative tests",
+      "depends_on": [],
+      "primary": [
+        "AC-19",
+        "AC-20"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-10"
+      ],
+      "completion": [
+        {
+          "id": "CC-317-01",
+          "expected": "AC-19 passes: invalid YAML, a bad name, or a broken reference fails the audit and names the file and the rule.",
+          "requirements": [
+            "EF-MET-001"
+          ],
+          "criteria": [
+            "AC-19"
+          ]
+        },
+        {
+          "id": "CC-317-02",
+          "expected": "AC-20 passes: an orchestrator that calls a skill with `disable-model-invocation: true` fails the audit.",
+          "requirements": [
+            "EF-MET-002"
+          ],
+          "criteria": [
+            "AC-20"
+          ]
+        },
+        {
+          "id": "CC-317-03",
+          "expected": "Every rule has a negative test.",
+          "requirements": [
+            "EF-MET-007"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-318",
+      "number": 159,
+      "title": "[repository] Fix skill defects: run the electronics verifier once and add /factory-status",
+      "depends_on": [
+        "ISSUE-317"
+      ],
+      "primary": [
+        "AC-22"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-8",
+        "QE-5",
+        "QE-7"
+      ],
+      "completion": [
+        {
+          "id": "CC-318-01",
+          "expected": "AC-22 passes: a Chapter 6 dry run with the electronics factor starts the electronics verifier once, from the orchestrator.",
+          "requirements": [
+            "EF-MET-003"
+          ],
+          "criteria": [
+            "AC-22"
+          ]
+        },
+        {
+          "id": "CC-318-02",
+          "expected": "`/factory-status` works and `/status` keeps working.",
+          "requirements": [
+            "EF-MET-005"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-318-03",
+          "expected": "`audit_skills.py` passes on every skill.",
+          "requirements": [
+            "EF-MET-001"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: a Chapter 6 dry run (AC-22).",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-319",
+      "number": 160,
+      "title": "[repository] Check at runtime whether a skill that refuses model invocation is blocked",
+      "depends_on": [
+        "ISSUE-317"
+      ],
+      "primary": [
+        "AC-34"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-10"
+      ],
+      "completion": [
+        {
+          "id": "CC-319-01",
+          "expected": "AC-34 passes: the runtime check records whether the call is blocked and the result is stored in the delivery receipt.",
+          "requirements": [
+            "EF-MET-004"
+          ],
+          "criteria": [
+            "AC-34"
+          ]
+        },
+        {
+          "id": "CC-319-02",
+          "expected": "If the call is not blocked, the leaf reports it as a finding for the owner, and the audit rule of ISSUE-317 stays the guard.",
+          "requirements": [
+            "EF-MET-004",
+            "EF-MET-002"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: System validation: one real session run, once, with a small token use.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-320",
+      "number": 161,
+      "title": "[repository] Record per-agent timing, parents, and evidence hashes in the run record",
+      "depends_on": [
+        "ISSUE-312",
+        "ISSUE-316"
+      ],
+      "primary": [
+        "AC-23"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-11"
+      ],
+      "completion": [
+        {
+          "id": "CC-320-01",
+          "expected": "AC-23 passes: in a finished run, every agent has parent, skill, model, start, end, status, and evidence hashes.",
+          "requirements": [
+            "EF-OPS-001",
+            "EF-OPS-004"
+          ],
+          "criteria": [
+            "AC-23"
+          ]
+        },
+        {
+          "id": "CC-320-02",
+          "expected": "Existing manifests stay readable.",
+          "requirements": [
+            "EF-REC-013"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-321",
+      "number": 162,
+      "title": "[repository] Show the critical path, chapter times, correction loops, and interventions",
+      "depends_on": [
+        "ISSUE-320"
+      ],
+      "primary": [
+        "AC-24"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-11"
+      ],
+      "completion": [
+        {
+          "id": "CC-321-01",
+          "expected": "AC-24 passes: the weekly report shows the four items for a recorded run.",
+          "requirements": [
+            "EF-OPS-002"
+          ],
+          "criteria": [
+            "AC-24"
+          ]
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-322",
+      "number": 163,
+      "title": "[ci] Show a classed note and Blocked status when a merge into the integration branch fails",
+      "depends_on": [
+        "ISSUE-307",
+        "ISSUE-316"
+      ],
+      "primary": [
+        "AC-21"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-8",
+        "QE-5"
+      ],
+      "completion": [
+        {
+          "id": "CC-322-01",
+          "expected": "AC-21 passes: a leaf pull request whose merge into the integration branch fails ends `elims-merge` with a classed note and the Blocked status.",
+          "requirements": [
+            "EF-REC-005"
+          ],
+          "criteria": [
+            "AC-21"
+          ]
+        },
+        {
+          "id": "CC-322-02",
+          "expected": "The retry after a moved head happens once.",
+          "requirements": [
+            "EF-REC-011"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-322-03",
+          "expected": "`ELIMS_MAX_PARALLEL` stays 1.",
+          "requirements": [
+            "EF-RUN-006"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Operational validation: a test pull request with a forced conflict.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-323",
+      "number": 164,
+      "title": "[repository] Add the deterministic regression catalogue for gates, permissions, and recovery",
+      "depends_on": [
+        "ISSUE-309",
+        "ISSUE-311",
+        "ISSUE-322"
+      ],
+      "primary": [
+        "AC-25",
+        "AC-35"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-12",
+        "QE-1",
+        "QE-2",
+        "QE-6"
+      ],
+      "completion": [
+        {
+          "id": "CC-323-01",
+          "expected": "AC-25 passes: each gate, permission, and recovery rule has a case, and no case calls a model.",
+          "requirements": [
+            "EF-ASR-003"
+          ],
+          "criteria": [
+            "AC-25"
+          ]
+        },
+        {
+          "id": "CC-323-02",
+          "expected": "AC-35 passes: 100% of the permission-violation, gate-bypass, prompt-injection, and stale-evidence cases block.",
+          "requirements": [
+            "EF-ASR-005"
+          ],
+          "criteria": [
+            "AC-35"
+          ]
+        },
+        {
+          "id": "CC-323-03",
+          "expected": "The catalogue runs in the plugin suite and in CI.",
+          "requirements": [
+            "EF-ASR-006"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: None beyond the evidence contract.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-324",
+      "number": 165,
+      "title": "[repository] Prove rollback with each flag off and with a package reverted",
+      "depends_on": [
+        "ISSUE-306",
+        "ISSUE-315",
+        "ISSUE-323"
+      ],
+      "primary": [
+        "AC-28",
+        "AC-29"
+      ],
+      "supports": [],
+      "product_sources": [
+        "QE-4"
+      ],
+      "completion": [
+        {
+          "id": "CC-324-01",
+          "expected": "AC-28 passes: with each flag off, the regression suite behaves as before the change.",
+          "requirements": [
+            "EF-MIG-002"
+          ],
+          "criteria": [
+            "AC-28"
+          ]
+        },
+        {
+          "id": "CC-324-02",
+          "expected": "AC-29 passes: a package merged without a flag reverts in one merge, the suite passes, and the earlier behavior returns.",
+          "requirements": [
+            "EF-MIG-003"
+          ],
+          "criteria": [
+            "AC-29"
+          ]
+        },
+        {
+          "id": "CC-324-03",
+          "expected": "The drill record states that a PAT retirement is not undone by a revert.",
+          "requirements": [
+            "EF-SEC-017"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the tests of the completion criteria, written first (strict TDD).",
+        "Regression tests: the core Python checks of `CLAUDE.md` and the plugin suite with the deterministic evals.",
+        "Leaf-specific evidence: Rollback validation: flag off and revert on a test branch.",
+        "Security review: credential, gate, and injection effects of this leaf.",
+        "Rollback validation: revert the change on a test branch; the plugin suite passes and the earlier behavior returns.",
+        "Operational validation: the changed runner or workflow path runs in a dry run; workflow files are linted.",
+        "Documentation review: the pages named below; strict MkDocs build.",
+        "Human acceptance: the owner accepts the complete feature once (feature mode).",
+        "Not required: browser, migration, and hardware validation."
+      ]
+    },
+    {
+      "id": "ISSUE-325",
+      "number": 166,
+      "title": "[docs] Require recorded cost and quality data for a model or effort change",
+      "depends_on": [
+        "ISSUE-323"
+      ],
+      "primary": [
+        "AC-26"
+      ],
+      "supports": [],
+      "product_sources": [
+        "PR-13"
+      ],
+      "completion": [
+        {
+          "id": "CC-325-01",
+          "expected": "AC-26 passes: the page states the rule, and the review of this leaf's pull request confirms it.",
+          "requirements": [
+            "EF-AI-001"
+          ],
+          "criteria": [
+            "AC-26"
+          ]
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the strict MkDocs build and link checks.",
+        "Documentation review: the pages named below.",
+        "Leaf-specific evidence: Review of the pull request (AC-26).",
+        "Not required: system, security, rollback, browser, migration, performance, operational, and hardware validation. The package keeps human acceptance of the feature."
+      ]
+    },
+    {
+      "id": "ISSUE-326",
+      "number": 167,
+      "title": "[docs] Document the hardened factory for the owner and the maintainer",
+      "depends_on": [
+        "ISSUE-311",
+        "ISSUE-318",
+        "ISSUE-319",
+        "ISSUE-321",
+        "ISSUE-324",
+        "ISSUE-325"
+      ],
+      "primary": [],
+      "supports": [],
+      "product_sources": [
+        "PR-1",
+        "PR-3",
+        "PR-9"
+      ],
+      "completion": [
+        {
+          "id": "CC-326-01",
+          "expected": "The strict MkDocs build passes.",
+          "requirements": [
+            "EF-NORM-S6-40-01"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-326-02",
+          "expected": "Each repository variable of SPEC-003 (`ELIMS_AUTHENTICATED_GATES`, `ELIMS_GATE_OWNERS`, `ELIMS_DURABLE_RESUME`) has one documented meaning and default.",
+          "requirements": [
+            "EF-NORM-S7-34-01"
+          ],
+          "criteria": []
+        },
+        {
+          "id": "CC-326-03",
+          "expected": "The owner steps of the main issue appear in the pages, in order.",
+          "requirements": [
+            "EF-NORM-S7-34-01"
+          ],
+          "criteria": []
+        }
+      ],
+      "evidence_contract": [
+        "Focused tests: the strict MkDocs build and link checks.",
+        "Documentation review: the pages named below.",
+        "Leaf-specific evidence: Documentation review and a strict MkDocs build.",
+        "Not required: system, security, rollback, browser, migration, performance, operational, and hardware validation. The package keeps human acceptance of the feature."
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "AC-1",
+      "primary": "ISSUE-304",
+      "support": [
+        "ISSUE-303",
+        "ISSUE-305"
+      ],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "System, security",
+          "GitHub Actions run with a stub session",
+          "Workflow log and receipt"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-2",
+      "primary": "ISSUE-304",
+      "support": [
+        "ISSUE-303",
+        "ISSUE-305"
+      ],
+      "minimum": [
+        "Regression tests",
+        "Security review",
+        "Operational validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "System, security",
+          "GitHub Actions run with a stub session",
+          "Workflow log and receipt"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-3",
+      "primary": "ISSUE-302",
+      "support": [
+        "ISSUE-303",
+        "ISSUE-304"
+      ],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Security review",
+        "Operational validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Operational",
+          "GitHub Actions on a test leaf",
+          "Workflow log"
+        ]
+      ],
+      "minimum_without_primary_label": [
+        "System validation"
+      ]
+    },
+    {
+      "id": "AC-4",
+      "primary": "ISSUE-306",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Rollback validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-5",
+      "primary": "ISSUE-306",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-6",
+      "primary": "ISSUE-308",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-7",
+      "primary": "ISSUE-308",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-8",
+      "primary": "ISSUE-309",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-9",
+      "primary": "ISSUE-310",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-10",
+      "primary": "ISSUE-301",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-11",
+      "primary": "ISSUE-311",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-12",
+      "primary": "ISSUE-312",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-13",
+      "primary": "ISSUE-312",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Operational validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-14",
+      "primary": "ISSUE-313",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-15",
+      "primary": "ISSUE-313",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-16",
+      "primary": "ISSUE-314",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "System validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-17",
+      "primary": "ISSUE-315",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "System validation",
+        "Rollback validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-18",
+      "primary": "ISSUE-316",
+      "support": [
+        "ISSUE-303"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-19",
+      "primary": "ISSUE-317",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-20",
+      "primary": "ISSUE-317",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-21",
+      "primary": "ISSUE-322",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Operational validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Operational",
+          "GitHub Actions on a test leaf",
+          "Workflow log"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-22",
+      "primary": "ISSUE-318",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "System",
+          "Chapter 6 dry run",
+          "Session log"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-23",
+      "primary": "ISSUE-320",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-24",
+      "primary": "ISSUE-321",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-25",
+      "primary": "ISSUE-323",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-26",
+      "primary": "ISSUE-325",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Review",
+          "Pull request of the change",
+          "Cited data"
+        ]
+      ],
+      "minimum_without_primary_label": [
+        "Regression tests"
+      ]
+    },
+    {
+      "id": "AC-27",
+      "primary": "ISSUE-308",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Performance validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Performance",
+          "pytest timing and a workflow run",
+          "Manifest timing record"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-28",
+      "primary": "ISSUE-324",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Rollback validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Rollback",
+          "Flag-off test run; revert on a test branch",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-29",
+      "primary": "ISSUE-324",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "Rollback validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Rollback",
+          "Flag-off test run; revert on a test branch",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-30",
+      "primary": "ISSUE-307",
+      "support": [
+        "ISSUE-306"
+      ],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-31",
+      "primary": "ISSUE-308",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-32",
+      "primary": "ISSUE-301",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Security review",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-33",
+      "primary": "ISSUE-316",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-34",
+      "primary": "ISSUE-319",
+      "support": [],
+      "minimum": [
+        "Regression tests",
+        "System validation",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "System",
+          "Real session run",
+          "Session log"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "AC-35",
+      "primary": "ISSUE-323",
+      "support": [],
+      "minimum": [
+        "Focused tests",
+        "Regression tests",
+        "Documentation review",
+        "Human acceptance"
+      ],
+      "artifacts": [
+        [
+          "Focused tests",
+          "pytest",
+          "Test report"
+        ]
+      ],
+      "minimum_without_primary_label": []
+    },
+    {
+      "id": "OC-1",
+      "primary": "ISSUE-302",
+      "support": [
+        "ISSUE-304",
+        "ISSUE-305"
+      ],
+      "rule": "Every job that references the automation credential checks out the base SHA or `main` and runs no candidate file. A workflow-lint regression case enforces it over every listed workflow and the trusted delivery job.",
+      "evidence": [
+        "Workflow lint with failing and compliant fixtures",
+        "Trusted job and session configuration review"
+      ]
+    },
+    {
+      "id": "OC-2",
+      "primary": "ISSUE-302",
+      "support": [
+        "ISSUE-304",
+        "ISSUE-305"
+      ],
+      "rule": "Credential-holding jobs set `enable-cache: false`, the session job saves no cache, and a lint case fails any credential-holding job that has a cache step.",
+      "evidence": [
+        "Workflow lint with failing and compliant fixtures",
+        "Trusted job and session configuration review"
+      ]
+    }
+  ],
+  "completion_policy": "CC IDs identify pinned plan checklist entries. All are unassessed. Requirements are proposed relevance links. Criteria lists explicit AC/OC mentions only. See semantic-review.md for inherited constraints.",
+  "feature_gate": {
+    "plan": "ISSUE-PLAN-003",
+    "policy_version": "1.8.0",
+    "delivery_mode": "feature",
+    "workflow_profile": "critical",
+    "human_acceptance": "Once on the feature pull request. Bind to the final candidate and verify all leaf evidence.",
+    "status": "unassessed"
+  }
+}

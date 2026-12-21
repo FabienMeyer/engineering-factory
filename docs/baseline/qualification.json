@@ -1,0 +1,162 @@
+{
+  "status": "Proposed review allocation. All checks unassessed. No release or activation authority.",
+  "usage": "Use traceability.json for Q to V and V to Q lookups. One primary evidence category per check. Apply other relevant categories and source obligations. Product focus lists are illustrative and non-exhaustive.",
+  "categories": [
+    {
+      "id": "Q0",
+      "name": "Baseline",
+      "evidence": "Source and disposition register, unresolved conflicts, authorized scope and independent review",
+      "hold": "An unresolved source discrepancy affects the claim",
+      "check_count": 28
+    },
+    {
+      "id": "Q1",
+      "name": "Contract",
+      "evidence": "Versioned interfaces, ownership, input and output schemas, compatibility fixtures and pins",
+      "hold": "Contract revision or owner cannot be established",
+      "check_count": 39
+    },
+    {
+      "id": "Q2",
+      "name": "Verification",
+      "evidence": "Protected test report with expected and actual results, commands, controls, timing and fixture digests",
+      "hold": "Wrong failure cause, missing positive control or candidate-controlled evaluator",
+      "check_count": 51
+    },
+    {
+      "id": "Q3",
+      "name": "Security and capability",
+      "evidence": "Trust boundary, access policy, isolation profile, denied and permitted cases and independent evaluator identity",
+      "hold": "Unqualified boundary, unsafe fallback or any failed mandatory security case",
+      "check_count": 98
+    },
+    {
+      "id": "Q4",
+      "name": "Operations",
+      "evidence": "Environment inventory, restart and rollback traces, restored state and reconciled effect receipts",
+      "hold": "Uncertain external effect or missing restore evidence",
+      "check_count": 75
+    },
+    {
+      "id": "Q5",
+      "name": "Product acceptance",
+      "evidence": "Representative task records, exact candidate and authenticated acceptance by the authorized human where required",
+      "hold": "Scope mismatch, stale acceptance or missing applicable consumer",
+      "check_count": 17
+    },
+    {
+      "id": "Q6",
+      "name": "Release authority",
+      "evidence": "Immutable release manifest, rights review, rollback pin and authenticated publication decision for this product and target",
+      "hold": "Rebuilt artifact, unknown rights or absent publication authority",
+      "check_count": 6
+    },
+    {
+      "id": "Q7",
+      "name": "Activation",
+      "evidence": "Separate authorization for the target environment and capability, effective protections and stop procedure",
+      "hold": "Only release approval is present or an operating prerequisite has expired",
+      "check_count": 4
+    }
+  ],
+  "profiles": [
+    {
+      "product": "eLIMS reference",
+      "milestones": [
+        "G1"
+      ],
+      "focus": [
+        "EF-SEC-001",
+        "EF-PUB-001",
+        "EF-GOV-007",
+        "EF-ASR-004",
+        "EF-ASR-005",
+        "EF-REC-006",
+        "EF-SEC-018"
+      ],
+      "expected": "Join all AC, OC and leaf contracts to exact revisions. Preserve AC-27 timing and AC-35 complete blocking. Retain one feature-level human decision covering the leaf evidence.",
+      "reject": "A leaf note or an automation label alone"
+    },
+    {
+      "product": "Essential candidate",
+      "milestones": [
+        "G2",
+        "G3"
+      ],
+      "focus": [
+        "EF-MIG-001",
+        "EF-MIG-006",
+        "EF-NORM-S7-42-01",
+        "EF-NORM-S6-05-01",
+        "EF-DEP-001",
+        "EF-NORM-S6-31-01"
+      ],
+      "expected": "Demonstrate one governed slice on a qualified platform with a pinned first consumer, read-only diagnostics, interrupted setup and isolated restore.",
+      "reject": "First consumer success used to claim release"
+    },
+    {
+      "product": "Essential release",
+      "milestones": [
+        "G5",
+        "G6"
+      ],
+      "focus": [
+        "EF-NORM-S7-68-01",
+        "EF-RUN-001",
+        "EF-NORM-S7-37-01",
+        "EF-NORM-S7-73-01",
+        "EF-PUB-006",
+        "EF-REC-014"
+      ],
+      "expected": "Carry forward current candidate evidence. Verify two independent projects on the same immutable version, contention, privacy, GUI disposition and authorized release digest.",
+      "reject": "Two installations of one project or a standalone SDK user"
+    },
+    {
+      "product": "Standalone SDK",
+      "milestones": [
+        "G4"
+      ],
+      "focus": [
+        "EF-NORM-S5-10-01",
+        "EF-NORM-S5-12-01",
+        "EF-NORM-S5-17-01",
+        "EF-NORM-S5-28-01",
+        "EF-NORM-S5-29-01",
+        "EF-NORM-S5-30-01",
+        "EF-NORM-S7-43-01"
+      ],
+      "expected": "Install independently, reproduce French and English native PDF anchors through API and CLI, test cache invalidation and lexical retrieval on pinned labels. Record limits on unsupported formats.",
+      "reject": "A lexical test used to claim hybrid retrieval or OCR"
+    },
+    {
+      "product": "Research application",
+      "milestones": [
+        "G7"
+      ],
+      "focus": [
+        "EF-NORM-S5-20-01",
+        "EF-NORM-S5-21-01",
+        "EF-NORM-S5-22-01",
+        "EF-NORM-S7-27-01",
+        "EF-NORM-S7-69-01",
+        "EF-KNW-003"
+      ],
+      "expected": "Trace appraisal and export to the SDK revision, show uncertainty and preserve user control of external AI. Assess representative research tasks independently.",
+      "reject": "Extraction quality used as evidence of scientific appraisal"
+    },
+    {
+      "product": "Complete expansion",
+      "milestones": [
+        "G7"
+      ],
+      "focus": [
+        "EF-NORM-S1-07-01",
+        "EF-NORM-S1-11-01",
+        "EF-NORM-S7-44-01",
+        "EF-NORM-S7-59-01"
+      ],
+      "expected": "Identify incremental capabilities, their consumers and separate acceptance profiles before assessing the expansion. Retain applicable Essential evidence only while valid.",
+      "reject": "Essential release authorization copied to Complete"
+    }
+  ]
+}
