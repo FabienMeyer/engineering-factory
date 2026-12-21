@@ -149,3 +149,21 @@ Compared the complete recursive Git trees for main at d92777d62fe6271062b61659db
 - The GitHub releases listing returned no releases. Neither examined tree contains the ZIP, its seven original members as a set or the seven session transcripts.
 
 Use the audit and baseline as available secondary sources. The matching audit blob provides one source across both trees. It does not independently corroborate itself. This inventory is limited to the named revisions and release listing.
+
+## Allocation and owner criteria review
+
+The [reviewed input](https://github.com/FabienMeyer/engineering-factory/tree/aa087ba8b59418c028a5d022caf199d1a1441228/docs/baseline) contains 318 distinct EF identifiers and 318 distinct verification identifiers. All 221 decision keys occur in the catalogue. The 375 decision references and 203 source references resolve in both directions in the [index](traceability.json).
+
+To reproduce the [allocation table](roadmap.md#first-review-by-evidence-category), group [records](requirements.json) by milestone. Follow each criterion to its two neighbors, the originating requirement and one primary Q category. Check the reverse links. Compare each G node's EF set with that group, its R set with review_items and both with the published roadmap row. All eight rows matched the [structured roadmap](roadmap.json). These counts describe coverage of planned checks. They do not report test outcomes.
+
+### Owner criteria outside SPEC-003
+
+The [approved issue plan](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/product/issues/approved/ISSUE-PLAN-003-software-factory-v2.md) text matched the historical copy at `77522f62c591793031af76857e43702f616854c5`. Both owner rules and their primary and supporting assignments matched the [leaf matrix](elims-qualification.json). Together with the [35 SPEC criteria](spec-003-traceability.md#source-comparison-at-the-g1-reference), these account for 37 criterion records.
+
+| Owner rule | Primary checks on #143 | Supporting evidence on #145 and #146 |
+| --- | --- | --- |
+| OC-1 · EF-SEC-008 / V-SEC-008 | CC-302-01 and CC-302-05 cover trusted checkout and exclusion of candidate execution. Reject either violation independently. | CC-304-03 covers delivery. CC-305-03 covers planning and feature. Verify each job before retiring its exception. |
+| OC-2 · EF-SEC-009 / V-SEC-009 | CC-302-02 and CC-302-05 cover explicit cache disablement and absence of cache steps in credential-bearing jobs. Test both conditions separately. | Read CC-304-03 with CC-304-04 for trusted delivery, including exclusion of session-writable cache restores. CC-305-03 extends the rule to both other workflows. |
+| OC-2 · EF-SEC-010 / V-SEC-010 | CC-302-02 prohibits session cache saves. Retain a failing save fixture and a compliant control. | Follow EF-SEC-010 to CC-304-04 even though its text omits the OC identifier. CC-305-03 covers planning and feature. |
+
+The plan starts with six workflows under lint (elims-status, elims-merge, elims-learn, elims-report, elims-main-guard and elims-label-waves). CC-302-05 limits pending exceptions to delivery, planning and feature. The planned count falls from three to two after delivery and to zero after planning and feature. Require the lint report and configuration review for each transition. Disabled workflows supply no evidence that an exception was resolved. No transition is claimed here.

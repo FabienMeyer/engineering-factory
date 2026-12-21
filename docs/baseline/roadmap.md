@@ -78,3 +78,21 @@ The two paths converge at [#167](https://github.com/FabienMeyer/elims/issues/167
 All 37 primary assignments and 17 support assignments matched the published criteria and the reverse criterion records. The [traceability index](traceability.json) matched the expected neighbors for every ISSUE and CC. Across 1,346 keys and 2,418 undirected links, every neighbor linked back and no neighbor list contained duplicates. Use the matrix for direction and role. These checks establish consistency of the references only.
 
 The owner confirmed that Actions stays disabled. Hosted cancellation under R08 is deferred without waiver. The [R13 decision](g1-reference-review.md#r13-owner-approval-and-github-evidence) records owner approval. The feature receipt still needs to bind the final candidate to the complete evidence package. G1 remains open.
+
+## First review by evidence category
+
+Each cell counts distinct requirements assigned to the row for first review and to the column through their planned verification. Read the [category definitions and hold conditions](qualification.json) alongside these counts. For example, the G1 row includes one activation review. It grants no activation authority. A zero leaves applicable inherited controls in force.
+
+| Review | Q0 | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| G0 | 23 | 2 | 1 | 3 | 1 | 0 | 0 | 0 | 30 |
+| G1 | 2 | 2 | 18 | 60 | 31 | 0 | 0 | 1 | 114 |
+| G2 | 0 | 13 | 1 | 0 | 3 | 0 | 1 | 0 | 18 |
+| G3 | 2 | 18 | 17 | 25 | 37 | 8 | 0 | 1 | 108 |
+| G4 | 1 | 4 | 13 | 7 | 2 | 1 | 0 | 0 | 28 |
+| G5 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 2 |
+| G6 | 0 | 0 | 0 | 1 | 1 | 0 | 5 | 1 | 8 |
+| G7 | 0 | 0 | 1 | 2 | 0 | 6 | 0 | 1 | 10 |
+| Total | 28 | 39 | 51 | 98 | 75 | 17 | 6 | 4 | 318 |
+
+See the [allocation check and owner criteria](verification.md#allocation-and-owner-criteria-review) for the join and the G1 cache evidence split.
