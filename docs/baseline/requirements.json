@@ -888,7 +888,7 @@
       "scope": "Factory",
       "requirement": "Require suitability evidence for local and hosted execution",
       "criterion": "V-NORM-S5-04-01",
-      "check": "Exclude an unqualified local model and prevent silent paid fallback",
+      "check": "Evaluate local and hosted profiles separately. Exclude each profile lacking suitability evidence for the task. When the preferred profile is unavailable, verify no paid fallback occurs without authorization.",
       "sources": [
         "FR-007"
       ]
@@ -902,7 +902,7 @@
       "scope": "Factory",
       "requirement": "Compile governing, activity, objective, knowledge, working and reserve layers",
       "criterion": "V-NORM-S5-05-01",
-      "check": "Inspect a context manifest for each layer and its budget",
+      "check": "Compare the compiled manifest with the governing, activity, objective, knowledge, working and reserve allocations. Account for each layer and its budget. Flag missing mandatory content and reserve consumed as working space.",
       "sources": []
     },
     {
@@ -914,7 +914,7 @@
       "scope": "Factory",
       "requirement": "Preserve mandatory context during minimization",
       "criterion": "V-NORM-S5-06-01",
-      "check": "Overflow the budget and require decomposition, eligible rerouting or hold",
+      "check": "Exceed the available budget with optional material, then with mandatory material alone. Preserve mandatory context in both cases. If it cannot fit, require decomposition, eligible rerouting or a hold.",
       "sources": []
     },
     {
@@ -926,7 +926,7 @@
       "scope": "Factory",
       "requirement": "Count failed work and human effort per accepted outcome",
       "criterion": "V-NORM-S5-07-01",
-      "check": "Include a failed attempt and report undefined when none accepted",
+      "check": "Recompute effort per accepted outcome from a fixture with a failed attempt, a retry and human correction. Include all three costs. Report an undefined ratio when no outcome is accepted.",
       "sources": []
     },
     {
@@ -964,7 +964,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Key extraction by source content and parser configuration",
       "criterion": "V-NORM-S5-10-01",
-      "check": "Change one byte or parser version and observe a cache miss",
+      "check": "Repeat extraction with identical source bytes and parser configuration. Confirm reuse of the eligible cached result. Change one byte, parser version or configuration independently and require a miss each time.",
       "sources": []
     },
     {
@@ -976,7 +976,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Prefer native parsing and target OCR to deficient regions",
       "criterion": "V-NORM-S5-11-01",
-      "check": "Compare native and mixed scans for explicit unreadable regions or qualified OCR",
+      "check": "Compare native and mixed pages with labeled readable and deficient regions. Preserve native text where usable. Limit OCR to deficient regions and explicitly identify any region still unreadable.",
       "sources": []
     },
     {
@@ -988,7 +988,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Preserve versioned page, section, table and figure anchors",
       "criterion": "V-NORM-S5-12-01",
-      "check": "Resolve each citation on its pinned revision",
+      "check": "Resolve page, section, table and figure citations against the pinned document. Verify each target matches its labeled location after a newer revision becomes available.",
       "sources": []
     },
     {
@@ -1000,7 +1000,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Enable hybrid retrieval only on measured query benefit",
       "criterion": "V-NORM-S5-13-01",
-      "check": "Compare lexical and hybrid results by labeled query class",
+      "check": "Compare lexical and hybrid retrieval on the same labeled queries by class. Record the benefit against the declared measure. Keep hybrid disabled for a claim with no demonstrated benefit.",
       "sources": []
     },
     {
@@ -1024,7 +1024,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Filter knowledge by provenance, authorization, approval and validity",
       "criterion": "V-NORM-S5-15-01",
-      "check": "Exclude superseded and foreign records before ranking",
+      "check": "Mix eligible records with records of unknown provenance, foreign scope, missing approval and expired or superseded revisions. Confirm only eligible records reach ranking.",
       "sources": [
         "FR-011"
       ]
@@ -1050,7 +1050,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Install the SDK independently of Factory",
       "criterion": "V-NORM-S5-17-01",
-      "check": "Run API and CLI fixtures in a clean SDK-only environment",
+      "check": "Install the SDK without Factory in a clean environment. Run equivalent API and CLI fixtures and compare each result with the published contract. Flag any undeclared Factory dependency.",
       "sources": []
     },
     {
@@ -1074,7 +1074,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Keep OCR and RAG integrations optional",
       "criterion": "V-NORM-S5-19-01",
-      "check": "Import the core without either dependency",
+      "check": "With OCR and RAG integrations absent, import the core and complete a native extraction fixture. Verify that requesting an unavailable integration reports its absence without breaking the core path.",
       "sources": []
     },
     {
@@ -1098,7 +1098,7 @@
       "scope": "Research",
       "requirement": "Require explicit approval for external AI in the local research GUI",
       "criterion": "V-NORM-S5-21-01",
-      "check": "Deny consent and observe zero external requests",
+      "check": "Use a simulated external service. With consent absent or denied, verify zero outgoing requests. With explicit approval, verify only the authorized request reaches the simulator.",
       "sources": []
     },
     {
@@ -1122,7 +1122,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Invalidate cache layers by their dependencies",
       "criterion": "V-NORM-S5-23-01",
-      "check": "Change embedding settings and retain only unaffected extraction results",
+      "check": "Change embedding settings alone. Retain eligible extraction results and invalidate dependent embeddings and indexes. Compare rebuilt results with a clean run using the changed settings.",
       "sources": []
     },
     {
@@ -1134,7 +1134,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Bind analysis to versioned input snapshots",
       "criterion": "V-NORM-S5-24-01",
-      "check": "Update a source and identify every stale dependent analysis",
+      "check": "Update one source shared by two analyses and leave a third independent. Identify both affected analyses as stale against the new snapshot while preserving their original bindings and the unaffected result.",
       "sources": [
         "FR-011"
       ]
@@ -1148,7 +1148,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Propagate deletion policy to derivatives",
       "criterion": "V-NORM-S5-25-01",
-      "check": "Expire a source and check indexes, snapshots and retained exceptions",
+      "check": "Expire a source under the applicable deletion policy. Trace its derivatives through indexes and snapshots. Verify deletion where required and an applicable documented exception for each retained copy.",
       "sources": []
     },
     {
@@ -1196,7 +1196,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Score retrieval, coverage, revision, citation and generation separately",
       "criterion": "V-NORM-S5-29-01",
-      "check": "Return a relevant but stale citation and fail revision independently",
+      "check": "Score retrieval, coverage, revision, citation and generation independently. Seed a relevant but obsolete citation. Require a revision failure even when retrieval succeeds and retain all five results.",
       "sources": []
     },
     {
@@ -1208,7 +1208,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Evaluate initial French and English support separately",
       "criterion": "V-NORM-S5-30-01",
-      "check": "Report per-language results for paired documents",
+      "check": "Evaluate paired French and English documents on equivalent tasks. Record separate denominators, results and errors for each language. Leave a language unqualified if its own evidence is missing.",
       "sources": []
     },
     {
@@ -1244,7 +1244,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Report quality, latency, resources and cost on comparable accepted tasks",
       "criterion": "V-NORM-S5-33-01",
-      "check": "Recalculate from raw runs including failures",
+      "check": "Recompute quality, latency, resource use and cost from the same task cohort. Include failed work in consumed resources and cost. Publish the accepted count and flag undefined per-acceptance measures when it is zero.",
       "sources": []
     },
     {
