@@ -105,3 +105,13 @@ Recomputed the six synthetic time examples in [assurance](assurance.md#recovery-
 Compared the 318 catalogue records with c7b1ede. Nine check descriptions changed and all other fields matched. R09 now references 12 controls and G3. Its eight additional links bring the graph to 2,394 reciprocal pairs across 1,346 keys. Checked every adjacency list for duplicate and missing reverse links. Compared all 13 roadmap review items with graph control and milestone neighbors.
 
 Recalculated the six synthetic [budget examples](architecture.md#configuration-and-admission-review) from the shared and project balances. Three requests fit both balances and three exceed at least one. This checks arithmetic only. No scheduler, isolation backend or provider was exercised. Neither configuration precedence nor cross-installation authority is inferred from the examples.
+
+## R01 repository inventory
+
+Compared the complete recursive Git trees for main at d92777d62fe6271062b61659dbc35a44f856d4e4 and the working branch at f0d366d2d490f79060c1b58fcebd629b45eecfe0. Neither listing was truncated. All four main files have identical Git blob IDs on both revisions. The working tree adds only 26 files under docs/baseline.
+
+- [main audit directory](https://github.com/FabienMeyer/engineering-factory/tree/d92777d62fe6271062b61659dbc35a44f856d4e4/docs/audits) contains one Markdown audit, blob 079a3000c21be671980528fb92bb4d6f55f09a3d. Its specification input row identifies the archive and digest.
+- [Working documentation](https://github.com/FabienMeyer/engineering-factory/tree/f0d366d2d490f79060c1b58fcebd629b45eecfe0/docs) contains audits, baseline and prompts. The prompt is a continuation guide. The decision register identifies its entries as condensed reconstructions.
+- The GitHub releases listing returned no releases. Neither examined tree contains the ZIP, its seven original members as a set or the seven session transcripts.
+
+Use the audit and baseline as available secondary sources. The matching audit blob provides one source across both trees. It does not independently corroborate itself. This inventory is limited to the named revisions and release listing.
