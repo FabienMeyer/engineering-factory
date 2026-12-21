@@ -96,3 +96,21 @@ Each cell counts distinct requirements assigned to the row for first review and 
 | Total | 28 | 39 | 51 | 98 | 75 | 17 | 6 | 4 | 318 |
 
 See the [allocation check and owner criteria](verification.md#allocation-and-owner-criteria-review) for the join and the G1 cache evidence split.
+
+## Controls reviewed at other milestones
+
+For each [review item](roadmap.json), compare its milestones with the first review of each linked [requirement](requirements.json). Ten of 83 control links have a first review outside the item's milestone set. The following table accounts for all ten. A later review can inform an earlier decision about scope or evidence needed. It cannot supply a result in advance.
+
+| Item and affected milestone | First review | Linked controls | Boundary to retain |
+| --- | --- | --- | --- |
+| R02 · G3 | G1 | EF-NORM-S3-05-01 | Apply the most restrictive permission when policies conflict. |
+| R03 · G3/G6 | G5 | EF-NORM-S7-68-01, EF-NORM-S7-44-01 | Separate staged adoption from evidence of two independent consumers on the same pin. |
+| R05 · G1 | G3 | EF-DEP-002 | A compatibility check does not demonstrate restoration after a failed installation upgrade. |
+| R06 · G1 | G3 | EF-NORM-S6-16-01 | Preserve exact content binding when applying approval rules to the inbox. |
+| R09 · G3 | G1 | EF-NORM-S3-16-01 | Check both suspension of new operations and reconciliation of in-flight effects. |
+| R09 · G3 | G5 | EF-NORM-S7-68-01 | Keep one installation distinct from independent consumer qualification. |
+| R10 · G2/G4 | G0 | EF-NORM-S7-38-01 | A repository plan still requires justification and authorization to create it. |
+| R11 · G3/G4/G7 | G0 | EF-NORM-S7-49-01 | Reassess available capacity when operational scope changes. |
+| R13 · G1 | G0 | EF-NORM-S7-55-01 | Feature acceptance and bounded implementation authority are separate decisions. |
+
+At [79dda4a](https://github.com/FabienMeyer/engineering-factory/tree/79dda4abcf838df6ec475fa6f4c13c38e8799fee/docs/baseline), all 13 review items matched their [graph](traceability.json) neighbors in both directions across 83 control links and 24 milestone links. EF-NORM-S7-68-01 appears twice above because R03 and R09 use it for different decisions. No milestone allocation or closure status changed.
