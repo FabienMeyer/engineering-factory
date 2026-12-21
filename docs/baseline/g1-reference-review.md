@@ -136,3 +136,11 @@ The owner confirmed [eLIMS main at a67c8f0f7baaf59d3020611f4f87fc9ad1568251](htt
 This resolves the choice of revision. R08 still needs hosted cancellation evidence. For cancellation before and after marker emission, record the run revision, step outcome, marker state and actual artifact availability. If an artifact exists, verify its contents independently before drawing a safety conclusion. A local marker alone cannot establish whether an upload occurred.
 
 G1 and #142 remain open. R13 still requires authenticated feature acceptance. This decision authorizes no workflow execution, branch changes in eLIMS or ticket closure.
+
+### R13 owner approval and GitHub evidence
+
+The owner explicitly approved R13 in the working conversation following selection of `a67c8f0f7baaf59d3020611f4f87fc9ad1568251` for ISSUE-301. The human decision is recorded. The authenticated feature receipt remains outstanding.
+
+[Leaf #142](https://github.com/FabienMeyer/elims/issues/142) specifies one owner acceptance via `/accept` on the complete feature pull request. [Tracking issue #141](https://github.com/FabienMeyer/elims/issues/141) remains open. A GitHub query across open and closed pull requests returned no PR with head `FabienMeyer:integration/141-software-factory-v2-harness`. The merged leaf PR #170 targeted main directly. Preserve the feature PR link, authenticated owner action and revision binding when available. No command was posted on the owner's behalf.
+
+The read-only recheck found all 18 workflow definitions on eLIMS main individually marked `disabled_manually`, zero queued runs and zero in progress. The six runs on the pinned revision were dependency updates. None supplied hosted cancellation evidence. This snapshot covers individual workflows only. R08 and G1 remain open. No workflow was enabled or dispatched.
