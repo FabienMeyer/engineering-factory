@@ -1,0 +1,43 @@
+# G1 reference review — eLIMS ISSUE-301
+
+**Disposition: reconcile existing work before scheduling.** This read-only follow-up is outside the accepted G0 snapshot. The [published ticket #142](https://github.com/FabienMeyer/elims/issues/142) is open. [PR #170](https://github.com/FabienMeyer/elims/pull/170) was already merged into eLIMS main at 2026-12-19T15:52:12Z. The merge and the ticket state are separate facts. Do not recreate the patch, close the ticket or advance its successors from the merge alone.
+
+## Revision inventory
+
+| Role | Git revision | Comparison |
+|---|---|---|
+| Historical base and observed integration/141-software-factory-v2-harness | [77522f6](https://github.com/FabienMeyer/elims/tree/77522f62c591793031af76857e43702f616854c5) | Same revision used by the audit and the PR base |
+| Security report candidate | [9e936dd](https://github.com/FabienMeyer/elims/tree/9e936ddca3177834ff7d4ae9854e3d68e61be547) | Eleven changed files relative to the base, matching the security report inventory |
+| PR head | [6ebecee](https://github.com/FabienMeyer/elims/tree/6ebecee6d7fe2cd5a262bbda7925f46c8d12eac1) | Adds only the two traceability records relative to that candidate |
+| Observed eLIMS main | [a67c8f0](https://github.com/FabienMeyer/elims/tree/a67c8f0f7baaf59d3020611f4f87fc9ad1568251) | Identical tracked file contents and modes to the PR head. Thirteen changed files relative to the integration base |
+
+Compared complete recursive Git listings by path, blob ID and mode. File equivalence does not transfer a check or approval between commit identities. The integration branch still points to the historical base. Re-evaluate ancestry and the chosen reference before dependent work. No branch update is implied.
+
+## Ownership and behavior
+
+All five paths named in the ticket changed. Eight additional files changed: the planning and feature runners, three workflow definitions, the operations guide and two traceability records. The changed-file list in the [security report](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/product/traceability/ISSUE-301-security.json) covers the eleven files before the evidence commit. Reconcile the expanded ownership with an authorized plan revision. The diff alone cannot establish prior approval.
+
+The [original sink inventory](redaction-review.md) describes the earlier base. At the merged revision, delivery, planning and feature each condition the final upload on `always()` and their own step's `artifacts_safe` output being true. [Runner finalization](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/afk_delivery.py#L376-L383) invokes the [scanner](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/redact.py#L165-L209) before setting the output. These are implementation observations. A separate trusted evaluation still needs to establish what can leave the runner under failure and cancellation.
+
+[run_check.py](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/run_check.py#L89-L99) did not change. It retains its own filtering behavior. Check its command log, cached results and downstream consumers against the same synthetic fixtures before deciding whether any change is needed. No defect is inferred from an unchanged file alone.
+
+## Evidence disposition
+
+The [TRACE-301 record](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/product/traceability/ISSUE-301.md) reports implementation complete, a failing-first sequence and 36 focused cases passing after technical verification. It explicitly leaves hosted CI and feature acceptance pending. The [test module](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/tests/test_redact.py) contains 22 test function definitions including parameterized cases. No tests were executed in this review.
+
+| Ticket criterion | Reported evidence | Outstanding verification |
+|---|---|---|
+| CC-301-01 · AC-10 and AC-32 | Writer, comment, manifest, receipt, final scan and upload checks | Verify actual selected outputs with independent synthetic controls, including all three runners and the unchanged writer path |
+| CC-301-02 | Split stream and restored session cases | Confirm reconstructed content, escaped data and cancellation selection against the frozen inventory |
+| CC-301-03 | Repeated masking and harmless input controls | Compare benign bytes and repeat results on the exact assessed revision |
+| CC-301-04 | Local process and socket guards reported | Verify the protected evaluator and offline evidence provenance |
+
+The tracked merge tree contains no delivery receipt under the cited local artifact directory. That observation says nothing about protected storage elsewhere. The evidence record references rollback and operational results. Obtain the redacted receipt and its revision binding through an authorized location. Keep the [full contract](elims-qualification.json), including feature-level acceptance under R13. G0 acceptance in Engineering Factory cannot satisfy eLIMS acceptance.
+
+## Containment snapshot
+
+Individual GitHub workflow reads for all 18 definitions on eLIMS main returned `disabled_manually`. Separate queries returned zero queued and zero in-progress runs. Six runs associated with the merge SHA were dynamic dependency updates, not harness validation. The PR head query returned no runs. These observations cannot establish continuous suspension, absent credentials or a passing CI result. Recheck immediately before any separately authorized work.
+
+The observed active ruleset 27844155 targets the default branch. It declares zero required approving reviews and an empty required status-check list. The main tree contains no CODEOWNERS file. The returned ruleset does not cover integration branches. No effective enforcement or identity privileges were tested. R04 and protected activation remain open.
+
+All 26 tickets #142–167 were open at inspection. Dependency fields and the 89 completion and 224 evidence texts matched the pinned matrix. #143 and #144 depend on ISSUE-301. #158 remains a graph root. No schedule change follows from these reads.
