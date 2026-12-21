@@ -20,3 +20,7 @@ Track A retains priority and one active leaf. Track C need not wait for G2 or G3
 Record product, profile, requirement and check IDs, source and candidate digests, evaluator and fixture revisions, environment, producer identity, evidence references, classification, dependency validity and verdict. Attach separate records for qualification, human acceptance, release and activation. Invalidate affected descendants on change. Report applicable, passed, failed, missing, invalid, inconclusive and error counts by scope. Record exclusions with rationale. A missing mandatory result holds the gate.
 
 Q0 reviews the baseline. Q1 checks contracts, Q2 behavior, Q3 security and capability, Q4 operations, Q5 user and consumer acceptance, Q6 release authority and Q7 activation. M0–M4 in [assurance](assurance.md) concern model profiles only. Preserve a positive companion for every negative test and verify the intended failure cause.
+
+## G1 and release evidence refinements
+
+Before scheduling #142, resolve [output ownership and verification](redaction-review.md) under R08. A shared filtering utility alone cannot close the leaf. At G2 demonstrate the prior consumer pin can be restored. At G3 include interrupted setup, governed recovery and credential-free documentation previews. At G6 bind the release documentation to its approved digest and retain a separate restoration result. Review the [audit coverage table](v03-audit-traceability.md) for applicable controls.

@@ -48,3 +48,11 @@ Additional checks against the plan summary:
 - ISSUE-307 requires operational validation of the automation identity despite omission from the summary's operational list.
 - The summary calls for the plugin suite on every leaf. ISSUE-325 and ISSUE-326 list documentation checks without a regression entry. Retain the plan obligation and record per-leaf results. Package evidence cannot silently waive a leaf obligation.
 - AC-2 needs the mapped system and security artifact as well as the operational minimum. No checklist or summary replaces the full SPEC evidence contract.
+
+## Direct audit coverage at 73934d6
+
+The [audit crosswalk](v03-audit-traceability.md) adds 90 direct FR-to-EF associations over the 18 section 3 targets. Twelve new proposed controls bring the catalogue to 318 EF records and 318 V identifiers. The graph now has 1,325 keys and 1,990 reciprocal pairs. Earlier counts describe prior snapshots.
+
+Read back the catalogue, graph and crosswalk from GitHub. All three matched the assembled files. Checked unique EF and V IDs, each record's milestone, decision, source and verification neighbors, reverse membership of every edge and equality of the Markdown FR lists with graph EF neighbors and catalogue source memberships. Scope is audit-derived. Original archive fidelity and independent qualification remain open.
+
+For #142 compared the published exclusive resource list to pinned delivery, planning, feature, manifest and check writers and all three workflow upload selectors. [Review record](redaction-review.md) separates listed paths, uncovered writers and owner-local selection. No outputs were generated or uploaded.

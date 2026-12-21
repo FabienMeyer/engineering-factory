@@ -30,3 +30,7 @@ See the [semantic review](semantic-review.md) for overlapping controls, profile 
 ## Evidence review
 
 Read evidence_contract on each leaf alongside the SPEC minimum and artifact tuples on each criterion. The feature_gate applies once to the complete feature. The field minimum_without_primary_label identifies SPEC categories to check beyond explicit primary ticket labels. See [verification](verification.md) for interpretation and [R13](semantic-review.md) for the policy basis.
+
+## Audit coverage and first reference increment
+
+[Direct FR coverage](v03-audit-traceability.md) maps each audit target to proposed EF controls. The requirements source list and graph carry the same FR keys. [Output coverage](redaction-review.md) records the #142 inspection points, ownership gaps and offline acceptance cases. R08 remains open.
