@@ -2,6 +2,10 @@
 
 The owner approved the 221 architectural directions and designated the pinned GitHub documentation as the official consolidation reference. The owner [accepted the G0 documentary baseline](verification.md#g0-documentary-acceptance) at 998fa40 following independent review. Product checks remain unassessed. G1–G7 remain open.
 
+## Post-G0 reference update
+
+The [eLIMS evidence review](g1-reference-review.md) records an existing merge for #142 on eLIMS main. The integration branch and published ticket have different states. Reconcile these before scheduling. This update preserves the accepted G0 revision.
+
 ## Current review status
 
 The catalogue contains 318 proposed requirements and 318 planned checks. [Verification](verification.md) separates the current cross-check from earlier snapshots. [R01](reconciliation.md#r01-source-intake-and-comparison) records the source decision and historical gaps. The [independent review](verification.md#independent-g0-review) was favorable at 998fa40 after both documentary findings were addressed. The original ZIP and transcripts are optional future evidence.

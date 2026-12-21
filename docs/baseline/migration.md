@@ -9,11 +9,15 @@ Milestones G0 reconciled baseline; G1 secure reference; G2 first extraction; G3 
 
 ## Track A scheduling record
 
+**Observed after the baseline review.** The [merged #142 change](g1-reference-review.md) is present on eLIMS main and absent from the observed #141 integration tip. Review existing evidence before any new work. Keep the graph and ticket identities intact.
+
 [Qualification matrix](elims-qualification.json) joins the approved plan to the 26 published leaves by ISSUE number and GitHub number. All 26 Dependencies fields matched the pinned plan at inspection. Recheck before scheduling. Primary means completion responsibility, support is not a second completion. ISSUE-303 and ISSUE-326 have no primary AC or OC. Preserve their decomposition and integration work. #142 goes first even though #158 has no graph predecessor.
 
 Read each AC with both the SPEC minimum and every mapped artifact tuple (type, boundary, output). Apply the plan's leaf evidence contract as well. Require a revised brief and recorded human profile exception for any permitted reduction. No exception to mandatory invariants. OC-1 and OC-2 extend across all credential-bearing jobs. Resolve main to an immutable trusted SHA before use. No test run or workflow activation follows from this mapping.
 
 ## G2 candidate record
+
+The inventory below applies to the historical SHA. [G2 impact](g1-reference-review.md#g2-impact) records the new module dependency at the merged revision.
 
 This is a proposed ledger entry for EF-NORM-S7-23-01 and EF-NORM-S7-30-01. No source has moved. The audit names a candidate for investigation. G1 trust and recovery evidence, R10 and bounded authorization still apply.
 

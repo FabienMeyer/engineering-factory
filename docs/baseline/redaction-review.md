@@ -1,5 +1,7 @@
 # eLIMS #142 — output coverage and evidence plan
 
+See the [post-merge comparison](g1-reference-review.md) before using this historical inventory. The selectors below describe the original base.
+
 Documentation only. R08 remains open. This review grants no ownership, runner change, workflow edit or execution permission. The [audit](../audits/2026-12-17-factory-v0.3-audit.md) sections 9–10 and [published leaf](https://github.com/FabienMeyer/elims/issues/142) define the comparison. All line references below use eLIMS commit 77522f62c591793031af76857e43702f616854c5. Locations identify inspection points, not findings of actual disclosure.
 
 ## Boundary inventory

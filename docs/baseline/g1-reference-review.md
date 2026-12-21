@@ -7,15 +7,15 @@
 | Role | Git revision | Comparison |
 |---|---|---|
 | Historical base and observed integration/141-software-factory-v2-harness | [77522f6](https://github.com/FabienMeyer/elims/tree/77522f62c591793031af76857e43702f616854c5) | Same revision used by the audit and the PR base |
-| Security report candidate | [9e936dd](https://github.com/FabienMeyer/elims/tree/9e936ddca3177834ff7d4ae9854e3d68e61be547) | Eleven changed files relative to the base, matching the security report inventory |
-| PR head | [6ebecee](https://github.com/FabienMeyer/elims/tree/6ebecee6d7fe2cd5a262bbda7925f46c8d12eac1) | Adds only the two traceability records relative to that candidate |
+| Security report candidate | [9e936dd](https://github.com/FabienMeyer/elims/tree/9e936ddca3177834ff7d4ae9854e3d68e61be547) | Twelve changed files relative to the base. Eleven are listed in the security report. The remaining file is ISSUE-301.md |
+| PR head | [6ebecee](https://github.com/FabienMeyer/elims/tree/6ebecee6d7fe2cd5a262bbda7925f46c8d12eac1) | Updates ISSUE-301.md and adds ISSUE-301-security.json relative to that candidate |
 | Observed eLIMS main | [a67c8f0](https://github.com/FabienMeyer/elims/tree/a67c8f0f7baaf59d3020611f4f87fc9ad1568251) | Identical tracked file contents and modes to the PR head. Thirteen changed files relative to the integration base |
 
 Compared complete recursive Git listings by path, blob ID and mode. File equivalence does not transfer a check or approval between commit identities. The integration branch still points to the historical base. Re-evaluate ancestry and the chosen reference before dependent work. No branch update is implied.
 
 ## Ownership and behavior
 
-All five paths named in the ticket changed. Eight additional files changed: the planning and feature runners, three workflow definitions, the operations guide and two traceability records. The changed-file list in the [security report](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/product/traceability/ISSUE-301-security.json) covers the eleven files before the evidence commit. Reconcile the expanded ownership with an authorized plan revision. The diff alone cannot establish prior approval.
+All five paths named in the ticket changed. Eight additional files changed: the planning and feature runners, three workflow definitions, the operations guide and two traceability records. The changed-file list in the [security report](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/product/traceability/ISSUE-301-security.json) covers the eleven non-traceability changes before the evidence commit. Reconcile the expanded ownership with an authorized plan revision. The diff alone cannot establish prior approval.
 
 The [original sink inventory](redaction-review.md) describes the earlier base. At the merged revision, delivery, planning and feature each condition the final upload on `always()` and their own step's `artifacts_safe` output being true. [Runner finalization](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/afk_delivery.py#L376-L383) invokes the [scanner](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/redact.py#L165-L209) before setting the output. These are implementation observations. A separate trusted evaluation still needs to establish what can leave the runner under failure and cancellation.
 
@@ -41,3 +41,15 @@ Individual GitHub workflow reads for all 18 definitions on eLIMS main returned `
 The observed active ruleset 27844155 targets the default branch. It declares zero required approving reviews and an empty required status-check list. The main tree contains no CODEOWNERS file. The returned ruleset does not cover integration branches. No effective enforcement or identity privileges were tested. R04 and protected activation remain open.
 
 All 26 tickets #142–167 were open at inspection. Dependency fields and the 89 completion and 224 evidence texts matched the pinned matrix. #143 and #144 depend on ISSUE-301. #158 remains a graph root. No schedule change follows from these reads.
+
+## Decision before further work
+
+Use the merged revision as the proposed subject of a read-only offline assessment. Keep the integration revision as the historical comparison. Do not treat the old branch as evidence that the fix is missing, or treat main as the newly approved integration base. Distinguish three decisions:
+
+1. **Evidence assessment.** Inspect authorized redacted receipts or, under separate bounded permission, evaluate existing tests on an isolated copy of the merged SHA using synthetic fixtures and no provider access. Compare results with the protected reference and require independent acceptance evidence. Stop on revision drift, missing isolation, external access requirements or any need to edit source.
+2. **Integration alignment.** Determine how the existing merge is to be reflected in the feature plan before scheduling downstream work. No merge, branch update, issue closure or new implementation follows from this assessment.
+3. **Feature acceptance.** Retain the critical package decision and exact leaf evidence under R13. The existing merge supplies neither a feature acceptance receipt nor a waiver.
+
+## G2 impact
+
+The [merged stream module](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/session_stream.py) now imports the local redaction module and adjusts the Python import search path. The text from the authored_strings definition to the end of file matches the historical revision. Its helper and surrounding module changed. Reassess dependencies, initialization behavior and the independent fixture suite before defining a transferable unit. Preserve redaction coverage and keep the two eLIMS callers within a single consumer claim.
