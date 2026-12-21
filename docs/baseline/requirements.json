@@ -1268,7 +1268,7 @@
       "scope": "Factory",
       "requirement": "Provide local operation on declared portable targets",
       "criterion": "V-NORM-S6-01-01",
-      "check": "Complete offline startup on each supported target",
+      "check": "On each declared target, start offline and complete the documented local operation. Record the platform and result separately. Startup alone leaves the operational claim unverified.",
       "sources": []
     },
     {
@@ -1292,7 +1292,7 @@
       "scope": "Factory",
       "requirement": "Require approval of an installation plan before changes",
       "criterion": "V-NORM-S6-03-01",
-      "check": "Cancel at plan review and compare installed state",
+      "check": "Compare installed state before and after presenting an installation plan. With approval absent or cancelled, require no changes. In the approved fixture, compare actual changes with the approved plan.",
       "sources": [
         "FR-008"
       ]
@@ -1306,7 +1306,7 @@
       "scope": "Factory",
       "requirement": "Discover prerequisites before planning",
       "criterion": "V-NORM-S6-04-01",
-      "check": "Omit a dependency and inspect the diagnostic",
+      "check": "Check a complete prerequisite set and then omit a required dependency. Verify discovery identifies the missing dependency before presenting an executable installation plan.",
       "sources": [
         "FR-008"
       ]
@@ -1348,7 +1348,7 @@
       "scope": "Factory",
       "requirement": "Guide authentication without disclosing credentials",
       "criterion": "V-NORM-S6-07-01",
-      "check": "Expire a synthetic login and inspect recovery instructions and logs",
+      "check": "Expire a synthetic login. Verify the instructions identify the recovery step and the user can resume after authentication. Check that neither instructions nor logs disclose the synthetic credential.",
       "sources": [
         "FR-008"
       ]
@@ -1362,7 +1362,7 @@
       "scope": "Factory",
       "requirement": "Activate only qualified and authorized capabilities",
       "criterion": "V-NORM-S6-08-01",
-      "check": "Qualify one capability and verify its neighbor remains disabled",
+      "check": "Exercise qualified and authorized, qualified only, authorized only and neither. Only the first combination may activate the requested capability. Confirm adjacent capabilities remain disabled.",
       "sources": []
     },
     {
@@ -1374,7 +1374,7 @@
       "scope": "Factory",
       "requirement": "Provide a responsive local web interface independent of desktop packaging",
       "criterion": "V-NORM-S6-09-01",
-      "check": "Complete an observation task in a tablet browser",
+      "check": "Complete the same observation task in desktop and tablet browsers without the desktop package. Verify both show the same leaf, blocking reason and revision with controls accessible at each viewport.",
       "sources": []
     },
     {
@@ -1410,7 +1410,7 @@
       "scope": "Factory",
       "requirement": "Expose hierarchy, dependencies and domain views",
       "criterion": "V-NORM-S6-12-01",
-      "check": "Locate a blocked leaf and its prerequisite from a domain view",
+      "check": "Starting in a domain view, locate a blocked leaf, its parent and its prerequisite. Compare the identifiers and dependency direction with the authoritative hierarchy.",
       "sources": []
     },
     {
@@ -1422,7 +1422,7 @@
       "scope": "Factory",
       "requirement": "Synchronize fields according to declared ownership starting with GitHub",
       "criterion": "V-NORM-S6-13-01",
-      "check": "Introduce conflicting edits and preserve the authoritative field",
+      "check": "Introduce conflicting values in GitHub and the local view. Verify each field follows its declared owner. Repeat synchronization and confirm stable values without overwriting the authoritative edit.",
       "sources": [
         "FR-015"
       ]
@@ -1450,7 +1450,7 @@
       "scope": "Factory",
       "requirement": "Expose artifact links in both directions",
       "criterion": "V-NORM-S6-15-01",
-      "check": "Navigate from an artifact to requirements and back",
+      "check": "Follow a requirement to each linked artifact and back to the same requirement. Remove one reverse link in the fixture and verify the incomplete relationship is reported.",
       "sources": []
     },
     {
@@ -1474,7 +1474,7 @@
       "scope": "Factory",
       "requirement": "Validate typed asynchronous commands against scope",
       "criterion": "V-NORM-S6-17-01",
-      "check": "Track a valid request to completion and deny a foreign target",
+      "check": "Track an authorized typed request from submission to final disposition. Vary the request type and target scope independently. Reject invalid types and foreign targets before execution.",
       "sources": []
     },
     {
@@ -1486,7 +1486,7 @@
       "scope": "Factory",
       "requirement": "Gate private remote access separately",
       "criterion": "V-NORM-S6-18-01",
-      "check": "Verify local installation exposes no remote access by default",
+      "check": "Confirm a default local installation exposes no remote entry point. Verify local authorization alone cannot enable private remote access and check the separate remote decision for the enabled fixture.",
       "sources": []
     },
     {
@@ -1512,7 +1512,7 @@
       "scope": "Factory",
       "requirement": "Deduplicate classified attention items",
       "criterion": "V-NORM-S6-20-01",
-      "check": "Send the same alert twice and expose one appropriately redacted entry",
+      "check": "Deliver the same classified alert twice. Confirm one entry with the required redaction for the viewer. Send a distinct alert and verify it remains visible as a separate item.",
       "sources": []
     },
     {
@@ -1524,7 +1524,7 @@
       "scope": "Factory",
       "requirement": "Compute health from deterministic checks",
       "criterion": "V-NORM-S6-21-01",
-      "check": "Replay a degraded fixture and compare diagnoses",
+      "check": "Replay healthy and degraded fixtures with fixed inputs. Compare repeated diagnoses with the expected health state and underlying check results. Flag any inconsistent classification.",
       "sources": []
     },
     {
@@ -1586,7 +1586,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Authorize cache access before lookup",
       "criterion": "V-NORM-S6-26-01",
-      "check": "Probe an inaccessible key and expose no hit information",
+      "check": "Use an unauthorized principal with an existing and an absent key. Confirm authorization precedes lookup in both traces and neither response reveals whether the key exists.",
       "sources": []
     },
     {
@@ -1622,7 +1622,7 @@
       "scope": "Factory",
       "requirement": "Preserve identifiers and evidence lineage in migrations",
       "criterion": "V-NORM-S6-29-01",
-      "check": "Compare references before and after a schema upgrade",
+      "check": "Migrate a fixture with linked requirements, artifacts and evidence revisions. Compare identifiers and traverse each relationship in both directions. Flag lost links, reassigned identities and changed evidence bindings.",
       "sources": []
     },
     {
@@ -1670,7 +1670,7 @@
       "scope": "Factory",
       "requirement": "Keep disclosure level independent of permissions",
       "criterion": "V-NORM-S6-33-01",
-      "check": "Enable advanced views and compare effective rights",
+      "check": "Switch between basic and advanced views for the same principal. Compare effective permissions and the outcome of the same restricted action. Additional visibility must grant no new rights.",
       "sources": []
     },
     {
@@ -1682,7 +1682,7 @@
       "scope": "Factory",
       "requirement": "Support resumable guided onboarding",
       "criterion": "V-NORM-S6-34-01",
-      "check": "Interrupt configuration and resume without duplicating installation",
+      "check": "Interrupt configuration after installation. Resume at the recorded step, confirm installation occurred once and compare the final configuration with uninterrupted onboarding.",
       "sources": []
     },
     {
@@ -1718,7 +1718,7 @@
       "scope": "Factory",
       "requirement": "Support English technical content and French research workflows",
       "criterion": "V-NORM-S6-37-01",
-      "check": "Switch locale and preserve identifiers and numerical meaning",
+      "check": "Switch between English technical content and a French research workflow. Verify stable identifiers, units and numeric meaning across locale changes using the same reference values.",
       "sources": []
     },
     {
@@ -1742,7 +1742,7 @@
       "scope": "Factory",
       "requirement": "Distribute independently composable packages",
       "criterion": "V-NORM-S6-39-01",
-      "check": "Install separately and together and compare resolved versions",
+      "check": "Install each package independently and then together. Compare resolved versions against the declared compatibility ranges. Verify supported combinations work and incompatible combinations are reported.",
       "sources": []
     },
     {
@@ -1754,7 +1754,7 @@
       "scope": "Factory",
       "requirement": "Validate documentation strictly",
       "criterion": "V-NORM-S6-40-01",
-      "check": "Fail on broken links, diagram errors or stale generated references",
+      "check": "Validate a clean documentation fixture. Introduce a broken link, a diagram error and a stale generated reference separately. Each must fail strict validation and identify the affected document.",
       "sources": [
         "FR-014",
         "FR-018"
@@ -1793,7 +1793,7 @@
       "scope": "Factory",
       "requirement": "Evaluate usability through representative tasks",
       "criterion": "V-NORM-S6-43-01",
-      "check": "Record completion, errors and assistance for onboarding and recovery",
+      "check": "Observe representative users completing onboarding and recovery separately. Record completion, errors and assistance for each attempt, including abandoned tasks. Compare results with the declared usability criteria.",
       "sources": []
     },
     {
