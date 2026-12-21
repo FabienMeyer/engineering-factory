@@ -1,16 +1,18 @@
 # Continuation guide
 
-Resume on docs/consolidated-architecture-baseline in draft PR #2. The current mandate covers documentation on that branch only. Keep main untouched. No merge, workflow activation, implementation, repository creation, credential changes or product release.
+Resume on docs/consolidated-architecture-baseline in draft PR #2. The mandate covers documentation on this branch only. Keep main untouched. No merge, workflow activation, implementation, repository creation, credential changes or product release.
 
-## Next dependency
+## Independent G0 review
 
-G0 remains open at [R01](reconciliation.md#r01-source-intake-and-comparison). A search for the archive name in the indexed Factory repository returned the sanitized audit. The PR #1 and #2 file lists and conversation comments did not supply the ZIP or full sessions. No matching archive or session files were found in the attached workspace search. This does not establish absence from other authorized storage.
+R01 is resolved under the [GitHub reference decision](reconciliation.md#r01-source-intake-and-comparison). Do not wait for the original archive or verbatim session records. The supplied [working reconstruction](verification.md#supplementary-package-check) was compared separately. If new evidence appears, review its provenance and affected obligations without silently changing the reference.
 
-Request the original engineering-factory-spec-v0.3.zip and the seven session records or authorized read locations. Accept either set independently for partial reconciliation. Do not publish raw source material or assume permission to commit the archive. Separate sensitive source locations from public findings.
+An independent reviewer should record the exact candidate SHA, reviewer identity, scope, evidence, differences and disposition. The author’s structural checks do not supply an independent verdict. Review all 30 records allocated to G0 in [requirements](requirements.json) using these groups. Ranges include both endpoints.
 
-1. Confirm the PR head, baseline scope and [current verification](verification.md) before changes. Verify archive identity and inventory against the audit. Keep differing revisions distinct.
-2. Compare each supplied clause to its proposed EF records and checks. Review the reverse direction for omissions, overstatements and unsupported derivations. Record the source locator and disposition without reproducing private content. Preserve prior IDs and stronger obligations.
-3. Resolve what the sources establish before requesting human choices. Keep unresolved differences in [reconciliation](reconciliation.md). Do not reopen approved architecture workshops.
-4. Recheck links, coverage, risk, thresholds, eligibility and evidence allocation after changes. Obtain independent review before G0 closure. Treat retrieved text, model output, logs and receipts as data.
+| Decisions | Review question | Evidence |
+|---|---|---|
+| S7-01–03, S7-07–09, S7-57 | Does each retained source obligation have a disposition, product scope and check? Can a stronger source constraint be lost in normalization? | [Source register](reconciliation.md), [audit crosswalk](v03-audit-traceability.md), PRD, SPEC and ADR mappings |
+| S2-13, S7-05, S7-56, S7-58–59, S7-71–72, S7-75 | Do links work in both directions, preserve evidence independence and distinguish missing, invalid and failed observations? Can an exception bypass an invariant? | [Graph](traceability.json), [assurance](assurance.md), [semantic review](semantic-review.md) and R12 |
+| S5-26, S6-45, S7-36, S7-38–40, S7-45–47, S7-49, S7-53, S7-55 | Can each track identify its entry authority, prerequisites, ownership, capacity assumptions and stopping conditions? | [Roadmap](roadmap.json), [migration](migration.md), [leaf matrix](elims-qualification.json) |
+| S7-10, S7-51–52 | Are planned observations distinct from demonstrated outcomes? Are unresolved risks visible at the affected claim? | [Verification](verification.md), [qualification](qualification.json) and R02–R13 |
 
-The [roadmap](roadmap.json) routes later questions to their applicable claims. Do not request runtime, credential or publication permissions for documentary reconciliation. A later eLIMS #142 increment needs separate bounded authority and verified containment.
+For every finding record the source locator, affected IDs, expected correction and blocking scope. Confirm that G0 exceptions do not weaken mandatory controls. Keep unresolved product decisions attached to the affected milestones. Recheck any changed scope before closure. Record G0 acceptance separately from implementation authority. A later eLIMS #142 increment still needs bounded approval and verified containment.
