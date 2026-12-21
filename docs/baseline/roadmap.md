@@ -71,6 +71,8 @@ At [baseline 9e274f9](https://github.com/FabienMeyer/engineering-factory/tree/9e
 | Nineteen further descendants | #145–155, #157, #161–167 | Each reaches ISSUE-301 through an intermediate dependency. |
 | Separate root and two successors | [#158](https://github.com/FabienMeyer/elims/issues/158), [#159](https://github.com/FabienMeyer/elims/issues/159), [#160](https://github.com/FabienMeyer/elims/issues/160) | Review definition validation (AC-19, AC-20) before skill behavior (AC-22) and invocation restrictions (AC-34). Both successors require #158. |
 
+The [definition and invocation review](spec-003-traceability.md#definition-and-invocation-review) maps the eight completion checks for #158–160 and separates AC-22 from the broader QE-5 ordering controls.
+
 The two paths converge at [#167](https://github.com/FabienMeyer/elims/issues/167). Its six prerequisites are #152, #159, #160, #162, #165 and #166. It has no primary AC or OC. Retain its own completion checks and the whole-feature evidence review. Dependency independence grants no execution authority.
 
 All 37 primary assignments and 17 support assignments matched the published criteria and the reverse criterion records. The [traceability index](traceability.json) matched the expected neighbors for every ISSUE and CC. Across 1,346 keys and 2,418 undirected links, every neighbor linked back and no neighbor list contained duplicates. Use the matrix for direction and role. These checks establish consistency of the references only.

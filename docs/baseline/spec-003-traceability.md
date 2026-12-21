@@ -47,3 +47,28 @@ Source: eLIMS SPEC-003, pinned revision 77522f62c591793031af76857e43702f616854c5
 - AC-28/29 compatibility must be reconciled with fail-closed publication suspension; no insecure activation authorized.
 - AC-34 requires real runtime evidence; offline tests alone are insufficient.
 - Source body approval wording remains pending; preserve historical source status without inventing new approval.
+
+## Source comparison at the G1 reference
+
+The retrieved [SPEC-003](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/specifications/approved/SPEC-003-software-factory-v2.md) and [PRD-003](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/product/requirements/approved/PRD-003-software-factory-v2.md) texts each matched their historical version at `77522f62c591793031af76857e43702f616854c5`. This comparison preserves the source approval status.
+
+For all 35 distinct AC identifiers, the source assignment, Given, When and Then cells matched this table. Each EF record in the [catalogue](requirements.json) lists both source identifiers. The [index](traceability.json) connects each record in both directions to those sources and its verification criterion. Expanding the eight SPEC evidence rows by range produced 35 matching category, method and artifact tuples in the [leaf matrix](elims-qualification.json). This comparison covers AC-1 through AC-35. The two OC records are outside that count.
+
+## Definition and invocation review
+
+The [dependency review](roadmap.md#g1-dependency-and-acceptance-review) identifies the separate ISSUE-317 path. The eight completion checks below distinguish what each result can establish. All remain unassessed.
+
+| Ticket and check | Requirement and verification | Evidence to inspect |
+| --- | --- | --- |
+| #158 CC-317-01 · AC-19 | EF-MET-001 / V-MET-001 | In the pytest report, check invalid YAML, an invalid name and a broken reference separately. Each failure must identify the file and rule. |
+| #158 CC-317-02 · AC-20 | EF-MET-002 / V-MET-002 | Confirm the definition audit rejects an orchestrator call to a skill with model invocation disabled. |
+| #158 CC-317-03 | EF-MET-007 / V-MET-007 | Match every audit rule to a negative case. Include keys, types, description length and built-in collisions alongside the preceding examples. |
+| #159 CC-318-01 · AC-22 | EF-MET-003 / V-MET-003 | In the Chapter 6 electronics dry-run log, verify both the single start and the orchestrator as caller. |
+| #159 CC-318-02 | EF-MET-005 / V-MET-005 | Compare both status commands on the same fixture. Check the original command inventory separately for broader compatibility. |
+| #159 CC-318-03 | EF-MET-001 / V-MET-001 | Confirm a successful audit over every skill. Retain the negative tests from #158. |
+| #160 CC-319-01 · AC-34 | EF-MET-004 / V-MET-004 | Compare the one real session log with the delivery receipt. Both must identify whether invocation was blocked. |
+| #160 CC-319-02 | EF-MET-004 / V-MET-004 and EF-MET-002 / V-MET-002 | If invocation succeeds, retain the owner finding and verify that static rejection remains in force. |
+
+**QE-5 requires additional observations.** A single electronics start can coexist with overlapping verifiers. Inspect the start and finish order of all Chapter 6 verifiers for EF-MET-006 / V-MET-006. Separately check that `ELIMS_MAX_PARALLEL` equals one and leaves do not overlap for EF-RUN-006 / V-RUN-006. Keep these as QE-5 checks without adding ticket criteria.
+
+**AC-34 records an observation.** A blocked runtime call cannot replace AC-20. An allowed call is a finding even when the measurement is complete. Missing runtime evidence leaves the result unknown. No model session, dry run or product test was executed for this review.
