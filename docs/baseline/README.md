@@ -4,7 +4,7 @@ The owner approved the 221 architectural directions and designated the pinned Gi
 
 ## Post-G0 reference update
 
-The [eLIMS evidence review](g1-reference-review.md) records an existing merge for #142 on eLIMS main. The owner selected eLIMS main at `a67c8f0` for qualification. The [dependency review](roadmap.md#g1-dependency-and-acceptance-review) maps the 22 successors of #142 and the separate #158 path. Hosted cancellation evidence and the authenticated feature receipt remain outstanding. This update preserves the accepted G0 revision.
+The [eLIMS evidence review](g1-reference-review.md) records an existing merge for #142 on eLIMS main. The owner selected `a67c8f0` for #142 qualification. The [eLIMS integration and January checks](migration.md#elims-integration-and-january-checks) cover the separate #158–160 changes merged through `b9a466b`. The [dependency review](roadmap.md#g1-dependency-and-acceptance-review) maps the 22 successors of #142 and the separate #158 path. Hosted cancellation evidence and the authenticated feature receipt remain outstanding. This update preserves the accepted G0 revision.
 
 ## Current review status
 

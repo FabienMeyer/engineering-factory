@@ -15,21 +15,28 @@ Milestones G0 reconciled baseline; G1 secure reference; G2 first extraction; G3 
 
 Read each AC with both the SPEC minimum and every mapped artifact tuple (type, boundary, output). Apply the plan's leaf evidence contract as well. Require a revised brief and recorded human profile exception for any permitted reduction. No exception to mandatory invariants. OC-1 and OC-2 extend across all credential-bearing jobs. Resolve main to an immutable trusted SHA before use. No test run or workflow activation follows from this mapping.
 
-### First implementation scope pending owner authorization
+### eLIMS integration and January checks
 
-Keep [#142](g1-reference-review.md#qualification-revision-for-issue-301) first for qualification. Its patch is already in main. The integration tip remains at `77522f6`. Hosted cancellation evidence, protected receipts and feature acceptance remain outstanding. Do not duplicate the patch or schedule dependent leaves.
+The owner authorized early integration of the three implementation tickets before full qualification. The [original local proposal](https://github.com/FabienMeyer/engineering-factory/blob/5da385b78e1cd48ccdbb3d5306f2db2a63336bf6/docs/baseline/migration.md#first-implementation-scope-pending-owner-authorization) remains available for historical scope. This decision applies to the two eLIMS merges below. Engineering Factory PR #2 remains a documentation draft.
 
-The proposed independent work is a local change for [#158 / ISSUE-317](https://github.com/FabienMeyer/elims/issues/158), subject to an explicit owner decision on sequencing and implementation. It has no predecessor in the [dependency review](roadmap.md#g1-dependency-and-acceptance-review). Work on one leaf only. Use an isolated copy of [a67c8f0](https://github.com/FabienMeyer/elims/tree/a67c8f0f7baaf59d3020611f4f87fc9ad1568251). No integration target is selected by this proposal.
-
-The existing [audit](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/audit_skills.py) checks chapter structure and searches for declarations. Presence alone cannot establish valid YAML, correct types or allowed calls. The [test file](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/tests/test_audit_skills.py) contains one repository consistency test. Preserve existing checks.
-
-| Order | Local deliverable | Evidence |
+| eLIMS change | Merged revision | Evidence available |
 | --- | --- | --- |
-| 1 | In test_audit_skills.py, pair a valid fixture with one invalid fixture per rule before changing the audit. | Record failing tests and the exact unmet rule. An import or setup failure supplies no rule evidence. |
-| 2 | Extend audit_skills.py for YAML, keys, types, names, description length, references, built-in collisions and prohibited invocation. | CC-317-01 through CC-317-03 require file and rule diagnostics, static refusal of prohibited calls and negative coverage per rule. |
-| 3 | Document the command in docs/operations/command-reference.md. | Recheck the focused suite offline and compare repository findings with the starting inventory. Report defects separately for #159. |
+| [PR #181](https://github.com/FabienMeyer/elims/pull/181) · #158 and #159 | `9e3d07ebcea5e59d6b8c7d088063f9945062e173` | Eight files. 41 audit tests and two additional checks covering the audit entry point and 11 simulated routing cases. |
+| [PR #182](https://github.com/FabienMeyer/elims/pull/182) · #160 | `b9a466b0a29b5c08f8134a5165a40af4829498fe` | One script. 137 offline checks of synthetic exchanges, errors and receipts. The default output is a template. |
 
-Deliver a local diff and results with the exact base, candidate identity, commands, outcomes and skipped checks. Keep the [critical evidence contract](elims-qualification.json) open for any missing regression, security, rollback, operational, documentation or feature evidence. No live model call, workflow activation, remote write to eLIMS, merge or issue closure is part of this scope. Runtime qualification belongs to #160.
+All nine files in the [combined comparison](https://github.com/FabienMeyer/elims/compare/a67c8f0f7baaf59d3020611f4f87fc9ad1568251...b9a466b0a29b5c08f8134a5165a40af4829498fe) matched the locally checked blobs. The 180 passing cases came from a partial checkout. The 11 scenarios are included in the two additional checks. Only the 41 audit tests are in the merged test module. Preserve the external fixtures and logs with the local delivery archive. The 18 eLIMS workflows remained disabled at the post-merge check.
+
+### January verification sequence
+
+The owner deferred real platform tests until returning in January. No test is scheduled automatically. Bind evidence to the exact candidate and retain the [eight ticket checks](spec-003-traceability.md#definition-and-invocation-review) and [full evidence contracts](elims-qualification.json).
+
+| Ticket | Remaining verification | Hold condition |
+| --- | --- | --- |
+| [#158](https://github.com/FabienMeyer/elims/issues/158) · AC-19, AC-20 | Recheck the full plugin tree with positive and negative controls. Confirm the client version matches the reserved command list and accepted fields. | Missing rule coverage or a diagnostic without the affected file and rule. |
+| [#159](https://github.com/FabienMeyer/elims/issues/159) · AC-22 | Verify both status names in the actual client. Capture a Chapter 6 dry-run log showing caller, count, anchor and verifier order. Check that missing human-only results pause planning without publication. | A client intercepts the legacy name, a duplicate or missing electronics review occurs, or restricted work proceeds without its required result. |
+| [#160](https://github.com/FabienMeyer/elims/issues/160) · AC-34 | Before the single authorized session, verify the installed client version, event format, isolation, budget, candidate and protected receipt directory. Preserve the reviewed result in the delivery receipt. | An ambiguous exchange stays inconclusive. Never retry automatically. If invocation succeeds, report the finding to the owner and retain static enforcement. |
+
+At reconciliation all 26 leaves were open. Keep #167 dependent on all six predecessors. Keep [#142 qualification](g1-reference-review.md#qualification-revision-for-issue-301) at `a67c8f0` and track hosted cancellation and the authenticated feature receipt separately. Neither merge establishes G1 acceptance.
 
 ## G2 candidate record
 

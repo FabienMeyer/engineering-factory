@@ -4,6 +4,8 @@ Resume on docs/consolidated-architecture-baseline in draft PR #2. The mandate co
 
 ## Current handoff
 
+[eLIMS integration and January checks](migration.md#elims-integration-and-january-checks) records the authorized merges for #158–160. Use `b9a466b` to inspect their combined state. Do not reapply the local patches. All real platform checks remain deferred until the owner returns in January.
+
 Keep the historical eLIMS source at `77522f6` in [roadmap.json](roadmap.json). For ISSUE-301 qualification use the [owner-selected commit](g1-reference-review.md#qualification-revision-for-issue-301) `a67c8f0f7baaf59d3020611f4f87fc9ad1568251`. The owner has already decided both scopes. Do not substitute a moving branch tip.
 
 | Topic | Evidence already recorded | What remains |
