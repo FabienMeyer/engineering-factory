@@ -9,14 +9,14 @@ All mapped PR/QE, AC, OC and ADR obligations are retained within source scope. E
 | Review item | Current disposition | Evidence or decision needed to close |
 |---|---|---|
 | R01 source fidelity · G0 | Keep original-source coverage open | Verify archive digest and members, compare session records clause by clause, record additions, differences and independent review |
-| R02 FR-005 · G3 | Mandatory restrictions prevail. Hold ambiguous settings | Owner-confirmed precedence for defaults, organization, project, profile and activity with conflict examples |
+| R02 FR-005 · G3 | Mandatory restrictions prevail. Hold ambiguous settings | Confirm permitted overrides, precedence and unset semantics against the [configuration cases](architecture.md#configuration-and-admission-review) |
 | R03 FR-009/014 · G3/G6 | CLI first, Observe read-only, Essential candidate distinct from release | Confirm minimum GUI functions. Demonstrate two independent Factory consumers for release |
 | R04 ADR-003.1–3 · G1 | Model OAuth isolation unresolved. No credential-bearing candidate execution | Owner disposition on residual exposure plus qualified isolation, effective identity, revocation and protection evidence |
 | R05 AC-28/29 and QE-4 · G1 | Test legacy behavior under containment. Keep unsafe publication suspended | Record any unavoidable compatibility difference and obtain explicit owner resolution before claiming equivalence |
 | R06 AC-4/5/30 · G1 | Preserve legacy records. Warning mode supplies no new authenticated acceptance | Verify actor, event, digest, scope and stale rejection. Resolve legacy activation conflicts explicitly |
 | R07 AC-27/35 · G1 | SPEC performance overrides brief omission. Enforce ≤120 s on typical diff and 100% blocking of named cases | Define representative diff and fixture inventory, collect manifest timing and protected results. No aggregate compensation |
 | R08 OC-1/2 and #142 · G1 | Include all sinks and cancellation paths, no privileged cache or session saves | Verify containment live and authorize bounded paths or serialized companion before changes |
-| R09 FR-007/013 · G3 | Serialize premium within authorized scope. No automatic improvement initiation | Confirm cross-installation coordination boundary and demonstrate contention and no automatic spending |
+| R09 FR-007/013 · G3 | Serialize premium within authorized scope. No automatic improvement initiation | Confirm cross-installation scope and retain [contention, settlement and fallback evidence](architecture.md#configuration-and-admission-review) |
 | R10 rights · G2/G4 | Permissive license remains a preference | Review component rights, attribution, redistribution and repository authority |
 | R11 operational scope · G3/G4/G7 | No invented targets or delivery dates | Qualify platforms, agree [recovery objectives](assurance.md#recovery-evidence-and-measurement), benchmark corpus, research tasks and capacity. Review [proposed measures](benchmark.json) and [profile evidence](assurance.md) before assigning thresholds |
 | R12 exceptions · all gates | No waiver for mandatory invariants. Hold medium-risk automatic waivers. Hold unresolved differences | Record authorized scope, reason, expiry and compensating checks for permitted exceptions only. Preserve SPEC change-brief process |

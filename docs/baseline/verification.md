@@ -82,3 +82,9 @@ The arithmetic includes boundary and below-target values, negative character acc
 Compared the catalogue against 4d3481b. Thirteen check descriptions changed. All 318 records retained their other fields, including source links, scope, requirement text and identifiers. Checked reciprocal requirement links to source, decision, milestone and criterion nodes. Compared AC-17, AC-18 and AC-33 dispositions with the ISSUE-315 and ISSUE-316 checklist entries.
 
 Recomputed the six synthetic time examples in [assurance](assurance.md#recovery-evidence-and-measurement). They cover positive intervals, zero intervals, missing recovery point, missing return to service and both invalid orderings. These calculations do not measure an actual outage or establish an RPO or RTO. No restore or provider action was performed.
+
+## Configuration and budget review at be8ee8d
+
+Compared the 318 catalogue records with c7b1ede. Nine check descriptions changed and all other fields matched. R09 now references 12 controls and G3. Its eight additional links bring the graph to 2,394 reciprocal pairs across 1,346 keys. Checked every adjacency list for duplicate and missing reverse links. Compared all 13 roadmap review items with graph control and milestone neighbors.
+
+Recalculated the six synthetic [budget examples](architecture.md#configuration-and-admission-review) from the shared and project balances. Three requests fit both balances and three exceed at least one. This checks arithmetic only. No scheduler, isolation backend or provider was exercised. Neither configuration precedence nor cross-installation authority is inferred from the examples.
