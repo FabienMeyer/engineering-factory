@@ -594,7 +594,7 @@
       "scope": "Factory",
       "requirement": "Serialize transactional journal writes apart from payload storage",
       "criterion": "V-NORM-S4-04-01",
-      "check": "Interrupt competing writes and check committed references resolve",
+      "check": "Interrupt concurrent write requests around commit. Verify a single serialized history, no partially committed operation and resolvable protected artifacts for every committed reference.",
       "sources": [
         "FR-006"
       ]
@@ -632,7 +632,7 @@
       "scope": "Factory",
       "requirement": "Fence workers by lease generation",
       "criterion": "V-NORM-S4-07-01",
-      "check": "Lose heartbeat and reject late writes from the former holder",
+      "check": "Lose the heartbeat, fence the old generation and deliver a delayed completion. Reject its state change and verify the current generation can still commit.",
       "sources": []
     },
     {
@@ -704,7 +704,7 @@
       "scope": "Factory",
       "requirement": "Checkpoint chapter boundaries and external operations",
       "criterion": "V-NORM-S4-13-01",
-      "check": "Interrupt on either side of a mutation and recover its intent",
+      "check": "Interrupt before dispatch, after remote effect and after durable receipt. Recover the same intent, operation ID, target and precondition. Compare remote effects with receipts separately.",
       "sources": [
         "FR-006"
       ]
@@ -718,7 +718,7 @@
       "scope": "Factory",
       "requirement": "Classify recovery before continuing",
       "criterion": "V-NORM-S4-14-01",
-      "check": "Test resume, restore, retry and replan against distinct fault states",
+      "check": "Resume a valid checkpoint, restore from a verified backup when state is unusable, require explicit retry for a new attempt and replan when the approved scope no longer fits. Hold uncertain effects pending reconciliation.",
       "sources": []
     },
     {
@@ -1498,7 +1498,7 @@
       "scope": "Factory",
       "requirement": "Recover event projections after reconnect",
       "criterion": "V-NORM-S6-19-01",
-      "check": "Replay duplicate and missed events and compare with authoritative state",
+      "check": "Disconnect a projection, omit one event and replay another twice. Rebuild from the authoritative journal and compare final revision and field values without replaying external effects.",
       "sources": [
         "FR-009"
       ]
@@ -1634,7 +1634,7 @@
       "scope": "Factory",
       "requirement": "Capture consistent backups under data classification controls",
       "criterion": "V-NORM-S6-30-01",
-      "check": "Restore a concurrent-write snapshot and verify all referenced objects and access rules",
+      "check": "Snapshot during writes. Verify a consistent journal boundary, referenced artifact digests and classification rules after isolated restore. Repeat with a missing object and reject the incomplete set.",
       "sources": []
     },
     {
@@ -1646,7 +1646,7 @@
       "scope": "Factory",
       "requirement": "Stage restore in isolation before reconciliation",
       "criterion": "V-NORM-S6-31-01",
-      "check": "Restore an uncertain operation and prevent premature publication",
+      "check": "Restore with publication disabled and a pending remote effect. Reconcile against independent state, recheck current grants and record the recovery point and elapsed recovery time. Hold activation without separate authority.",
       "sources": []
     },
     {
@@ -2035,7 +2035,7 @@
       "scope": "eLIMS",
       "requirement": "Version recovery formats with compatibility rules",
       "criterion": "V-NORM-S7-18-01",
-      "check": "Load a supported older checkpoint and hold unknown versions",
+      "check": "Load a supported older checkpoint and compare attempt, operation keys and evidence references. Hold unknown versions without modifying the original record.",
       "sources": []
     },
     {
@@ -2599,7 +2599,7 @@
       "scope": "Factory",
       "requirement": "Exercise reconciliation under injected faults",
       "criterion": "V-NORM-S7-64-01",
-      "check": "Interrupt after effect and before receipt and count one mutation",
+      "check": "Interrupt after a recorded remote effect but before receipt. Confirm one total effect when the provider confirms completion. Repeat with unavailable provider state and require an explicit hold with zero further dispatches.",
       "sources": []
     },
     {
@@ -3478,7 +3478,7 @@
       "scope": "eLIMS",
       "requirement": "Increment the attempt only on explicit retry",
       "criterion": "V-REC-007",
-      "check": "Compare resume and flow.py retry counters",
+      "check": "Starting at attempt n, resume twice and observe n each time. One explicit flow.py retry creates n+1. Starting or resuming that chapter again preserves n+1.",
       "sources": [
         "PR-9",
         "AC-33"
@@ -3668,7 +3668,7 @@
       "scope": "Factory",
       "requirement": "Require termination or effective fencing before reassignment",
       "criterion": "V-RUN-008",
-      "check": "Expire a lease with a live worker and reject unsafe reassignment",
+      "check": "Expire a lease while the old worker remains live. Hold reassignment until termination or effective fencing is demonstrated. Show that an expired heartbeat alone cannot satisfy either condition.",
       "sources": []
     },
     {
@@ -3692,7 +3692,7 @@
       "scope": "Factory",
       "requirement": "Reconcile in-flight effects during suspension",
       "criterion": "V-GOV-006",
-      "check": "Suspend after remote write and inspect reconciled receipt",
+      "check": "Suspend after a remote write but before receipt. Reject new affected operations, reconcile the existing write and retain suspension after the receipt is recovered.",
       "sources": []
     },
     {
@@ -3919,7 +3919,7 @@
       "scope": "eLIMS",
       "requirement": "Start a new run on absent manifest or changed identity",
       "criterion": "V-REC-012",
-      "check": "Exercise both conditions and compare run IDs",
+      "check": "Test missing manifest ref and changed run identity independently. Both start a new run ID. A provider read error is not proof that the ref is absent. Preserve pending effect reconciliation across run boundaries.",
       "sources": [
         "PR-7"
       ]
