@@ -997,7 +997,7 @@
         "S5-13"
       ],
       "milestone": "G7",
-      "scope": "Factory",
+      "scope": "SDK / knowledge",
       "requirement": "Enable hybrid retrieval only on measured query benefit",
       "criterion": "V-NORM-S5-13-01",
       "check": "Compare lexical and hybrid results by labeled query class",
