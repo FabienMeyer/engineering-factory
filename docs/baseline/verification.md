@@ -1,5 +1,13 @@
 # Documentation verification — PR #2
 
+## Supplementary package check
+
+The working reconstruction has ten entries, including a manifest. All nine listed payloads matched their declared SHA-256 digests. This confirms internal consistency only. The package digest differs from the v0.3 digest reported in the audit. No private archive, original file payload or transcript was added to the repository.
+
+Compared with the early GitHub snapshot 25dcc2c, six Markdown documents match after trimming outer whitespace. The repository README adds a publication note. All 221 distinct decision IDs and summaries match the GitHub register. The 18 FR records agree on decision lineage and historical status category, including the two absent targets. The source supplies candidate sessions, not fine-grained approval of individual links.
+
+Three proposed session links bring the graph to 2,418 reciprocal pairs. All 33 candidate session associations can now be followed directly from FR to session decision or through a directly mapped EF record. The 90 direct FR-to-EF links remain unchanged. The earlier sections below describe historical checkpoints.
+
 ## Consolidated check at 56a5ea6
 
 The following counts describe the current catalogue. Sections below preserve earlier checkpoints and their historical counts.

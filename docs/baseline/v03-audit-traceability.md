@@ -5,7 +5,7 @@ Source: docs/audits/2026-12-17-factory-v0.3-audit.md. Original seven-document ar
 | Original FR | Original decision mapping | Historical audit status | Later decision references |
 |---|---|---|---|
 | FR-001 Autonomy | DEC-001 | Partial | S3-01 S2-03 |
-| FR-002 Governance | DEC-002 | Partial | S3-02 S3-03 S3-04 |
+| FR-002 Governance | DEC-002 | Partial | S3-02 S3-03 S3-04 S7-55 |
 | FR-003 Lifecycle | DEC-003 | Partial | S2-01 S2-02 S2-03 |
 | FR-004 Composition | DEC-004 | Partial | S2-04 S2-05 S2-06 |
 | FR-005 Configuration | DEC-005 | Partial | S1-06 S3-05 S6-06 |
@@ -18,7 +18,7 @@ Source: docs/audits/2026-12-17-factory-v0.3-audit.md. Original seven-document ar
 | FR-012 Independent evaluation | DEC-012 | Partial | S3-12 S7-19 |
 | FR-013 Improvement | DEC-013 | Partial | S4-23 S6-24 |
 | FR-014 Product | DEC-014 | Partial | S1-10 S7-54 S7-68 |
-| FR-015 Platform | DEC-005, DEC-010, DEC-014 | Partial | S7-28 S6-13 |
+| FR-015 Platform | DEC-005, DEC-010, DEC-014 | Partial | S1-05 S4-12 S6-13 S7-28 |
 | FR-016 Migration | DEC-005, DEC-010, DEC-014 | Absent | S7-30 S7-33 |
 | FR-017 Identity | DEC-005, DEC-010, DEC-014 | Partial, effective credentials unverified | S3-06 S7-15 |
 | FR-018 Documentation | DEC-005, DEC-010, DEC-014 | Partial | S6-40 S7-34 |
@@ -50,3 +50,15 @@ Derived from sections 3 and 10 of the [audit](../audits/2026-12-17-factory-v0.3-
 | FR-016 Migration | EF-NORM-S7-29-01, EF-NORM-S7-30-01, EF-NORM-S7-33-01, EF-MIG-001, EF-MIG-006 | Follow one component to one consumer release, verify ownership transfer and recover the prior pin. |
 | FR-017 Identity | EF-NORM-S3-06-01, EF-NORM-S7-15-01, EF-SEC-014, EF-SEC-017, EF-GOV-005 | Check actual Project access, separation, expiry, rotation failure, recovery and revocation without fallback to a retired credential. |
 | FR-018 Documentation | EF-NORM-S6-40-01, EF-NORM-S7-34-01, EF-ASR-009, EF-SEC-019, EF-PUB-006, EF-REC-014 | Trace documentation from strict builds to credential-free preview, disclosure review, authorized release and restoration. |
+
+## Supplementary session mapping
+
+The supplied working reconstruction lists 33 candidate FR-to-session associations, without selecting individual decision IDs. Thirty were already reachable by a direct session decision or through a directly mapped EF record. The following proposed links fill the remaining session references. They indicate relevance only. They do not extend the historical requirements or establish provider qualification.
+
+| Target | Session link | Interpretation |
+|---|---|---|
+| FR-002 Governance | S7-55 | Bounded authorization connects actor, permitted action and revision to the governance review. |
+| FR-015 Platform | S1-05 | Extension trust applies when a platform integration is supplied as an extension. |
+| FR-015 Platform | S4-12 | Neutral execution adapters are relevant at the provider boundary. Provider field ownership and failure behavior remain separate controls. |
+
+The reconstruction calls FR-006 “Deployment and recovery”, FR-014 “Product portability” and FR-015 “Platform integration”. Keep the original FR keys and shorter audit labels. Preserve the more detailed security and identity qualifications in the audit table. The attachment's preliminary requirements.json lists historical targets. The current catalogue retains the 318 normalized EF records.

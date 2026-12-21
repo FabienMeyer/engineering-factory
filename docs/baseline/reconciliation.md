@@ -30,6 +30,10 @@ Each unresolved item blocks its affected claim. Independent reconciliation must 
 
 The archive and transcripts remain unavailable. Their absence no longer blocks G0. No verbatim fidelity, completeness against unseen clauses, independent sign-off, approval of derived checks or operational authority is inferred. Future revisions must identify changes against this reference. If original material later becomes available, compare the affected clauses and record discrepancies without silently replacing the reference.
 
+### Supplementary reconstruction
+
+The subsequently supplied working baseline package identifies itself as a condensed reconstruction. Its internal register and preliminary requirement mapping corroborate the GitHub snapshot at the level described in [verification](verification.md#supplementary-package-check). It is distinct from the original v0.3 ZIP and supplies no verbatim session record. Keep the GitHub source decision in force. See [candidate links](v03-audit-traceability.md#supplementary-session-mapping).
+
 ### Historical limitations and optional future comparison
 
 The [audit](../audits/2026-12-17-factory-v0.3-audit.md) section 1 identifies engineering-factory-spec-v0.3.zip. If recovered, verify the digest above on the exact supplied bytes. A mismatch needs provenance investigation before relying on that copy. Match the member list by role below. Only two filenames are stated in the audit. Do not assume one archive member per session.
