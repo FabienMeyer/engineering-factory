@@ -558,7 +558,7 @@
       "scope": "Factory",
       "requirement": "Keep coordination decisions in trusted modules",
       "criterion": "V-NORM-S4-01-01",
-      "check": "Reject a worker attempt to commit a state transition",
+      "check": "Submit a valid transition proposal from a worker. Verify that the worker cannot commit it directly and that only the trusted coordinator can authorize and record the transition.",
       "sources": []
     },
     {
@@ -570,7 +570,7 @@
       "scope": "Factory",
       "requirement": "Validate AI proposals with deterministic orchestration",
       "criterion": "V-NORM-S4-02-01",
-      "check": "Replay fixed state and proposal for identical disposition",
+      "check": "Replay a valid and an invalid AI proposal against identical state and policy inputs. Require repeatable decisions matching the expected policy verdicts and no state change for the rejected proposal.",
       "sources": []
     },
     {
@@ -582,7 +582,7 @@
       "scope": "Factory",
       "requirement": "Enumerate valid state transitions",
       "criterion": "V-NORM-S4-03-01",
-      "check": "Reject every undeclared edge in a transition fixture",
+      "check": "Compare the declared transition table with the fixture. Exercise allowed edges with their guards satisfied and reject each undeclared edge without changing state.",
       "sources": []
     },
     {
@@ -608,7 +608,7 @@
       "scope": "Factory",
       "requirement": "Order eligible work by priority with a fairness rule",
       "criterion": "V-NORM-S4-05-01",
-      "check": "Replay contention against an explicitly documented fairness policy. Hold assessment if the policy or expected order is missing",
+      "check": "Replay eligible work under contention. Compare the dispatch order with the documented priority and fairness rules, including the expected turn for waiting work. Hold assessment if the rules or expected order are missing.",
       "sources": []
     },
     {
@@ -644,7 +644,7 @@
       "scope": "Factory",
       "requirement": "Share the execution core across service modes",
       "criterion": "V-NORM-S4-08-01",
-      "check": "Compare on-demand and persistent transition traces",
+      "check": "Replay the same inputs from the same state in on-demand and persistent modes. Verify both use the shared core and compare ordered transitions, decisions and final state, allowing only documented mode-specific metadata differences.",
       "sources": []
     },
     {
@@ -656,7 +656,7 @@
       "scope": "Factory",
       "requirement": "Track workspace ownership through cleanup",
       "criterion": "V-NORM-S4-09-01",
-      "check": "Interrupt cleanup and identify the owning attempt before reuse",
+      "check": "Interrupt workspace cleanup. Recover the owning attempt and verify that the workspace cannot be reassigned while ownership or cleanup remains unresolved. Confirm reuse after verified cleanup and release.",
       "sources": []
     },
     {
@@ -668,7 +668,7 @@
       "scope": "Factory",
       "requirement": "Require one qualified isolation backend before admitting workers",
       "criterion": "V-NORM-S4-10-01",
-      "check": "Remove the qualified backend and observe a hold",
+      "check": "Admit a worker with one qualified backend for the requested scope. Remove it and verify admission stays blocked even when an unqualified backend remains available.",
       "sources": []
     },
     {
@@ -680,7 +680,7 @@
       "scope": "Factory",
       "requirement": "Pin environment inputs",
       "criterion": "V-NORM-S4-11-01",
-      "check": "Rebuild from manifest and reject dependency drift",
+      "check": "Rebuild the environment from its pinned manifest and compare resolved inputs with the recorded versions. Introduce one dependency mismatch and verify the changed environment is rejected.",
       "sources": []
     },
     {
@@ -692,7 +692,7 @@
       "scope": "Factory",
       "requirement": "Hide provider details behind execution contracts",
       "criterion": "V-NORM-S4-12-01",
-      "check": "Run one conformance suite against two adapter fixtures",
+      "check": "Run the same contract fixtures against two provider adapters. Compare normalized outputs and failure dispositions with the contract. Flag any case requiring provider-specific changes in the caller.",
       "sources": []
     },
     {
@@ -730,7 +730,7 @@
       "scope": "Factory",
       "requirement": "Assign normative source to Git, runtime state to transactions and evidence to protected storage",
       "criterion": "V-NORM-S4-15-01",
-      "check": "Delete projections and rebuild them without changing authority",
+      "check": "Rebuild disposable projections from Git definitions, transactional runtime state and protected evidence. Confirm the rebuilt view matches those sources and none of the three authoritative records changes.",
       "sources": []
     },
     {
@@ -742,7 +742,7 @@
       "scope": "Factory",
       "requirement": "Make provider continuation optional and bounded",
       "criterion": "V-NORM-S4-16-01",
-      "check": "Expire continuation and resume from a structured handover",
+      "check": "Resume the same task with provider continuation available, expired and absent. On expiry or absence use the structured handover. Verify that all paths preserve the authorized scope and remaining limits.",
       "sources": []
     },
     {
@@ -754,7 +754,7 @@
       "scope": "Factory",
       "requirement": "Correlate runtime events by operation",
       "criterion": "V-NORM-S4-17-01",
-      "check": "Resolve a failed operation to its attempt and redacted trace",
+      "check": "Trace a failed operation to its attempt and redacted events. Interleave events from a second operation and verify neither trace includes the other operation’s events.",
       "sources": []
     },
     {
@@ -778,7 +778,7 @@
       "scope": "Factory",
       "requirement": "Use Python for the initial core",
       "criterion": "V-NORM-S4-19-01",
-      "check": "Inspect first core package and its public runtime dependencies",
+      "check": "Inspect the initial core package and its runtime dependency declarations. Confirm the core entry point and implementation use Python and that the declared environment can load the package.",
       "sources": []
     },
     {
@@ -790,7 +790,7 @@
       "scope": "Factory",
       "requirement": "Evaluate SQLite as preferred storage candidate",
       "criterion": "V-NORM-S4-20-01",
-      "check": "Record single-writer crash and restore results before selection",
+      "check": "Before storage selection, record a SQLite single-writer crash and restore trial. Compare recovered transactions with the committed history and document any lost committed state or partial write in the selection decision.",
       "sources": []
     },
     {
@@ -802,7 +802,7 @@
       "scope": "Factory",
       "requirement": "Keep Doctor read-only",
       "criterion": "V-NORM-S4-21-01",
-      "check": "Compare state digests before and after diagnostics",
+      "check": "Run Doctor against healthy and broken fixtures. Verify it reports the known defect without repair. Compare protected state before and after and check the operation trace for writes even if the final digest matches.",
       "sources": []
     },
     {
@@ -814,7 +814,7 @@
       "scope": "Factory",
       "requirement": "Exercise rules without live model calls",
       "criterion": "V-NORM-S4-22-01",
-      "check": "Replay fixed fixtures offline and compare verdicts",
+      "check": "Replay fixed positive and negative cases with model access unavailable. Require repeatable expected verdicts and zero live model calls.",
       "sources": []
     },
     {
@@ -840,7 +840,7 @@
       "scope": "Factory",
       "requirement": "Require valid evidence at acceptance",
       "criterion": "V-NORM-S4-24-01",
-      "check": "Remove a required result and hold acceptance",
+      "check": "With other gates satisfied, verify that complete valid evidence permits acceptance. Remove a required result, substitute a stale result and supply a failed result separately. Hold acceptance in all three cases and distinguish the reasons.",
       "sources": []
     },
     {
