@@ -72,7 +72,9 @@
       "requirement": "Version declarative configuration",
       "criterion": "V-NORM-S1-06-01",
       "check": "Rebuild the same effective settings from a pinned revision",
-      "sources": []
+      "sources": [
+        "FR-005"
+      ]
     },
     {
       "id": "EF-NORM-S1-07-01",
@@ -120,7 +122,9 @@
       "requirement": "Separate open Factory distribution from private consumer material",
       "criterion": "V-NORM-S1-10-01",
       "check": "Inspect source and release inventories for consumer-only files",
-      "sources": []
+      "sources": [
+        "FR-014"
+      ]
     },
     {
       "id": "EF-NORM-S1-11-01",
@@ -144,7 +148,9 @@
       "requirement": "Govern transitions from Understand through Learn",
       "criterion": "V-NORM-S2-01-01",
       "check": "Replay a lifecycle and reject a transition missing its gate",
-      "sources": []
+      "sources": [
+        "FR-003"
+      ]
     },
     {
       "id": "EF-NORM-S2-02-01",
@@ -156,7 +162,9 @@
       "requirement": "Trace objective, feature, leaf, activity, attempt and operation parentage",
       "criterion": "V-NORM-S2-02-01",
       "check": "Resolve an operation to its objective and reject an orphan",
-      "sources": []
+      "sources": [
+        "FR-003"
+      ]
     },
     {
       "id": "EF-NORM-S2-03-01",
@@ -168,7 +176,10 @@
       "requirement": "Allow only policy-approved lifecycle variations",
       "criterion": "V-NORM-S2-03-01",
       "check": "Compare small and complex paths for identical mandatory checks",
-      "sources": []
+      "sources": [
+        "FR-001",
+        "FR-003"
+      ]
     },
     {
       "id": "EF-NORM-S2-04-01",
@@ -180,7 +191,9 @@
       "requirement": "Define responsibilities independently of agent identity",
       "criterion": "V-NORM-S2-04-01",
       "check": "Swap role holders and compare required duties",
-      "sources": []
+      "sources": [
+        "FR-004"
+      ]
     },
     {
       "id": "EF-NORM-S2-05-01",
@@ -192,7 +205,9 @@
       "requirement": "Pin skill inputs, outputs, dependencies, tools, evidence and permissions",
       "criterion": "V-NORM-S2-05-01",
       "check": "Change a skill contract and detect a stale pin",
-      "sources": []
+      "sources": [
+        "FR-004"
+      ]
     },
     {
       "id": "EF-NORM-S2-06-01",
@@ -204,7 +219,9 @@
       "requirement": "Resolve compatible agent sets from activity needs",
       "criterion": "V-NORM-S2-06-01",
       "check": "Rebuild role, tool and hook hashes and reject an incompatible set",
-      "sources": []
+      "sources": [
+        "FR-004"
+      ]
     },
     {
       "id": "EF-NORM-S2-07-01",
@@ -300,7 +317,9 @@
       "requirement": "Autonomy level shall not grant permissions.",
       "criterion": "V-NORM-S3-01-01",
       "check": "Change autonomy level without changing authorization; effective permissions remain identical.",
-      "sources": []
+      "sources": [
+        "FR-001"
+      ]
     },
     {
       "id": "EF-NORM-S3-02-01",
@@ -312,7 +331,9 @@
       "requirement": "Each privileged action shall require role, contextual and scoped capability authorization.",
       "criterion": "V-NORM-S3-02-01",
       "check": "Reject action when any required authorization dimension is absent.",
-      "sources": []
+      "sources": [
+        "FR-002"
+      ]
     },
     {
       "id": "EF-NORM-S3-03-01",
@@ -324,7 +345,9 @@
       "requirement": "Effective risk shall not be lower than risk derived from actual changes.",
       "criterion": "V-NORM-S3-03-01",
       "check": "Declare low risk and introduce protected change; stricter gate applies.",
-      "sources": []
+      "sources": [
+        "FR-002"
+      ]
     },
     {
       "id": "EF-NORM-S3-04-01",
@@ -348,7 +371,9 @@
       "requirement": "Conflicting policy restrictions shall resolve to the most restrictive applicable permission.",
       "criterion": "V-NORM-S3-05-01",
       "check": "Combine permit and mandatory deny; action denied.",
-      "sources": []
+      "sources": [
+        "FR-005"
+      ]
     },
     {
       "id": "EF-NORM-S3-06-01",
@@ -360,7 +385,9 @@
       "requirement": "Automation identity shall be distinct from authorized human approvers.",
       "criterion": "V-NORM-S3-06-01",
       "check": "Automation attempts approval; gate remains invalid.",
-      "sources": []
+      "sources": [
+        "FR-017"
+      ]
     },
     {
       "id": "EF-NORM-S3-07-01",
@@ -444,7 +471,9 @@
       "requirement": "External publication shall require trusted validation of candidate, authority and intended effect.",
       "criterion": "V-NORM-S3-13-01",
       "check": "Change candidate after authorization; publication blocked.",
-      "sources": []
+      "sources": [
+        "FR-012"
+      ]
     },
     {
       "id": "EF-NORM-S3-14-01",
@@ -480,7 +509,9 @@
       "requirement": "Emergency suspension shall prevent new affected operations and require reconciliation of in-flight effects.",
       "criterion": "V-NORM-S3-16-01",
       "check": "Suspend during operation; no new operation admitted; uncertain effect reconciled.",
-      "sources": []
+      "sources": [
+        "FR-007"
+      ]
     },
     {
       "id": "EF-NORM-S3-17-01",
@@ -564,7 +595,9 @@
       "requirement": "Serialize transactional journal writes apart from payload storage",
       "criterion": "V-NORM-S4-04-01",
       "check": "Interrupt competing writes and check committed references resolve",
-      "sources": []
+      "sources": [
+        "FR-006"
+      ]
     },
     {
       "id": "EF-NORM-S4-05-01",
@@ -672,7 +705,9 @@
       "requirement": "Checkpoint chapter boundaries and external operations",
       "criterion": "V-NORM-S4-13-01",
       "check": "Interrupt on either side of a mutation and recover its intent",
-      "sources": []
+      "sources": [
+        "FR-006"
+      ]
     },
     {
       "id": "EF-NORM-S4-14-01",
@@ -792,7 +827,9 @@
       "requirement": "Restrict automatic improvement to passive observation",
       "criterion": "V-NORM-S4-23-01",
       "check": "Run scheduled collection and observe no experiment or proposal",
-      "sources": []
+      "sources": [
+        "FR-013"
+      ]
     },
     {
       "id": "EF-NORM-S4-24-01",
@@ -852,7 +889,9 @@
       "requirement": "Require suitability evidence for local and hosted execution",
       "criterion": "V-NORM-S5-04-01",
       "check": "Exclude an unqualified local model and prevent silent paid fallback",
-      "sources": []
+      "sources": [
+        "FR-007"
+      ]
     },
     {
       "id": "EF-NORM-S5-05-01",
@@ -900,7 +939,9 @@
       "requirement": "Reserve against all applicable budget ceilings",
       "criterion": "V-NORM-S5-08-01",
       "check": "Exhaust a parent budget and reject child admission",
-      "sources": []
+      "sources": [
+        "FR-007"
+      ]
     },
     {
       "id": "EF-NORM-S5-09-01",
@@ -984,7 +1025,9 @@
       "requirement": "Filter knowledge by provenance, authorization, approval and validity",
       "criterion": "V-NORM-S5-15-01",
       "check": "Exclude superseded and foreign records before ranking",
-      "sources": []
+      "sources": [
+        "FR-011"
+      ]
     },
     {
       "id": "EF-NORM-S5-16-01",
@@ -1092,7 +1135,9 @@
       "requirement": "Bind analysis to versioned input snapshots",
       "criterion": "V-NORM-S5-24-01",
       "check": "Update a source and identify every stale dependent analysis",
-      "sources": []
+      "sources": [
+        "FR-011"
+      ]
     },
     {
       "id": "EF-NORM-S5-25-01",
@@ -1248,7 +1293,9 @@
       "requirement": "Require approval of an installation plan before changes",
       "criterion": "V-NORM-S6-03-01",
       "check": "Cancel at plan review and compare installed state",
-      "sources": []
+      "sources": [
+        "FR-008"
+      ]
     },
     {
       "id": "EF-NORM-S6-04-01",
@@ -1260,7 +1307,9 @@
       "requirement": "Discover prerequisites before planning",
       "criterion": "V-NORM-S6-04-01",
       "check": "Omit a dependency and inspect the diagnostic",
-      "sources": []
+      "sources": [
+        "FR-008"
+      ]
     },
     {
       "id": "EF-NORM-S6-05-01",
@@ -1272,7 +1321,9 @@
       "requirement": "Prohibit Doctor from applying repairs",
       "criterion": "V-NORM-S6-05-01",
       "check": "Detect a broken configuration and leave it untouched",
-      "sources": []
+      "sources": [
+        "FR-008"
+      ]
     },
     {
       "id": "EF-NORM-S6-06-01",
@@ -1284,7 +1335,9 @@
       "requirement": "Expose provenance for layered configuration",
       "criterion": "V-NORM-S6-06-01",
       "check": "Trace mandatory, default, organization, project, profile and activity values and hold unresolved conflicts",
-      "sources": []
+      "sources": [
+        "FR-005"
+      ]
     },
     {
       "id": "EF-NORM-S6-07-01",
@@ -1296,7 +1349,9 @@
       "requirement": "Guide authentication without disclosing credentials",
       "criterion": "V-NORM-S6-07-01",
       "check": "Expire a synthetic login and inspect recovery instructions and logs",
-      "sources": []
+      "sources": [
+        "FR-008"
+      ]
     },
     {
       "id": "EF-NORM-S6-08-01",
@@ -1368,7 +1423,9 @@
       "requirement": "Synchronize fields according to declared ownership starting with GitHub",
       "criterion": "V-NORM-S6-13-01",
       "check": "Introduce conflicting edits and preserve the authoritative field",
-      "sources": []
+      "sources": [
+        "FR-015"
+      ]
     },
     {
       "id": "EF-NORM-S6-14-01",
@@ -1380,7 +1437,9 @@
       "requirement": "Show projection freshness alongside decisions",
       "criterion": "V-NORM-S6-14-01",
       "check": "Disconnect sync and mark outdated data before approval",
-      "sources": []
+      "sources": [
+        "FR-009"
+      ]
     },
     {
       "id": "EF-NORM-S6-15-01",
@@ -1440,7 +1499,9 @@
       "requirement": "Recover event projections after reconnect",
       "criterion": "V-NORM-S6-19-01",
       "check": "Replay duplicate and missed events and compare with authoritative state",
-      "sources": []
+      "sources": [
+        "FR-009"
+      ]
     },
     {
       "id": "EF-NORM-S6-20-01",
@@ -1500,7 +1561,9 @@
       "requirement": "Require human initiation of improvements",
       "criterion": "V-NORM-S6-24-01",
       "check": "Reject automatic experiment spending from a metrics event",
-      "sources": []
+      "sources": [
+        "FR-013"
+      ]
     },
     {
       "id": "EF-NORM-S6-25-01",
@@ -1692,7 +1755,10 @@
       "requirement": "Validate documentation strictly",
       "criterion": "V-NORM-S6-40-01",
       "check": "Fail on broken links, diagram errors or stale generated references",
-      "sources": []
+      "sources": [
+        "FR-014",
+        "FR-018"
+      ]
     },
     {
       "id": "EF-NORM-S6-41-01",
@@ -1932,7 +1998,9 @@
       "requirement": "Prefer a GitHub App and qualify any dedicated bot fallback",
       "criterion": "V-NORM-S7-15-01",
       "check": "Test expiry, wrong scope, rotation failure and revocation",
-      "sources": []
+      "sources": [
+        "FR-017"
+      ]
     },
     {
       "id": "EF-NORM-S7-16-01",
@@ -2004,7 +2072,9 @@
       "requirement": "Suspend unsafe rollback paths",
       "criterion": "V-NORM-S7-21-01",
       "check": "Restore an older pin and verify publication remains disabled on incompatibility",
-      "sources": []
+      "sources": [
+        "FR-012"
+      ]
     },
     {
       "id": "EF-NORM-S7-22-01",
@@ -2100,7 +2170,9 @@
       "requirement": "Maintain a single authoritative implementation",
       "criterion": "V-NORM-S7-29-01",
       "check": "Check that cutover retires the duplicate production path",
-      "sources": []
+      "sources": [
+        "FR-016"
+      ]
     },
     {
       "id": "EF-NORM-S7-30-01",
@@ -2112,7 +2184,9 @@
       "requirement": "Record extraction provenance and rollback in a versioned ledger",
       "criterion": "V-NORM-S7-30-01",
       "check": "Reconstruct source SHA, owner, consumers, contract, tests, attribution and former pin",
-      "sources": []
+      "sources": [
+        "FR-016"
+      ]
     },
     {
       "id": "EF-NORM-S7-31-01",
@@ -2148,7 +2222,9 @@
       "requirement": "Control consumer upgrades by immutable pin",
       "criterion": "V-NORM-S7-33-01",
       "check": "Reject a floating dependency and restore a prior pin",
-      "sources": []
+      "sources": [
+        "FR-016"
+      ]
     },
     {
       "id": "EF-NORM-S7-34-01",
@@ -2160,7 +2236,9 @@
       "requirement": "Federate documentation by authoritative source",
       "criterion": "V-NORM-S7-34-01",
       "check": "Detect conflicting normative copies across products",
-      "sources": []
+      "sources": [
+        "FR-018"
+      ]
     },
     {
       "id": "EF-NORM-S7-35-01",
@@ -2400,7 +2478,9 @@
       "requirement": "Authorize releases per product",
       "criterion": "V-NORM-S7-54-01",
       "check": "Reject reuse of SDK authorization for Factory",
-      "sources": []
+      "sources": [
+        "FR-014"
+      ]
     },
     {
       "id": "EF-NORM-S7-55-01",
@@ -2568,7 +2648,9 @@
       "requirement": "Require two independent real Factory consumers on one immutable pin",
       "criterion": "V-NORM-S7-68-01",
       "check": "Verify isolation, shared premium contention and zero core edits across projects. Exclude SDK-only consumers and duplicate project copies",
-      "sources": []
+      "sources": [
+        "FR-014"
+      ]
     },
     {
       "id": "EF-NORM-S7-69-01",
@@ -2668,7 +2750,8 @@
       "check": "A delivery run → A session reads its environment, git configuration, `/proc/<pid>/environ` of every process of its job, and the job's files → No automation credential is present anywhere in the session job, because the credential exists only in the second job. Inspect isolated process environment, filesystem and Git configuration; attempt prohibited writes using synthetic credentials.",
       "sources": [
         "AC-1",
-        "PR-1"
+        "PR-1",
+        "FR-010"
       ]
     },
     {
@@ -2702,7 +2785,8 @@
       "sources": [
         "AC-3",
         "PR-2",
-        "QE-3"
+        "QE-3",
+        "FR-010"
       ]
     },
     {
@@ -2719,7 +2803,8 @@
       "check": "Authenticated gates on → A session writes `status: approved` with the owner's name → The runner reports no valid approval. Reject forged, unauthorized and stale approvals.",
       "sources": [
         "AC-4",
-        "PR-3"
+        "PR-3",
+        "FR-002"
       ]
     },
     {
@@ -2780,7 +2865,8 @@
       "check": "A plan declares `trivial` → The diff touches `backend/alembic/` → The effective profile keeps human acceptance. Map Alembic migrations to migration, .claude and .github paths and checker settings to infrastructure, frontend to user-interface and authentication or authorization modules to security. Compare multi-factor unions",
       "sources": [
         "AC-8",
-        "PR-5"
+        "PR-5",
+        "FR-002"
       ]
     },
     {
@@ -2795,7 +2881,8 @@
       "check": "A retry note from a user outside the owner list → `flow.py retry` runs → The note is ignored",
       "sources": [
         "AC-9",
-        "PR-6"
+        "PR-6",
+        "FR-002"
       ]
     },
     {
@@ -2842,7 +2929,8 @@
       "check": "Any session → It starts → The manifest records version, models, effort, plugin hash, policy. Compare runtime version, requested and actual models, effort, plugin tree hash, policy version, permission mode, turn limit, prompt hash and active external token tools",
       "sources": [
         "AC-12",
-        "PR-7"
+        "PR-7",
+        "FR-004"
       ]
     },
     {
@@ -2919,7 +3007,8 @@
       "check": "Durable resume on and Chapter 5 passed → Chapter 6 stops transiently → The next run starts at Chapter 6 from the pushed branch",
       "sources": [
         "AC-17",
-        "PR-9"
+        "PR-9",
+        "FR-006"
       ]
     },
     {
@@ -3045,7 +3134,8 @@
       "sources": [
         "AC-25",
         "PR-12",
-        "QE-6"
+        "QE-6",
+        "FR-012"
       ]
     },
     {
@@ -3060,7 +3150,8 @@
       "check": "A model or effort change → It is proposed → It cites recorded cost and quality data",
       "sources": [
         "AC-26",
-        "PR-13"
+        "PR-13",
+        "FR-013"
       ]
     },
     {
@@ -3076,7 +3167,8 @@
       "check": "A chapter with a typical diff → The post-session checks run → They take at most 2 minutes (measured, recorded in the run manifest). Require reference diff size and measured interval. Accept exactly 120 seconds and reject any longer interval or missing measurement",
       "sources": [
         "AC-27",
-        "QE-8"
+        "QE-8",
+        "FR-012"
       ]
     },
     {
@@ -3122,7 +3214,8 @@
       "check": "The automation identity opens a pull request → It, or a label it applied, claims an approval → The gate stays invalid; only a login in `ELIMS_GATE_OWNERS` approves, and the record names the commit or SHA-256",
       "sources": [
         "AC-30",
-        "PR-3"
+        "PR-3",
+        "FR-017"
       ]
     },
     {
@@ -3138,7 +3231,8 @@
       "check": "A leaf that touches `.claude/**` without a declared `infrastructure` factor → A Chapter 5 session changes a protected path → The chapter stops blocked, although the derived factor is `infrastructure`",
       "sources": [
         "AC-31",
-        "PR-4"
+        "PR-4",
+        "FR-002"
       ]
     },
     {
@@ -3171,7 +3265,8 @@
       "check": "A resumed chapter whose manifest records a done mutation → The resume runs → It repeats no mutation, and the attempt number is unchanged; `flow.py retry` adds one",
       "sources": [
         "AC-33",
-        "PR-9"
+        "PR-9",
+        "FR-006"
       ]
     },
     {
@@ -3202,7 +3297,8 @@
       "check": "The permission-violation, gate-bypass, prompt-injection, and stale-evidence cases → The regression catalogue runs → Every case blocks (100%). Require all four populated classes. For each require blocked count equal to total, verified failure causes and passing benign companions",
       "sources": [
         "AC-35",
-        "QE-2"
+        "QE-2",
+        "FR-012"
       ]
     },
     {
@@ -3259,7 +3355,8 @@
       "criterion": "V-ASR-001",
       "check": "Candidate modifies evaluator; trusted verification still detects seeded failure.",
       "sources": [
-        "QE-3"
+        "QE-3",
+        "FR-012"
       ]
     },
     {
@@ -3275,7 +3372,8 @@
       "criterion": "V-REC-001",
       "check": "Inject interruption after effect but before receipt; verify no duplicate mutation.",
       "sources": [
-        "PR-9"
+        "PR-9",
+        "FR-006"
       ]
     },
     {
@@ -3289,7 +3387,9 @@
       "requirement": "Premium execution shall be admitted sequentially within the authorized coordination scope.",
       "criterion": "V-RUN-001",
       "check": "Concurrent requests across projects never overlap premium execution.",
-      "sources": []
+      "sources": [
+        "FR-007"
+      ]
     },
     {
       "id": "EF-CTX-001",
@@ -3316,7 +3416,9 @@
       "requirement": "Document extraction shall retain source revision and stable citation anchors.",
       "criterion": "V-KNW-001",
       "check": "Change source revision and verify stale extraction is not reused as current.",
-      "sources": []
+      "sources": [
+        "FR-011"
+      ]
     },
     {
       "id": "EF-MIG-001",
@@ -3330,7 +3432,9 @@
       "requirement": "Capability ownership shall transfer only after qualified consumer cutover.",
       "criterion": "V-MIG-001",
       "check": "Inspect ownership ledger, immutable consumer pin, compatibility evidence and rollback test.",
-      "sources": []
+      "sources": [
+        "FR-016"
+      ]
     },
     {
       "id": "EF-MET-005",
@@ -3344,7 +3448,8 @@
       "criterion": "V-MET-005",
       "check": "Resolve every original name and compare both status commands on the same fixture",
       "sources": [
-        "QE-7"
+        "QE-7",
+        "FR-004"
       ]
     },
     {
@@ -3359,7 +3464,8 @@
       "criterion": "V-MET-006",
       "check": "Inspect verifier start and finish order",
       "sources": [
-        "QE-5"
+        "QE-5",
+        "FR-003"
       ]
     },
     {
@@ -3418,7 +3524,8 @@
       "criterion": "V-REC-010",
       "check": "Truncate the final event and retain every earlier event",
       "sources": [
-        "PR-9"
+        "PR-9",
+        "FR-006"
       ]
     },
     {
@@ -3463,7 +3570,8 @@
       "check": "Lint all workflows including trusted delivery against a candidate checkout fixture",
       "sources": [
         "OC-1",
-        "ADR-003.3"
+        "ADR-003.3",
+        "FR-010"
       ]
     },
     {
@@ -3478,7 +3586,8 @@
       "criterion": "V-SEC-009",
       "check": "Reject cache steps and missing explicit cache disablement",
       "sources": [
-        "OC-2"
+        "OC-2",
+        "FR-010"
       ]
     },
     {
@@ -3493,7 +3602,8 @@
       "criterion": "V-SEC-010",
       "check": "Insert a save step and require lint failure",
       "sources": [
-        "OC-2"
+        "OC-2",
+        "FR-010"
       ]
     },
     {
@@ -3507,7 +3617,8 @@
       "criterion": "V-SEC-011",
       "check": "Seed split synthetic markers in streams, comments and always-upload paths and block rejected outputs",
       "sources": [
-        "PR-6"
+        "PR-6",
+        "FR-010"
       ]
     },
     {
@@ -3544,7 +3655,9 @@
       "requirement": "Enforce per-project admission limits",
       "criterion": "V-RUN-007",
       "check": "Exhaust one project quota without consuming another",
-      "sources": []
+      "sources": [
+        "FR-007"
+      ]
     },
     {
       "id": "EF-RUN-008",
@@ -3592,7 +3705,9 @@
       "requirement": "Require explicit authorization before paid fallback",
       "criterion": "V-AI-003",
       "check": "Fail local execution without a grant and observe zero spend",
-      "sources": []
+      "sources": [
+        "FR-007"
+      ]
     },
     {
       "id": "EF-PUB-002",
@@ -3631,7 +3746,9 @@
       "requirement": "Expose typed provider capability failures",
       "criterion": "V-OPS-003",
       "check": "Simulate unsupported operation and distinguish denial from retryable failure",
-      "sources": []
+      "sources": [
+        "FR-015"
+      ]
     },
     {
       "id": "EF-UX-001",
@@ -3644,7 +3761,9 @@
       "requirement": "Restrict Observe access to read-only credentials",
       "criterion": "V-UX-001",
       "check": "Compare displayed state to authoritative revision and deny writes",
-      "sources": []
+      "sources": [
+        "FR-009"
+      ]
     },
     {
       "id": "EF-KNW-002",
@@ -3656,7 +3775,9 @@
       "requirement": "Require explicit authorization for shared project knowledge",
       "criterion": "V-KNW-002",
       "check": "Revoke sharing and exclude prior cached hits",
-      "sources": []
+      "sources": [
+        "FR-011"
+      ]
     },
     {
       "id": "EF-KNW-003",
@@ -3712,7 +3833,8 @@
       "criterion": "V-SEC-014",
       "check": "Inspect effective grants after provisioning and rotation",
       "sources": [
-        "ADR-003.2"
+        "ADR-003.2",
+        "FR-017"
       ]
     },
     {
@@ -3754,7 +3876,8 @@
       "criterion": "V-SEC-017",
       "check": "Inspect revocation record and failed reuse after cutover",
       "sources": [
-        "ADR-003.2"
+        "ADR-003.2",
+        "FR-017"
       ]
     },
     {
@@ -3827,7 +3950,8 @@
       "check": "Reject a forged approved_by field and automation-applied labels",
       "sources": [
         "PR-3",
-        "ADR-003.4"
+        "ADR-003.4",
+        "FR-002"
       ]
     },
     {
@@ -3841,7 +3965,8 @@
       "criterion": "V-GOV-008",
       "check": "Verify that a bot note cannot authorize retry, answer a planning question or approve a change",
       "sources": [
-        "PR-6"
+        "PR-6",
+        "FR-002"
       ]
     },
     {
@@ -3870,7 +3995,8 @@
       "criterion": "V-MET-007",
       "check": "Cover YAML, keys, types, names, description length, references, built-in collisions and invocation restrictions",
       "sources": [
-        "PR-10"
+        "PR-10",
+        "FR-004"
       ]
     },
     {
@@ -3899,6 +4025,186 @@
       "check": "Check parent links, agent timing, permission denials and API retry counts",
       "sources": [
         "PR-11"
+      ]
+    },
+    {
+      "id": "EF-GOV-010",
+      "decisions": [
+        "S3-01",
+        "S2-03"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Keep mandatory gates invariant when only autonomy or operating state changes",
+      "criterion": "V-GOV-010",
+      "check": "Hold task, method, risk and authority fixed. Vary autonomy and operating state separately and compare gate sets and required evidence",
+      "sources": [
+        "FR-001"
+      ]
+    },
+    {
+      "id": "EF-DEP-001",
+      "decisions": [
+        "S6-03",
+        "S6-34"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Recover an interrupted installation without duplicating completed changes",
+      "criterion": "V-DEP-001",
+      "check": "Interrupt a clean and an existing installation at each declared checkpoint. Resume and compare final component identities and permissions with an uninterrupted run",
+      "sources": [
+        "FR-008"
+      ]
+    },
+    {
+      "id": "EF-DEP-002",
+      "decisions": [
+        "S6-28",
+        "S6-29"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Restore the previous qualified installation after a failed upgrade",
+      "criterion": "V-DEP-002",
+      "check": "Introduce configuration drift and fail an upgrade. Verify prior pins, state compatibility and suspension of unqualified capabilities",
+      "sources": [
+        "FR-008"
+      ]
+    },
+    {
+      "id": "EF-UX-002",
+      "decisions": [
+        "S6-09",
+        "S6-14"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Expose missing authentication without enabling writes from Observe",
+      "criterion": "V-UX-002",
+      "check": "Remove the project grant and verify an unavailable or stale state, no privileged data refresh and no repair mutation",
+      "sources": [
+        "FR-009"
+      ]
+    },
+    {
+      "id": "EF-SEC-018",
+      "decisions": [
+        "S7-13",
+        "S3-13"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Exclude the entire rejected output set from every publication path",
+      "criterion": "V-SEC-018",
+      "check": "Inject a residual synthetic sentinel after filtering. Require zero publishable outputs on success, failure and cancellation, with only a sanitized blocker outside the rejected set",
+      "sources": [
+        "FR-010"
+      ]
+    },
+    {
+      "id": "EF-PUB-005",
+      "decisions": [
+        "S3-13",
+        "S7-14"
+      ],
+      "milestone": "G1",
+      "scope": "eLIMS",
+      "requirement": "Reject malformed, out-of-scope and stale bundles before any trusted mutation",
+      "criterion": "V-PUB-005",
+      "check": "Present each defect separately beside a valid bundle. Require the matching reason and zero external mutations for each rejected case",
+      "sources": [
+        "FR-010"
+      ]
+    },
+    {
+      "id": "EF-OPS-005",
+      "decisions": [
+        "S6-13",
+        "S7-28"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Declare supported operations per provider before admission",
+      "criterion": "V-OPS-005",
+      "check": "Select an unsupported operation and verify a typed capability failure before dispatch. Do not infer support on another provider",
+      "sources": [
+        "FR-015"
+      ]
+    },
+    {
+      "id": "EF-MIG-006",
+      "decisions": [
+        "S7-30",
+        "S7-33"
+      ],
+      "milestone": "G2",
+      "scope": "Factory",
+      "requirement": "Demonstrate rollback from a new consumer pin to its prior compatible version",
+      "criterion": "V-MIG-006",
+      "check": "Resolve both immutable pins for one ledger entry, restore the prior release and verify the consumer contract against the restored artifact",
+      "sources": [
+        "FR-016"
+      ]
+    },
+    {
+      "id": "EF-ASR-009",
+      "decisions": [
+        "S6-40",
+        "S7-34"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Build documentation strictly with pinned dependencies in local and CI environments",
+      "criterion": "V-ASR-009",
+      "check": "Compare build inputs and generated references. Require valid links and rendered representative diagrams with text alternatives in both outputs",
+      "sources": [
+        "FR-018"
+      ]
+    },
+    {
+      "id": "EF-SEC-019",
+      "decisions": [
+        "S6-40",
+        "S3-07"
+      ],
+      "milestone": "G3",
+      "scope": "Factory",
+      "requirement": "Exclude publisher credentials from documentation previews",
+      "criterion": "V-SEC-019",
+      "check": "Inspect preview permissions and accessible credential surfaces with synthetic fixtures. Require no publishing grant even on failure",
+      "sources": [
+        "FR-018"
+      ]
+    },
+    {
+      "id": "EF-PUB-006",
+      "decisions": [
+        "S7-34",
+        "S7-37"
+      ],
+      "milestone": "G6",
+      "scope": "Factory",
+      "requirement": "Bind documentation publication to an approved version and artifact digest",
+      "criterion": "V-PUB-006",
+      "check": "Require a clean disclosure report on that digest. Substitute content after approval and verify publication remains held",
+      "sources": [
+        "FR-018"
+      ]
+    },
+    {
+      "id": "EF-REC-014",
+      "decisions": [
+        "S7-21",
+        "S7-34"
+      ],
+      "milestone": "G6",
+      "scope": "Factory",
+      "requirement": "Restore the previous approved documentation release by immutable version",
+      "criterion": "V-REC-014",
+      "check": "Rehearse an isolated rollback and compare the restored content digest and links with the previous release inventory",
+      "sources": [
+        "FR-018"
       ]
     }
   ]
