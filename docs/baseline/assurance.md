@@ -49,3 +49,13 @@ Record a missing observation as a coverage gap. Reserve fail for an observed vio
 | Operating permissions revoked after release | Q7 activation or continued operation | Suspend affected authority, reconcile uncertain effects and demonstrate effective permissions before resumption |
 
 Retain a prior observation only when its recorded dependencies and scope remain valid and the source contract permits reuse. The eLIMS Chapter 6 and Chapter 8 freshness rules still apply.
+
+## Measurement conventions for R11
+
+The [benchmark definitions](benchmark.json) propose how to calculate the SDK and outcome indicators above. The examples are synthetic arithmetic checks. No corpus, threshold approval or model qualification is implied. A null target requests reporting only. The source requirements for eLIMS AC-27 and AC-35 remain unchanged.
+
+Each term is [numerator, denominator]. For ratio, divide the two numbers. For complement, subtract that ratio from one. For macro, average the individual query ratios equally. For count, report the event count with the exposure population alongside it. An empty population gives an undefined result, represented by null, even for a zero-event target. Remove queries with no labeled relevant units from the recall population only after recording them in a separate unanswerable cohort. Unknown labels are a coverage gap. Compare full precision values before display rounding.
+
+For example, retrieving one of one and eight of ten relevant units gives mean Recall@10 of 90%. Pooling the counts would give 9/11 and answer a different question. Freeze reference unit boundaries before chunking. Keep the first ten ranked positions intact and count each reference unit once per query. For native text, use the same declared Unicode normalization and line-ending convention on both sides. Preserve accents, decimal punctuation, signs and units. Report language, layout and format separately before any overall score.
+
+A score can coexist with a failed control. A supported quotation can be stale. A perfectly accounted corpus can contain failures. An empty security suite cannot demonstrate zero disclosure. Retain all mandatory missing cases and invalid observations in the coverage report.
