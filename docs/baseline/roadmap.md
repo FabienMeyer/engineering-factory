@@ -23,7 +23,7 @@ Q0 reviews the baseline. Q1 checks contracts, Q2 behavior, Q3 security and capab
 
 ## G1 and release evidence refinements
 
-Before scheduling #142, resolve [output ownership and verification](redaction-review.md) under R08. A shared filtering utility alone cannot close the leaf. At G2 demonstrate the prior consumer pin can be restored. At G3 include interrupted setup, governed recovery and credential-free documentation previews. At G6 bind the release documentation to its approved digest and retain a separate restoration result. Review the [audit coverage table](v03-audit-traceability.md) for applicable controls.
+For the existing #142 merge, reconcile [output ownership and verification](redaction-review.md) under R08. Use the [qualification decision](g1-reference-review.md#qualification-revision-for-issue-301) and the dependency review below before considering successors. A shared filtering utility alone cannot close the leaf. At G2 demonstrate the prior consumer pin can be restored. At G3 include interrupted setup, governed recovery and credential-free documentation previews. At G6 bind the release documentation to its approved digest and retain a separate restoration result. Review the [audit coverage table](v03-audit-traceability.md) for applicable controls.
 
 ## Reading the dependency model
 
@@ -59,3 +59,20 @@ The [audit](../audits/2026-12-17-factory-v0.3-audit.md) sections 3, 6 and 10 sup
 | G6 release | Confirm the approved GUI scope, current two-consumer evidence, rights, documentation and rollback. Obtain the separate release decision. | Any applicable boundary remains unassessed. Release approval alone cannot activate remote access or a workflow. |
 
 For each consumer retain an authorized project reference, product role, candidate digest, integration revision, configuration provenance, contract version, isolated workspace, storage and credential evidence, exercised task, acceptance record and rollback pin. Use redacted references in shared records. Compare both consumers against the same artifact and collect a joint contention trace. An isolated trial in each project cannot show contention. The project owner retains responsibility for project-specific system and physical acceptance.
+
+## G1 dependency and acceptance review
+
+At [baseline 9e274f9](https://github.com/FabienMeyer/engineering-factory/tree/9e274f9ee94b11a48dd05fec8624a5ba7b6e524a/docs/baseline), the [leaf matrix](elims-qualification.json) matched all 26 open eLIMS tickets from #142 through #167 by number, embedded ISSUE identifier and title. The 89 unchecked completion statements matched in order. The 46 directed dependencies matched as sets. Removing leaves whose predecessors were already accounted for exhausted the graph without a cycle.
+
+| Dependency scope | Published tickets | Review consequence |
+| --- | --- | --- |
+| Redaction root | [#142](https://github.com/FabienMeyer/elims/issues/142) | Assess the existing merge at the pinned revision against CC-301-01 through CC-301-04. |
+| Three immediate successors | #143, #144, #156 | Each names ISSUE-301 directly. #156 also requires ISSUE-312 and ISSUE-314. |
+| Nineteen further descendants | #145–155, #157, #161–167 | Each reaches ISSUE-301 through an intermediate dependency. |
+| Separate root and two successors | [#158](https://github.com/FabienMeyer/elims/issues/158), [#159](https://github.com/FabienMeyer/elims/issues/159), [#160](https://github.com/FabienMeyer/elims/issues/160) | Review definition validation (AC-19, AC-20) before skill behavior (AC-22) and invocation restrictions (AC-34). Both successors require #158. |
+
+The two paths converge at [#167](https://github.com/FabienMeyer/elims/issues/167). Its six prerequisites are #152, #159, #160, #162, #165 and #166. It has no primary AC or OC. Retain its own completion checks and the whole-feature evidence review. Dependency independence grants no execution authority.
+
+All 37 primary assignments and 17 support assignments matched the published criteria and the reverse criterion records. The [traceability index](traceability.json) matched the expected neighbors for every ISSUE and CC. Across 1,346 keys and 2,418 undirected links, every neighbor linked back and no neighbor list contained duplicates. Use the matrix for direction and role. These checks establish consistency of the references only.
+
+The owner confirmed that Actions stays disabled. Hosted cancellation under R08 is deferred without waiver. The [R13 decision](g1-reference-review.md#r13-owner-approval-and-github-evidence) records owner approval. The feature receipt still needs to bind the final candidate to the complete evidence package. G1 remains open.
