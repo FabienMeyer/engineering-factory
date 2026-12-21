@@ -124,3 +124,18 @@ Synthetic seconds from a common origin follow. A dash marks a missing input or u
 | 100 | 130 | 125 | 30 | — |
 
 A 30-second point gap does not establish that any specific number of transactions was lost. Compare acknowledged identities against recovered state and report the observed losses separately.
+
+## Product scope and benchmark boundaries
+
+At [687255f](https://github.com/FabienMeyer/engineering-factory/tree/687255f1dd003586ae4cc21f6e2e62769f34eea7/docs/baseline), all 36 focus references in the six [qualification profiles](qualification.json) and all 30 metric references to 19 distinct requirements resolved through the [catalogue](requirements.json) to a reciprocal verification link and one primary evidence category in the [graph](traceability.json).
+
+| Claim | Evidence to carry forward | Decision that remains separate |
+| --- | --- | --- |
+| Essential release | Recheck EF-RUN-001 from G3 against contention across the actual consumer projects. | G5 consumer qualification and G6 release authorization each need their own evidence. |
+| Standalone SDK | Compare French and English native extraction results independently. Trace each anchor to the tested revision. | Native results leave OCR and research appraisal unqualified. |
+| Research application | Follow citation_support through EF-KNW-003 to V-KNW-003. Inspect attribution of source facts, interpretation and clinical judgment in the export. | Correct citation support alone cannot establish revision fidelity or user acceptance. |
+| Complete expansion | Revisit scope at G0, composition and Essential priority at G3, and staged adoption at G5. | All four focus controls have earlier first reviews. Assess the incremental G7 capabilities against their own consumers and evidence. |
+
+The [benchmark examples](benchmark.json) cover all 12 measures with both a defined result and an empty population. The seven proposed targets each have examples meeting and missing the target. The five measures without targets remain descriptive. For a zero-event target, zero events in three observations and zero observations have different meanings. Only the former yields a measured zero.
+
+For native character accuracy, 101 edits over 10,000 reference characters give 0.9899. Displaying 99% after rounding would obscure a result below the proposed 0.99 threshold. Compare the unrounded value. The examples exercise arithmetic only and leave thresholds and product outcomes unapproved.

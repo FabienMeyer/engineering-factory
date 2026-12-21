@@ -377,6 +377,136 @@
         ]
       ],
       "expected": null
+    },
+    {
+      "metric": "native_character_accuracy",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "anchor_fidelity",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "structural_coverage",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "citation_support",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "revision_fidelity",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "critical_numeric_misses",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "security_controls",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "corpus_disposition",
+      "terms": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "metric": "anchor_fidelity",
+      "terms": [
+        [
+          10,
+          10
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "compatible_cache_reuse",
+      "terms": [
+        [
+          7,
+          8
+        ]
+      ],
+      "expected": 0.875
+    },
+    {
+      "metric": "security_controls",
+      "terms": [
+        [
+          20,
+          20
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "unauthorized_disclosures",
+      "terms": [
+        [
+          1,
+          3
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "metric": "native_character_accuracy",
+      "terms": [
+        [
+          101,
+          10000
+        ]
+      ],
+      "expected": 0.9899
     }
   ]
 }
