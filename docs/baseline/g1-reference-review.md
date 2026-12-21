@@ -23,7 +23,7 @@ The [original sink inventory](redaction-review.md) describes the earlier base. A
 
 ## Evidence disposition
 
-The [TRACE-301 record](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/product/traceability/ISSUE-301.md) reports implementation complete, a failing-first sequence and 36 focused cases passing after technical verification. It explicitly leaves hosted CI and feature acceptance pending. The [test module](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/tests/test_redact.py) contains 22 test function definitions including parameterized cases. No tests were executed in this review.
+The [TRACE-301 record](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/docs/product/traceability/ISSUE-301.md) reports implementation complete, a failing-first sequence and 36 focused cases passing after technical verification. It explicitly leaves hosted CI and feature acceptance pending. The [test module](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/tests/test_redact.py) contains 22 test function definitions including parameterized cases. The initial comparison was static. See the [authorized offline replay](#authorized-offline-replay) below.
 
 | Ticket criterion | Reported evidence | Outstanding verification |
 |---|---|---|
@@ -46,10 +46,48 @@ All 26 tickets #142–167 were open at inspection. Dependency fields and the 89 
 
 Use the merged revision as the proposed subject of a read-only offline assessment. Keep the integration revision as the historical comparison. Do not treat the old branch as evidence that the fix is missing, or treat main as the newly approved integration base. Distinguish three decisions:
 
-1. **Evidence assessment.** Inspect authorized redacted receipts or, under separate bounded permission, evaluate existing tests on an isolated copy of the merged SHA using synthetic fixtures and no provider access. Compare results with the protected reference and require independent acceptance evidence. Stop on revision drift, missing isolation, external access requirements or any need to edit source.
+1. **Evidence assessment.** The limited offline replay is complete. Inspect outstanding protected receipts through an authorized channel. Compare results with the protected reference and require independent acceptance evidence. Stop on revision drift, missing isolation, external access requirements or any need to edit source.
 2. **Integration alignment.** Determine how the existing merge is to be reflected in the feature plan before scheduling downstream work. No merge, branch update, issue closure or new implementation follows from this assessment.
 3. **Feature acceptance.** Retain the critical package decision and exact leaf evidence under R13. The existing merge supplies neither a feature acceptance receipt nor a waiver.
 
 ## G2 impact
 
 The [merged stream module](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/session_stream.py) now imports the local redaction module and adjusts the Python import search path. The text from the authored_strings definition to the end of file matches the historical revision. Its helper and surrounding module changed. Reassess dependencies, initialization behavior and the independent fixture suite before defining a transferable unit. Preserve redaction coverage and keep the two eLIMS callers within a single consumer claim.
+
+## Authorized offline replay
+
+**72 distinct cases passed on [eLIMS a67c8f0](https://github.com/FabienMeyer/elims/tree/a67c8f0f7baaf59d3020611f4f87fc9ad1568251)**, including the 36 focused cases reported by TRACE-301. The owner authorized this isolated execution of existing tests. The checks came from the assessed revision. This replay is independent of the earlier run, but the test oracle is candidate-supplied.
+
+| Existing module | Passed |
+|---|---:|
+| test_redact.py | 36 |
+| test_run_manifest.py | 7 |
+| test_session_stream.py | 3 |
+| test_follow_ups.py | 7 |
+| test_learn.py | 9 |
+| test_run_check.py | 10 |
+
+### Isolation and inputs
+
+- Linux x86-64, CPython 3.13.5, pytest 9.2.0, PyYAML 6.0.5 and Git 2.47.3. Dependencies and repository inputs were staged before each offline run. The isolated root excluded host home, workspace, procfs and credentials. Environment variables were cleared and replaced with a minimal set. Extra descriptors were closed, stdin disconnected, external pytest plugin autoload and bytecode writes disabled.
+- The focused suite ran with a syscall allowlist. Negative controls confirmed denial of network and Unix sockets, child processes and program execution. Redaction fixtures supplied synthetic values. For run_check and the combined suite the isolated root used separate user, PID and network namespaces, retaining socket denial while allowing local Git and Python processes on temporary fixtures. No provider, remote Git operation, hosted workflow or model was invoked by the tests.
+- All 44 final repository inputs matched pinned Git blob IDs before and after the combined run. The initial partial copy lacked the tracked mutation guard and lessons file. That expanded run produced 60 passes and two missing-file failures. After restoring both inputs from the same revision, all 62 passed. The ten run_check tests passed separately. No eLIMS source was edited.
+- The combined suite passed twice in 3.21 and 2.63 seconds. Counts overlap. Timing describes pytest execution only and cannot satisfy AC-27. The final JUnit report contained 72 unique cases, zero skips, errors or failures.
+
+Final pytest arguments from the isolated root of the repository, with the six module paths expanded under `.claude/skills/sw-factory/skills/shared/tests/` in table order:
+
+```text
+-p no:cacheprovider --tb=short -q .claude/skills/sw-factory/skills/shared/tests/test_redact.py .claude/skills/sw-factory/skills/shared/tests/test_run_manifest.py .claude/skills/sw-factory/skills/shared/tests/test_session_stream.py .claude/skills/sw-factory/skills/shared/tests/test_follow_ups.py .claude/skills/sw-factory/skills/shared/tests/test_learn.py .claude/skills/sw-factory/skills/shared/tests/test_run_check.py --junitxml=/tmp/ef142-review.xml
+```
+
+| Temporary local evidence | SHA-256 |
+|---|---|
+| JUnit XML | `0850ec6f47b6c386e6b84f544c585235779f3901142e1578f68dcec8a26889c0` |
+| Launcher and pytest output | `03ac57401383ea57820868243b84882b70a41eb04494ae1c8c2f22640c8506d9` |
+| Sorted UTF-8 JUnit classname::name strings, each terminated by LF | `6213f005c2e89b1dfaf3d75279ac2645f4b810a58b1aef02360f91a74c667e33` |
+
+### Disposition after replay
+
+No correction is indicated by these cases. The unchanged run_check module passed its existing synthetic redaction check for log and result. Three workflow tests inspect YAML text. A simulated failed scan withholds the upload marker. These observations do not establish provider cancellation behavior or prove that an independent scanner rejected every outgoing byte.
+
+R08 stays open for independent output evidence, cancellation and ownership reconciliation. Full regression, deterministic evaluations, strict documentation build, rollback drill, hosted CI and authenticated feature acceptance were outside the replay. Keep #142 open pending evidence and integration reconciliation. No downstream work or branch alignment is authorized by these results.
