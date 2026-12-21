@@ -23,3 +23,29 @@ Use [qualification profiles](qualification.json) with the [graph](traceability.j
 | Q7 Activation | 4 |
 
 Use Q0–Q5 to organize baseline, contract, verification, security, operations and product evidence. Q6 requires a distinct authorized release decision bound to immutable content. Q7 requires separate authorization for a specific environment and capability. A passed check of an authorization rule does not authorize the action. Hold the affected claim when any mandatory check is missing, stale, invalid or unsuccessful. No Q assignment changes an EF scope or a historical priority.
+
+## Recording and reassessing an observation
+
+Use these fields for a proposed evidence record. Keep actual restricted evidence in the appropriate protected store. This baseline contains no execution receipts.
+
+| Record | Information to retain |
+|---|---|
+| Claim | Product, capability, environment, applicable profile, candidate revision, policy and baseline versions |
+| Obligation | Source, EF and V identifiers, applicability, expected result, required evidence types and authorized exception if permitted |
+| Observation | Actual result, run and attempt, timestamps, authenticated producer, trusted evaluator revision, fixture digest and commands |
+| Evidence | Immutable references, integrity checks, classification, access limits, retention and upstream dependencies |
+| Assessment | Verdict, reason, reviewer, assessed scope, validity conditions and affected downstream decisions |
+
+Record a missing observation as a coverage gap. Reserve fail for an observed violation, error for evaluation failure, inconclusive for insufficient observations and invalid for unusable evidence. A pass applies only within its assessed scope. Count checks once per claim even when several artifacts support them. Report missing mandatory IDs explicitly. Do not count an approved exclusion as a pass.
+
+### Reassessment examples
+
+| Change | Affected decision | What must be shown again |
+|---|---|---|
+| eLIMS integration head changes after feature acceptance | Q5 acceptance and any dependent release | Reconcile leaf revisions, re-evaluate impacted checks and bind human acceptance to the new candidate under R13 |
+| Parser or extraction configuration changes | SDK anchors, coverage and dependent research claims | Recompute affected extractions and citations. Preserve prior analyses as historical snapshots |
+| Consumer changes its Factory pin | G5 and G6 two-consumer claim | Re-establish an identical immutable pin across the two independent projects with compatibility and isolation evidence |
+| Release artifact rebuilt from unchanged source | Q6 publication decision | Compare artifact digests. A different digest needs fresh integrity and authorization review |
+| Operating permissions revoked after release | Q7 activation or continued operation | Suspend affected authority, reconcile uncertain effects and demonstrate effective permissions before resumption |
+
+Retain a prior observation only when its recorded dependencies and scope remain valid and the source contract permits reuse. The eLIMS Chapter 6 and Chapter 8 freshness rules still apply.

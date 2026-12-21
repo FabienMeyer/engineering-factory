@@ -64,3 +64,9 @@ All 318 EF records resolve to one first-review milestone. The eight allocation l
 Checked that each predecessor appeared earlier in the review order, every route referenced existing controls and every G7 allocation occurred in at least one route. All six routes were inspected separately from milestone dependencies. EF-NORM-S5-13-01 now carries SDK / knowledge scope, consistent with the lexical baseline and optional hybrid extension. Its G7 allocation and ID are unchanged.
 
 Four in-memory negative controls triggered the intended checks. Adding G6 as a predecessor of G0 failed ordering. Increasing the G4 count failed allocation comparison. Adding G4 to R04 failed register comparison. Removing the hybrid route left a G7 allocation uncovered. No altered fixture was committed. These checks exercise document consistency only.
+
+## Qualification allocation at e961661
+
+The eight Q categories add 318 reciprocal pairs, bringing the graph to 1,346 keys and 2,386 pairs. Read back the graph, profile definitions and assurance guide from GitHub. The files matched the assembled records. Verified that every catalogue check appears under exactly one primary Q identifier, that each category count matches its list, that all reverse edges exist and that each of the six profile focus lists and milestone references resolves.
+
+Three in-memory alterations were rejected independently. Copying an activation check into release created duplicate membership. Removing a Q4 backlink broke reciprocity. Dropping a Q3 member changed the expected count. These checks verify structure only. Independent review of applicability and evidence quality remains outstanding.

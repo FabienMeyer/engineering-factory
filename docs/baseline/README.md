@@ -34,3 +34,7 @@ Read evidence_contract on each leaf alongside the SPEC minimum and artifact tupl
 ## Audit coverage and first reference increment
 
 [Direct FR coverage](v03-audit-traceability.md) maps each audit target to proposed EF controls. The requirements source list and graph carry the same FR keys. [Output coverage](redaction-review.md) records the #142 inspection points, ownership gaps and offline acceptance cases. R08 remains open.
+
+## Qualification by product
+
+Start with [assurance](assurance.md) and the [six review profiles](qualification.json). In the graph, follow EF → V → Q for the primary evidence category. For the reverse lookup, follow Q → V → EF. Filter V neighbors by prefix when resolving a check to its requirement. G records indicate milestone review. Q records classify evidence. Neither records a result.
