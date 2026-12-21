@@ -11,7 +11,7 @@
       "scope": "Factory",
       "requirement": "Separate discipline modules behind declared interfaces",
       "criterion": "V-NORM-S1-01-01",
-      "check": "Load a second discipline without editing the first",
+      "check": "Load two discipline modules through their declared interfaces. Verify the first still passes its original fixture unchanged. A second module that needs an internal edit to the first fails the separation check.",
       "sources": []
     },
     {
@@ -23,7 +23,7 @@
       "scope": "Factory",
       "requirement": "Allow standalone use of selected capabilities",
       "criterion": "V-NORM-S1-02-01",
-      "check": "Run a selected package with the coordinator absent",
+      "check": "Run the selected capability without the coordinator and compare its output with the declared standalone fixture. A required coordinator connection or missing result fails the claim.",
       "sources": []
     },
     {
@@ -35,7 +35,7 @@
       "scope": "Factory",
       "requirement": "Keep core modules together and extract only justified independent units",
       "criterion": "V-NORM-S1-03-01",
-      "check": "Check each external package against its extraction record",
+      "check": "Compare the core inventory and each separately distributed unit with the extraction record. Confirm the retained core stays together and each extraction has a documented rationale, owner, contract and consumer pin. Hold any unexplained split.",
       "sources": []
     },
     {
@@ -47,7 +47,7 @@
       "scope": "Factory",
       "requirement": "Support a complete local loop without remote services",
       "criterion": "V-NORM-S1-04-01",
-      "check": "Disconnect providers and finish a qualified local task",
+      "check": "Disconnect remote services and follow a qualified local task from intake through evidence and disposition. Verify the expected result locally. Any required remote step leaves the local claim unmet.",
       "sources": []
     },
     {
@@ -59,7 +59,7 @@
       "scope": "Factory",
       "requirement": "Expose versioned extensions through trust checks",
       "criterion": "V-NORM-S1-05-01",
-      "check": "Load a compatible authorized plugin and reject its untrusted twin",
+      "check": "Load a trusted extension at a compatible contract version. Change only trust, then only version compatibility. Reject each incompatible or unauthorized variant before it executes.",
       "sources": []
     },
     {
@@ -85,7 +85,7 @@
       "scope": "Factory",
       "requirement": "Define Standalone, Essential and Complete compositions",
       "criterion": "V-NORM-S1-07-01",
-      "check": "Compare resolved dependencies with each profile manifest",
+      "check": "Resolve Standalone, Essential and Complete separately against their versioned manifests. Compare required dependencies and selected options with the resolved inventory. Flag missing requirements, undeclared dependencies and any mandatory Complete-only component in Essential.",
       "sources": []
     },
     {
@@ -97,7 +97,7 @@
       "scope": "Factory",
       "requirement": "Declare portability per qualified platform",
       "criterion": "V-NORM-S1-08-01",
-      "check": "Exclude an untested platform from support claims",
+      "check": "Match each claimed platform to a qualification result for the same candidate and platform. Confirm the supported fixture is listed and an untested platform is excluded.",
       "sources": []
     },
     {
@@ -109,7 +109,7 @@
       "scope": "Factory",
       "requirement": "Document open interchange formats",
       "criterion": "V-NORM-S1-09-01",
-      "check": "Round-trip a contract fixture using an independent reader",
+      "check": "Use the published format specification and an independent reader to round-trip a versioned fixture. Compare required fields and their meaning with the original. Hold the claim for lost data or undocumented decoding dependencies.",
       "sources": []
     },
     {
@@ -121,7 +121,7 @@
       "scope": "Factory",
       "requirement": "Separate open Factory distribution from private consumer material",
       "criterion": "V-NORM-S1-10-01",
-      "check": "Inspect source and release inventories for consumer-only files",
+      "check": "Compare the public source inventory and unpacked release with the approved distribution inventory. Check each for a synthetic consumer-only marker. Hold distribution if either contains it or includes unclassified material.",
       "sources": [
         "FR-014"
       ]
@@ -135,7 +135,7 @@
       "scope": "Factory",
       "requirement": "Prioritize Essential before Complete expansion",
       "criterion": "V-NORM-S1-11-01",
-      "check": "Check the first Factory candidate for a usable Essential loop",
+      "check": "Assess the first Essential candidate with Complete-only capabilities absent. Trace a governed leaf from intake to evidence and disposition. Hold expansion if the loop cannot finish independently or mandatory checks are skipped.",
       "sources": []
     },
     {
@@ -147,7 +147,7 @@
       "scope": "Factory",
       "requirement": "Govern transitions from Understand through Learn",
       "criterion": "V-NORM-S2-01-01",
-      "check": "Replay a lifecycle and reject a transition missing its gate",
+      "check": "Replay the approved path from Understand through Learn and compare transitions with the policy. Remove each required gate result in turn and verify the affected transition stays blocked.",
       "sources": [
         "FR-003"
       ]
@@ -161,7 +161,7 @@
       "scope": "Factory",
       "requirement": "Trace objective, feature, leaf, activity, attempt and operation parentage",
       "criterion": "V-NORM-S2-02-01",
-      "check": "Resolve an operation to its objective and reject an orphan",
+      "check": "Trace an operation through attempt, activity, leaf and feature to its objective. Compare every parent with the fixture. Remove one parent link at a time and require detection of the orphan.",
       "sources": [
         "FR-003"
       ]
@@ -175,7 +175,7 @@
       "scope": "Factory",
       "requirement": "Allow only policy-approved lifecycle variations",
       "criterion": "V-NORM-S2-03-01",
-      "check": "Compare small and complex paths for identical mandatory checks",
+      "check": "Compare a small and a complex path with the applicable policy. Preserve every common mandatory check and each path-specific requirement. Permit declared variations and reject a variation outside policy.",
       "sources": [
         "FR-001",
         "FR-003"
@@ -190,7 +190,7 @@
       "scope": "Factory",
       "requirement": "Define responsibilities independently of agent identity",
       "criterion": "V-NORM-S2-04-01",
-      "check": "Swap role holders and compare required duties",
+      "check": "Swap two eligible role holders without changing the activity or policy. Compare the required duties before and after. A change driven solely by agent identity fails the check.",
       "sources": [
         "FR-004"
       ]
@@ -204,7 +204,7 @@
       "scope": "Factory",
       "requirement": "Pin skill inputs, outputs, dependencies, tools, evidence and permissions",
       "criterion": "V-NORM-S2-05-01",
-      "check": "Change a skill contract and detect a stale pin",
+      "check": "Resolve the pinned skill contract. Vary inputs, outputs, dependencies, tools, evidence and permissions one at a time. Each change must invalidate the old binding while the unchanged fixture still resolves.",
       "sources": [
         "FR-004"
       ]
@@ -218,7 +218,7 @@
       "scope": "Factory",
       "requirement": "Resolve compatible agent sets from activity needs",
       "criterion": "V-NORM-S2-06-01",
-      "check": "Rebuild role, tool and hook hashes and reject an incompatible set",
+      "check": "Rebuild an eligible agent set from the same activity needs and verify role, tool and hook hashes against the fixture. Remove one required capability and reject the incompatible set.",
       "sources": [
         "FR-004"
       ]
@@ -232,7 +232,7 @@
       "scope": "Factory",
       "requirement": "Bound session work by explicit limits",
       "criterion": "V-NORM-S2-07-01",
-      "check": "Reach the turn limit and inspect the persisted handover",
+      "check": "Exercise each declared session limit separately. Check progress below the limit and confirm that reaching it prevents further work under that budget and preserves the structured handover.",
       "sources": []
     },
     {
@@ -244,7 +244,7 @@
       "scope": "Factory",
       "requirement": "Declare run inputs in a manifest",
       "criterion": "V-NORM-S2-08-01",
-      "check": "Reject a run missing a required input",
+      "check": "Resolve every required run input from the manifest against a complete fixture. Omit each required input in turn and verify the run is rejected before work begins.",
       "sources": []
     },
     {
@@ -256,7 +256,7 @@
       "scope": "Factory",
       "requirement": "Require named deliverables at activity exit",
       "criterion": "V-NORM-S2-09-01",
-      "check": "Withhold a deliverable and observe a held exit",
+      "check": "Compare the exit record with the named deliverables. With other gates satisfied, verify the complete set permits exit and withholding any required item holds it.",
       "sources": []
     },
     {
@@ -268,7 +268,7 @@
       "scope": "Factory",
       "requirement": "Bind evidence to the assessed revision",
       "criterion": "V-NORM-S2-10-01",
-      "check": "Change the candidate and reject prior evidence",
+      "check": "Verify the evidence against the assessed revision. Change only the candidate revision and confirm the prior result cannot satisfy the new assessment.",
       "sources": []
     },
     {
@@ -280,7 +280,7 @@
       "scope": "Factory",
       "requirement": "Resume from structured handover and targeted references",
       "criterion": "V-NORM-S2-11-01",
-      "check": "Recover the next activity without loading unrelated history",
+      "check": "Resume from the structured handover and its targeted references. Compare the next activity and outstanding work with an uninterrupted fixture. Verify unrelated history was unnecessary.",
       "sources": []
     },
     {
@@ -292,7 +292,7 @@
       "scope": "Factory",
       "requirement": "Qualify software as the first discipline pack",
       "criterion": "V-NORM-S2-12-01",
-      "check": "Complete a software fixture using only declared pack interfaces",
+      "check": "Use the software pack for the first discipline qualification. Complete a representative task through declared pack interfaces and compare its deliverables and evidence with the fixture. An undeclared dependency fails qualification.",
       "sources": []
     },
     {
