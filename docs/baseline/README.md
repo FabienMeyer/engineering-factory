@@ -14,7 +14,7 @@ The [G2 candidate record](migration.md#g2-candidate-record) documents the parser
 
 ## Reading paths
 
-- Start with [architecture](architecture.md) and [decisions](decisions.md). The register is a condensed reconstruction. [Inventory](decision-obligation-index.md) and [seeds](decision-obligation-index.json) preserve the original assignments.
+- Start with [architecture](architecture.md) and [decisions](decisions.md). The register is a condensed reconstruction. [Inventory](decision-obligation-index.md) and [seeds](decision-obligation-index.json) preserve the original assignments. The [additional requirements table](decision-obligation-index.md#additional-requirements-by-decision) lists the 68 decisions that also link to shared or historical controls.
 - Use [requirements](requirements.json) for the current catalogue and [traceability](traceability.json) for lookups in either direction. Read [reconciliation](reconciliation.md) before resolving differences.
 - Historical views cover [audit](v03-audit-traceability.md), [PRD](prd-003-traceability.md), [SPEC](spec-003-traceability.md) and [ADR](adr-003-reconciliation.md). The [leaf matrix](elims-qualification.json) adds owner criteria, primary and supporting work, dependencies and evidence.
 - Review [assurance](assurance.md), [migration](migration.md), [roadmap](roadmap.md), [checks](verification.md) and [continuation](continuation.md).
