@@ -6,7 +6,7 @@ Resume on docs/consolidated-architecture-baseline in draft PR #2. The mandate co
 
 R01 is resolved under the [GitHub reference decision](reconciliation.md#r01-source-intake-and-comparison). Do not wait for the original archive or verbatim session records. The supplied [working reconstruction](verification.md#supplementary-package-check) was compared separately. If new evidence appears, review its provenance and affected obligations without silently changing the reference.
 
-An independent reviewer should record the exact candidate SHA, reviewer identity, scope, evidence, differences and disposition. The author’s structural checks do not supply an independent verdict. Review all 30 records allocated to G0 in [requirements](requirements.json) using these groups. Ranges include both endpoints.
+The [independent review record](verification.md#independent-g0-review) covers 93940d5 and the corrections at 998fa40. Both documentary findings are resolved. The next decision is whether to accept the reviewed documentary baseline. Preserve the exact reviewed revision and assess later substantive changes separately. The author’s structural checks do not supply an independent verdict. For future reassessment use all 30 records allocated to G0 in [requirements](requirements.json) using these groups. Ranges include both endpoints.
 
 | Decisions | Review question | Evidence |
 |---|---|---|

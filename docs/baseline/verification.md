@@ -1,5 +1,25 @@
 # Documentation verification — PR #2
 
+## Independent G0 review
+
+**Favorable documentary opinion at [998fa40](https://github.com/FabienMeyer/engineering-factory/commit/998fa40f40616571ec850de7c2c14880759789fa).** The owner authorized a separate Codex agent, independent_g0, to review in read-only mode without the drafting conversation. This section records the returned opinion. It is an independent AI review, with no human acceptance, implementation mandate or operational qualification implied.
+
+The reviewer examined [93940d5](https://github.com/FabienMeyer/engineering-factory/commit/93940d5eab944b7e15d1e6451861b451c96d41e7) against the pinned GitHub reference and returned a favorable opinion on all 30 control definitions in the [review inventory](continuation.md). Two follow-up findings were raised. The reviewer then inspected the [five-file correction](https://github.com/FabienMeyer/engineering-factory/compare/93940d5eab944b7e15d1e6451861b451c96d41e7...998fa40f40616571ec850de7c2c14880759789fa) and found both resolved for documentation. No remaining G0 blocker was identified. This record and subsequent status edits are outside the reviewed revision.
+
+| Review area | Reviewer finding |
+|---|---|
+| Source and scope | R01 reflects the owner decision. The historical PR/QE and AC obligations, eight ADR decisions and distinct product claims remain identifiable. |
+| Traceability | 221 decisions, 318 EF records, 1,346 graph keys and 2,418 reciprocal pairs. Every EF has an origin. |
+| Evidence and exceptions | Independent evaluation, explicit missing coverage and separate Q6/Q7 authority are retained. No R12 exception was needed or granted. Parsing future verdicts remains unproven. |
+| Planning | The 26 leaf dependency lists agree with the pinned plan, with no cycle. The 89 completion criteria are traceable. Priority grants no entry authority. G4 retains its independent route. |
+
+| Finding | Reviewed resolution | Remaining evidence |
+|---|---|---|
+| S7-08 and R07 | PRD-003 line 128 and SPEC-003 line 157 limit deterministic post-session checks to 120 seconds per eLIMS chapter. The typical diff in SPEC line 295 adds an AC-27 measurement. Any confirmed overrun blocks G1. | Actual timing, reference diff and manifest evidence |
+| S7-52 | The 12 R02–R13 records carry explicit owner, evidence revision and closure decision fields. Reopen an affected risk when a changed boundary invalidates the evidence. | These fields are unassigned. Complete them before closing each item. |
+
+The reviewer compared pinned documents and the correction. The review did not re-inspect live issues, executable policies or effective GitHub controls. No product check was counted as passed. R02–R13 retain their scoped dispositions. G1 and #142 remain outside this authorization.
+
 ## Supplementary package check
 
 The working reconstruction has ten entries, including a manifest. All nine listed payloads matched their declared SHA-256 digests. This confirms internal consistency only. The package digest differs from the v0.3 digest reported in the audit. No private archive, original file payload or transcript was added to the repository.
