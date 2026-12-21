@@ -15,6 +15,22 @@ Milestones G0 reconciled baseline; G1 secure reference; G2 first extraction; G3 
 
 Read each AC with both the SPEC minimum and every mapped artifact tuple (type, boundary, output). Apply the plan's leaf evidence contract as well. Require a revised brief and recorded human profile exception for any permitted reduction. No exception to mandatory invariants. OC-1 and OC-2 extend across all credential-bearing jobs. Resolve main to an immutable trusted SHA before use. No test run or workflow activation follows from this mapping.
 
+### First implementation scope pending owner authorization
+
+Keep [#142](g1-reference-review.md#qualification-revision-for-issue-301) first for qualification. Its patch is already in main. The integration tip remains at `77522f6`. Hosted cancellation evidence, protected receipts and feature acceptance remain outstanding. Do not duplicate the patch or schedule dependent leaves.
+
+The proposed independent work is a local change for [#158 / ISSUE-317](https://github.com/FabienMeyer/elims/issues/158), subject to an explicit owner decision on sequencing and implementation. It has no predecessor in the [dependency review](roadmap.md#g1-dependency-and-acceptance-review). Work on one leaf only. Use an isolated copy of [a67c8f0](https://github.com/FabienMeyer/elims/tree/a67c8f0f7baaf59d3020611f4f87fc9ad1568251). No integration target is selected by this proposal.
+
+The existing [audit](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/scripts/audit_skills.py) checks chapter structure and searches for declarations. Presence alone cannot establish valid YAML, correct types or allowed calls. The [test file](https://github.com/FabienMeyer/elims/blob/a67c8f0f7baaf59d3020611f4f87fc9ad1568251/.claude/skills/sw-factory/skills/shared/tests/test_audit_skills.py) contains one repository consistency test. Preserve existing checks.
+
+| Order | Local deliverable | Evidence |
+| --- | --- | --- |
+| 1 | In test_audit_skills.py, pair a valid fixture with one invalid fixture per rule before changing the audit. | Record failing tests and the exact unmet rule. An import or setup failure supplies no rule evidence. |
+| 2 | Extend audit_skills.py for YAML, keys, types, names, description length, references, built-in collisions and prohibited invocation. | CC-317-01 through CC-317-03 require file and rule diagnostics, static refusal of prohibited calls and negative coverage per rule. |
+| 3 | Document the command in docs/operations/command-reference.md. | Recheck the focused suite offline and compare repository findings with the starting inventory. Report defects separately for #159. |
+
+Deliver a local diff and results with the exact base, candidate identity, commands, outcomes and skipped checks. Keep the [critical evidence contract](elims-qualification.json) open for any missing regression, security, rollback, operational, documentation or feature evidence. No live model call, workflow activation, remote write to eLIMS, merge or issue closure is part of this scope. Runtime qualification belongs to #160.
+
 ## G2 candidate record
 
 The inventory below applies to the historical SHA. [G2 impact](g1-reference-review.md#g2-impact) records the new module dependency at the merged revision.
