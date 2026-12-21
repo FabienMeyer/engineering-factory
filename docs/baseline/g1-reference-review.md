@@ -97,3 +97,34 @@ R08 stays open for independent output evidence, cancellation and ownership recon
 The owner reviewed and approved the [offline report at 1a95f3a](https://github.com/FabienMeyer/engineering-factory/blob/1a95f3ab3b3510841e0c50b5b1beb0651d494d1b/docs/baseline/g1-reference-review.md#authorized-offline-replay) in the working conversation. The approval covers the reported results and limitations for the 72 selected tests on eLIMS `a67c8f0f7baaf59d3020611f4f87fc9ad1568251`.
 
 The independent output checks, cancellation coverage and integration reconciliation remain open. This record grants no waiver or further execution authority and does not establish the authenticated feature acceptance required by R13. G1 and #142 remain open.
+
+### Supplementary offline checks for R08
+
+The owner authorized temporary tests only. This evidence is separate from the approved 72-test replay. All 44 staged files matched their Git blobs at eLIMS `a67c8f0f7baaf59d3020611f4f87fc9ad1568251` before and after execution. Python 3.13.5 and pytest 9.2.0 ran offline with network and subprocess creation blocked. A fake transport captured issue bodies before cleanup. The first fixture omitted planning label creation. After correcting the fake transport only, all 24 cases passed in a fresh directory.
+
+Each row ran once per delivery, planning and feature runner. The three workflow definitions require `artifacts_safe=true` even under `always()` and collect the corresponding parent directory.
+
+| Local scenario | Markers observed | Interpretation |
+| --- | ---: | --- |
+| Normal finalization | 3/3 | Both reads completed |
+| Handled error with partial file | 3/3 | Partial output included in cleanup |
+| Interrupt before finalization | 0/3 | No eligibility signal |
+| Interrupt during first read | 0/3 | Cleanup incomplete |
+| Interrupt during second read | 0/3 | Verification incomplete |
+| Read denied | 0/3 | Finalizer raised a redaction error |
+| Synthetic value restored before second read | 0/3 | Finalizer rejected residual data |
+| Interrupt after finalization | 3/3 | Existing marker persisted |
+
+A separate Python reader imported no candidate modules. It rejected a seeded control and accepted benign UTF-8. It checked all 24 captured bodies and 30 files from the nine marked directories, including sibling files, partial output and reassembled JSON stream deltas. No tracked synthetic payload remained. Expected masking and benign accented text were preserved where applicable. Inputs covered three token patterns and an opaque environment value. Unmarked directories were excluded from the clean-output claim.
+
+Temporary evidence fingerprints (SHA-256) identify this run. The private fixtures and logs are excluded from this repository.
+
+| Item | Digest |
+| --- | --- |
+| Final fixture | `b7f47c290b0738d1c617a5ffb1378ad82474ea41988896794221897840ea43e3` |
+| Independent reader | `6c1c3a511165b1bbbd3b45178da4c92dfcf7fe4aca705a78e24c78544b2dc8e6` |
+| Final pytest log | `72bfc93242a61518ef3aece8bf9ec5a80fe01f07250484ac5dc380e6c8c4edb5` |
+
+The [GitHub comparison](https://github.com/FabienMeyer/elims/compare/77522f62c591793031af76857e43702f616854c5...a67c8f0f7baaf59d3020611f4f87fc9ad1568251) places main four commits ahead and zero behind integration/141-software-factory-v2-harness. The integration tip is the merge base. Evidence applies to main only. The owner must identify the intended acceptance revision before carrying these results into #142.
+
+R08, #142 and G1 remain open. Local interrupts model control flow only. No upload, hosted cancellation, post-scan mutation check or authenticated feature acceptance took place. Provider evidence must establish what happens when cancellation follows marker emission. R13 remains separate. Neither eLIMS branch changed during this work.
