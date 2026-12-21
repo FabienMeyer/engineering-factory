@@ -307,9 +307,17 @@
         "EF-RUN-001",
         "EF-RUN-007",
         "EF-NORM-S6-24-01",
-        "EF-AI-003"
+        "EF-AI-003",
+        "EF-NORM-S4-06-01",
+        "EF-NORM-S5-08-01",
+        "EF-NORM-S6-23-01",
+        "EF-NORM-S5-02-01",
+        "EF-NORM-S4-23-01",
+        "EF-NORM-S3-16-01",
+        "EF-NORM-S7-68-01",
+        "EF-RUN-008"
       ],
-      "evidence": "Coordination boundary, overlap measurements and passive collection controls"
+      "evidence": "Authorized coordination boundary, two-project overlap and fencing traces, reconciled reservations, paid fallback decisions and passive collection controls"
     },
     {
       "id": "R10",

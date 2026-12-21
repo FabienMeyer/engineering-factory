@@ -71,7 +71,7 @@
       "scope": "Factory",
       "requirement": "Version declarative configuration",
       "criterion": "V-NORM-S1-06-01",
-      "check": "Rebuild the same effective settings from a pinned revision",
+      "check": "Rebuild from the same pinned configuration inputs in two discovery orders. Require the same effective settings or the same explicit conflict, with source revisions and no secret values in the report.",
       "sources": [
         "FR-005"
       ]
@@ -620,7 +620,7 @@
       "scope": "Factory",
       "requirement": "Serialize premium use across the authorized scope",
       "criterion": "V-NORM-S4-06-01",
-      "check": "Submit simultaneous requests from two projects and observe zero overlap",
+      "check": "Submit simultaneous premium requests from distinct projects within one authorized scope. Verify zero overlapping execution intervals. Repeat with a suspended holder and require termination or effective fencing before reassignment.",
       "sources": []
     },
     {
@@ -864,7 +864,7 @@
       "scope": "Factory",
       "requirement": "Select the least-resource eligible profile under policy",
       "criterion": "V-NORM-S5-02-01",
-      "check": "Replay a fixed eligibility and cost matrix and compare selection",
+      "check": "Replay a fixed eligibility and cost matrix. Exclude a cheaper unsuitable profile before ranking and hold when no authorized qualified option remains.",
       "sources": []
     },
     {
@@ -938,7 +938,7 @@
       "scope": "Factory",
       "requirement": "Reserve against all applicable budget ceilings",
       "criterion": "V-NORM-S5-08-01",
-      "check": "Exhaust a parent budget and reject child admission",
+      "check": "Exhaust an ancestor while the project still has headroom. Reject admission without a partial reservation. Repeat with spare ancestor capacity but an exhausted project and test concurrent requests against the last available units.",
       "sources": [
         "FR-007"
       ]
@@ -1334,7 +1334,7 @@
       "scope": "Factory",
       "requirement": "Expose provenance for layered configuration",
       "criterion": "V-NORM-S6-06-01",
-      "check": "Trace mandatory, default, organization, project, profile and activity values and hold unresolved conflicts",
+      "check": "Trace mandatory, default, organization, project, profile and activity layers. Distinguish an omitted key from an explicit value. For incompatible preferences without approved precedence, hold the affected operation and identify both sources.",
       "sources": [
         "FR-005"
       ]
@@ -1548,7 +1548,7 @@
       "scope": "Factory",
       "requirement": "Show reservations against shared budget totals",
       "criterion": "V-NORM-S6-23-01",
-      "check": "Reserve and release capacity and reconcile all displayed balances",
+      "check": "Compare allocated, spent, outstanding and available units against the authoritative ledger after reserve, cancellation and settlement. Reapply the same settlement and require unchanged totals.",
       "sources": []
     },
     {
@@ -1560,7 +1560,7 @@
       "scope": "Factory",
       "requirement": "Require human initiation of improvements",
       "criterion": "V-NORM-S6-24-01",
-      "check": "Reject automatic experiment spending from a metrics event",
+      "check": "Feed a cost anomaly to scheduled collection. Retain passive metrics but create no experiment, proposal or paid call. Require independent spending authority even after human initiation.",
       "sources": [
         "FR-013"
       ]
@@ -3654,7 +3654,7 @@
       "scope": "Factory",
       "requirement": "Enforce per-project admission limits",
       "criterion": "V-RUN-007",
-      "check": "Exhaust one project quota without consuming another",
+      "check": "Reach one project limit and reject the next request without charging another project. Verify a different project remains eligible only when its own limits, shared ceilings and execution slots permit it.",
       "sources": [
         "FR-007"
       ]
@@ -3704,7 +3704,7 @@
       "scope": "Factory",
       "requirement": "Require explicit authorization before paid fallback",
       "criterion": "V-AI-003",
-      "check": "Fail local execution without a grant and observe zero spend",
+      "check": "Fail local execution with no paid grant, an expired grant and a grant for another project. Require zero paid dispatches in each case. A valid grant still requires a qualified profile and remaining budget.",
       "sources": [
         "FR-007"
       ]
