@@ -1865,7 +1865,7 @@
       "scope": "Factory",
       "requirement": "Preserve behavior during incremental refactoring",
       "criterion": "V-NORM-S7-04-01",
-      "check": "Compare old and new contract fixtures at the same input revision",
+      "check": "Run the same pinned inputs against the original and refactored implementations. Compare contract outputs, errors and observable effects. Record any unexplained difference as a compatibility failure.",
       "sources": []
     },
     {
@@ -1889,7 +1889,7 @@
       "scope": "Factory",
       "requirement": "Block migration across unqualified trust boundaries",
       "criterion": "V-NORM-S7-06-01",
-      "check": "Attempt transfer with unresolved credential isolation",
+      "check": "Present a migration with unresolved credential isolation. Verify transfer is held and the current authority remains unchanged. Reassess only against evidence covering the affected trust boundary.",
       "sources": []
     },
     {
@@ -1949,7 +1949,7 @@
       "scope": "eLIMS",
       "requirement": "Keep eLIMS authoritative until accepted transfer",
       "criterion": "V-NORM-S7-11-01",
-      "check": "Inspect ownership immediately before and after cutover",
+      "check": "Check the ownership record and actual decision path before, during and after a simulated cutover. Keep eLIMS authoritative until transfer is accepted. Verify exactly one authority after acceptance.",
       "sources": []
     },
     {
@@ -1961,7 +1961,7 @@
       "scope": "eLIMS",
       "requirement": "Amend existing leaves without duplicating them",
       "criterion": "V-NORM-S7-12-01",
-      "check": "Match the plan to the 26 published tickets",
+      "check": "Match the 26 planned leaves to published tickets by stable identifier and number. Apply a proposed amendment to the matching record in the fixture. Flag duplicate identifiers, missing tickets and unintended new leaves.",
       "sources": []
     },
     {
@@ -1985,7 +1985,7 @@
       "scope": "eLIMS",
       "requirement": "Isolate model credentials separately from publication authority",
       "criterion": "V-NORM-S7-14-01",
-      "check": "Require independent containment evidence before admitting model access",
+      "check": "Review model credential containment separately from publication authority. Require independent evidence for the model boundary. Hold model access if only publication isolation is demonstrated.",
       "sources": []
     },
     {
@@ -1997,7 +1997,7 @@
       "scope": "eLIMS",
       "requirement": "Prefer a GitHub App and qualify any dedicated bot fallback",
       "criterion": "V-NORM-S7-15-01",
-      "check": "Test expiry, wrong scope, rotation failure and revocation",
+      "check": "Compare the preferred GitHub App with any proposed dedicated bot fallback. For each assessed identity, verify denial after expiry, wrong scope or revocation and a safe hold on rotation failure. Do not transfer qualification between identities.",
       "sources": [
         "FR-017"
       ]
@@ -2023,7 +2023,7 @@
       "scope": "eLIMS",
       "requirement": "Serialize leaves respecting published prerequisites",
       "criterion": "V-NORM-S7-17-01",
-      "check": "Reject simultaneous leaves and a successor missing its predecessor",
+      "check": "Present simultaneous eligible leaves and verify their execution intervals do not overlap. Separately withhold a published prerequisite and verify the successor remains blocked until its predecessors are satisfied.",
       "sources": []
     },
     {
@@ -2085,7 +2085,7 @@
       "scope": "eLIMS",
       "requirement": "Authorize activation progressively against current evidence",
       "criterion": "V-NORM-S7-22-01",
-      "check": "Invalidate a prerequisite and hold affected stages",
+      "check": "Advance a simulated activation one authorized stage at a time. Invalidate a prerequisite and verify affected stages cannot advance on the stale result. Confirm current evidence alone grants no stage authorization.",
       "sources": []
     },
     {
@@ -2109,7 +2109,7 @@
       "scope": "Factory",
       "requirement": "Document repository boundaries by product",
       "criterion": "V-NORM-S7-24-01",
-      "check": "Locate each contract owner without a shared contracts repository",
+      "check": "Map each product and public contract to its documented repository and owner. Resolve references from consumer documentation without assuming a shared contracts repository. Flag missing or conflicting ownership.",
       "sources": []
     },
     {
@@ -2145,7 +2145,7 @@
       "scope": "Research",
       "requirement": "Version and qualify research independently",
       "criterion": "V-NORM-S7-27-01",
-      "check": "Change research methodology without changing SDK release identity",
+      "check": "Change only the research methodology. Verify the research qualification is reassessed against its new version while the unchanged SDK keeps its release identity.",
       "sources": []
     },
     {
@@ -2169,7 +2169,7 @@
       "scope": "Factory",
       "requirement": "Maintain a single authoritative implementation",
       "criterion": "V-NORM-S7-29-01",
-      "check": "Check that cutover retires the duplicate production path",
+      "check": "Compare production entry points before and after cutover. Verify the accepted implementation is the sole active authority and the retired path cannot also handle production requests.",
       "sources": [
         "FR-016"
       ]
@@ -2209,7 +2209,7 @@
       "scope": "Factory",
       "requirement": "Version products and contracts independently",
       "criterion": "V-NORM-S7-32-01",
-      "check": "Check compatibility across unequal product versions",
+      "check": "Use products with unequal versions and a compatible contract. Verify interoperability against the declared contract range. Change only the contract to an unsupported version and require a compatibility failure.",
       "sources": []
     },
     {
@@ -2221,7 +2221,7 @@
       "scope": "Factory",
       "requirement": "Control consumer upgrades by immutable pin",
       "criterion": "V-NORM-S7-33-01",
-      "check": "Reject a floating dependency and restore a prior pin",
+      "check": "Reject a floating dependency. In a consumer fixture, move from one authorized immutable pin to another and restore the previous pin. Verify the resolved artifact identity at each step.",
       "sources": [
         "FR-016"
       ]
@@ -2273,7 +2273,7 @@
       "scope": "Factory",
       "requirement": "Bind publication approval to immutable release content",
       "criterion": "V-NORM-S7-37-01",
-      "check": "Substitute a rebuilt artifact and reject authorization",
+      "check": "Match the approved release digest to the publication candidate. Substitute a rebuilt artifact with a different digest under the same version and verify the earlier approval cannot authorize it.",
       "sources": []
     },
     {
@@ -2321,7 +2321,7 @@
       "scope": "Factory",
       "requirement": "Preserve eLIMS hardening priority",
       "criterion": "V-NORM-S7-41-01",
-      "check": "Review competing work for displacement of #142",
+      "check": "Compare competing work with the approved hardening sequence. Identify any proposal that displaces the outstanding evidence review for #142. Preserve the existing merged implementation in the assessment.",
       "sources": []
     },
     {
@@ -2333,7 +2333,7 @@
       "scope": "Factory",
       "requirement": "Deliver Essential in end-to-end slices",
       "criterion": "V-NORM-S7-42-01",
-      "check": "Trace a leaf from intake through evidence and governed disposition",
+      "check": "Trace an Essential leaf from intake through execution, evidence and governed disposition. Verify the same leaf and revision throughout. Withhold mandatory evidence and confirm the slice cannot be accepted.",
       "sources": []
     },
     {
@@ -2345,7 +2345,7 @@
       "scope": "SDK / knowledge",
       "requirement": "Deliver the SDK on its own release path",
       "criterion": "V-NORM-S7-43-01",
-      "check": "Verify standalone install, documentation and rollback records",
+      "check": "Review the SDK release independently of Factory. Verify a clean standalone install, documentation for that exact version and a rollback record restoring the previous qualified pin.",
       "sources": []
     },
     {
@@ -2357,7 +2357,7 @@
       "scope": "Factory",
       "requirement": "Expand consumer qualification one project at a time",
       "criterion": "V-NORM-S7-44-01",
-      "check": "Distinguish candidate, first consumer and independent second consumer",
+      "check": "Distinguish a candidate from a qualified first consumer and an independent second consumer. Verify projects enter one at a time and repeated runs of the first project do not count as a second consumer.",
       "sources": []
     },
     {
@@ -2429,7 +2429,7 @@
       "scope": "Factory",
       "requirement": "Allocate AI resources by comparable outcomes",
       "criterion": "V-NORM-S7-50-01",
-      "check": "Include retries and human correction in allocation review",
+      "check": "Compare allocations on equivalent tasks using the same accepted-outcome denominator. Include retries and human correction. Flag comparisons with mismatched cohorts or no accepted outcomes.",
       "sources": []
     },
     {
@@ -2551,7 +2551,7 @@
       "scope": "Factory",
       "requirement": "Combine independent verification layers",
       "criterion": "V-NORM-S7-60-01",
-      "check": "Require protected positive and negative controls alongside unit results",
+      "check": "Compare unit results with independent protected positive and negative controls. Require the known-good case to pass and the seeded defect to fail for the expected reason. Hold the claim if either control is absent.",
       "sources": []
     },
     {
@@ -2563,7 +2563,7 @@
       "scope": "Factory",
       "requirement": "Invalidate evidence on dependency drift",
       "criterion": "V-NORM-S7-61-01",
-      "check": "Change fixture digest and locate affected verdicts",
+      "check": "Change one fixture digest. Identify every verdict depending on it and invalidate those bindings. Verify evidence using only unchanged inputs remains distinguishable and traceable.",
       "sources": []
     },
     {
@@ -2611,7 +2611,7 @@
       "scope": "Factory",
       "requirement": "Qualify AI by activity and environment",
       "criterion": "V-NORM-S7-65-01",
-      "check": "Reject cross-activity reuse of model qualification",
+      "check": "Hold the environment fixed and change the activity, then hold the activity fixed and change the environment. Require a matching qualification for each combination before reuse.",
       "sources": []
     },
     {
@@ -2635,7 +2635,7 @@
       "scope": "Factory",
       "requirement": "Make outcome benchmarks reproducible",
       "criterion": "V-NORM-S7-67-01",
-      "check": "Recompute rates from pinned fixtures, runs and denominator",
+      "check": "Recompute each reported rate from pinned fixtures and run records. Compare numerator, denominator and outcome with the report. Flag missing runs and keep zero-denominator rates undefined.",
       "sources": []
     },
     {
@@ -2673,7 +2673,7 @@
       "scope": "Factory",
       "requirement": "Separate qualification, release and activation gates",
       "criterion": "V-NORM-S7-70-01",
-      "check": "Approve release alone and confirm activation is still held",
+      "check": "Exercise qualification alone, then qualification plus release approval. Verify neither authorizes activation. Check the separate activation decision against the same candidate and scope.",
       "sources": []
     },
     {
@@ -2721,7 +2721,7 @@
       "scope": "Factory",
       "requirement": "Requalify affected capabilities after changes",
       "criterion": "V-NORM-S7-74-01",
-      "check": "Invalidate a profile and prevent use until fresh qualification",
+      "check": "Invalidate an execution profile and identify its dependent capabilities. Verify affected uses remain blocked until fresh qualification covers the changed profile. Check an independent capability as a control.",
       "sources": []
     },
     {
