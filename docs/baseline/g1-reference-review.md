@@ -91,3 +91,9 @@ Final pytest arguments from the isolated root of the repository, with the six mo
 No correction is indicated by these cases. The unchanged run_check module passed its existing synthetic redaction check for log and result. Three workflow tests inspect YAML text. A simulated failed scan withholds the upload marker. These observations do not establish provider cancellation behavior or prove that an independent scanner rejected every outgoing byte.
 
 R08 stays open for independent output evidence, cancellation and ownership reconciliation. Full regression, deterministic evaluations, strict documentation build, rollback drill, hosted CI and authenticated feature acceptance were outside the replay. Keep #142 open pending evidence and integration reconciliation. No downstream work or branch alignment is authorized by these results.
+
+### Owner review of the offline report
+
+The owner reviewed and approved the [offline report at 1a95f3a](https://github.com/FabienMeyer/engineering-factory/blob/1a95f3ab3b3510841e0c50b5b1beb0651d494d1b/docs/baseline/g1-reference-review.md#authorized-offline-replay) in the working conversation. The approval covers the reported results and limitations for the 72 selected tests on eLIMS `a67c8f0f7baaf59d3020611f4f87fc9ad1568251`.
+
+The independent output checks, cancellation coverage and integration reconciliation remain open. This record grants no waiver or further execution authority and does not establish the authenticated feature acceptance required by R13. G1 and #142 remain open.
