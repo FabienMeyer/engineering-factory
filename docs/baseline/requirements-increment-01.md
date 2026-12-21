@@ -15,4 +15,4 @@ Status: proposed derived requirements; not independently verified or a replaceme
 
 All eight requirements are unassessed. Verification descriptions are proposed, not executed tests. Original obligations remain applicable until explicitly reconciled. This increment does not establish complete coverage of the 221 decisions.
 
-Next increment: recover authoritative source obligations and map each to atomic requirements, preserving stronger constraints and explicit conflicts.
+Historical snapshot. The [consolidated catalogue](requirements.json) preserves these IDs. See [reconciliation](reconciliation.md) for remaining source gaps.

@@ -1,5 +1,22 @@
 # Documentation verification — PR #2
 
+## Consolidated check at 56a5ea6
+
+The following counts describe the current catalogue. Sections below preserve earlier checkpoints and their historical counts.
+
+| Area | Result |
+|---|---|
+| PR scope | 26 files under docs/baseline, including eight readable JSON documents |
+| Decision register | 221 seed summaries match their decision text. Each seed links to its decision and the decision to its first normalized record |
+| Catalogue | 318 distinct EF IDs, 318 distinct V IDs, one primary Q category per check and one first-review milestone per requirement |
+| Graph | 1,346 keys and 2,415 reciprocal pairs. No empty or duplicate neighbor lists, missing reverse links or unresolved requirement references detected |
+| Historical sources | Compared the 21 PR/QE records and 35 AC scenarios again with the pinned fields listed below. All 89 completion texts and 224 evidence entries occur in their respective plan sections |
+| Delivery | 26 leaves in dependency order. Each of 37 AC/OC records has one primary leaf. Supporting references agree in both directions |
+| Roadmap | G0–G7 predecessor order, allocations and all 13 reconciliation mappings agree. Product profiles, expansion routes and benchmark control references resolve |
+| Scope review | Added 21 links across R03, R04, R05, R06 and R10. Refined ten existing checks without changing requirement IDs. The candidate source and tests were inspected only |
+
+Relative Markdown destinations and section references were checked within the baseline, with the root license and historical audit as repository references. This review does not establish an independent semantic verdict, operational containment, execution readiness or original-source completeness.
+
 ## Original catalogue snapshot
 
 Input 25dcc2c. Leaf matrix 4ad9005. Catalogue and graph 6fe9b4e. Scope limited to docs/baseline on the PR branch. Checks below concern documentation only. No product tests, workflow runs, merge or deployment requested.

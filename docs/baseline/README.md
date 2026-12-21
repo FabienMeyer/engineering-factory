@@ -2,6 +2,12 @@
 
 The owner approved the direction of 221 decisions subject to historical reconciliation. This draft documents proposed requirements and planned verification. G0 remains open. No implementation, acceptance, publication of a product or activation is authorized.
 
+## Current review status
+
+The catalogue contains 318 proposed requirements and 318 planned checks. [Verification](verification.md) separates the current cross-check from earlier snapshots. [R01](reconciliation.md#r01-source-intake-and-comparison) is the next source dependency. The audit describes a seven-member archive. The seven session records are a separate input. Neither set has been authenticated here.
+
+The [G2 candidate record](migration.md#g2-candidate-record) documents the parser, callers, test limitations and license evidence. [Essential review boundaries](roadmap.md#essential-review-boundaries) distinguish observation, operator authority and the two-consumer release gate. Both are review inputs only.
+
 ## Reading paths
 
 - Start with [architecture](architecture.md) and [decisions](decisions.md). The register is a condensed reconstruction. [Inventory](decision-obligation-index.md) and [seeds](decision-obligation-index.json) preserve the original assignments.

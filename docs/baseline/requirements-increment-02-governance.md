@@ -1,6 +1,6 @@
 # Governance and security — normalization increment 02
 
-Derived from session 3 decisions. Proposed requirements, not new approvals. Existing SPEC/PRD mappings remain authoritative historical obligations. These candidates do not replace the earlier EF identifiers; identifier reconciliation is pending. No verification has been executed.
+Derived from session 3 decisions. Proposed requirements, not new approvals. Existing SPEC/PRD mappings remain authoritative historical obligations. The [consolidated catalogue](requirements.json) retains these 19 IDs alongside the earlier controls. See [overlap findings](semantic-review.md) before counting coverage. No product verification is claimed.
 
 | ID | Source | Requirement | Verification scenario |
 |---|---|---|---|
