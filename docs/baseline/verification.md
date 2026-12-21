@@ -76,3 +76,9 @@ Three in-memory alterations were rejected independently. Copying an activation c
 Recomputed all 20 synthetic examples in [benchmark.json](benchmark.json) after reading the committed file from GitHub. Each of 12 measures has an example. Compared finite results within 10⁻¹² for arithmetic verification and matched null exactly for empty populations. That tolerance does not change any acceptance threshold. Seven measures carry proposed targets and five request reporting only. All 19 distinct EF references resolve to catalogue checks with one primary Q category.
 
 The arithmetic includes boundary and below-target values, negative character accuracy from excess insertions, unequal query populations, stale versus supported citations and zero accepted outcomes. This verifies example calculations only. No SDK extraction, retrieval, model call or live assessment was performed.
+
+## Recovery review at 65bcfcd
+
+Compared the catalogue against 4d3481b. Thirteen check descriptions changed. All 318 records retained their other fields, including source links, scope, requirement text and identifiers. Checked reciprocal requirement links to source, decision, milestone and criterion nodes. Compared AC-17, AC-18 and AC-33 dispositions with the ISSUE-315 and ISSUE-316 checklist entries.
+
+Recomputed the six synthetic time examples in [assurance](assurance.md#recovery-evidence-and-measurement). They cover positive intervals, zero intervals, missing recovery point, missing return to service and both invalid orderings. These calculations do not measure an actual outage or establish an RPO or RTO. No restore or provider action was performed.

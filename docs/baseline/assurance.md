@@ -83,3 +83,44 @@ For a proposed model or effort change, keep recorded real-run cost and quality e
 Record a stable item identifier, authorized usage, source revision, language, layout, native or scanned origin, expected anchors, structural labels, critical numeric fields and independent annotation review. Separate tuning and evaluation items by source family, including translated or reformatted duplicates. Freeze the split and record exclusions before scoring. Include malformed and adversarial items with expected safe outcomes. Preserve the lexical baseline when evaluating a hybrid extension.
 
 R11 remains open until a representative corpus, applicable acceptance levels and task coverage are agreed. No private source material or live provider results are included here.
+
+## Recovery evidence and measurement
+
+Use EF-NORM-S6-30-01 and EF-NORM-S6-31-01 for the G3 restore review. The following R11 conventions are proposed. No recovery point objective (RPO) or recovery time objective (RTO) has been set. Agree the service, protected datasets, required operating level, outage boundary and objectives for each claim before judging compliance.
+
+### What a restore must demonstrate
+
+1. Capture the incident boundary and identify the last consistent state actually recovered. Verify journal continuity, artifact digests, classification, schema compatibility and read permissions. A backup completion timestamp alone cannot establish the recovery point.
+2. Restore into isolation. Keep writers and publication contained. Rebuild derived projections from authoritative state. Check current revocations and deletion obligations before making restored data accessible. A restored historical grant cannot override a later revocation.
+3. Compare operation identities with independent provider observations. Record any missing acknowledged operations, duplicates, unresolved effects and inaccessible artifacts separately from timing. Keep the affected operation suspended when the outcome remains uncertain.
+4. Verify the agreed service level with a representative task and capture the first confirmed return to that level. Report isolated technical readiness separately from authorized service return. A drill cannot grant Q7 activation.
+
+| Observation at interruption | Expected disposition | Evidence |
+|---|---|---|
+| Intent durable, dispatch demonstrably absent | Recheck authority and preconditions before any dispatch | Intent ID, trustworthy dispatch history and current target |
+| Remote effect confirmed, local receipt absent | Reconstruct receipt without a second mutation | Provider record matching the operation and intended content |
+| Remote state unavailable or conflicting | Hold the affected effect and preserve the uncertainty | Last confirmed state, failed lookup or conflict and zero further dispatches |
+| Completed mutation recorded in the current attempt | Skip it on resume and preserve the attempt | AC-33 and CC-316-02 |
+| Same status move needed in a new explicit attempt | Evaluate the new operation in its own attempt after prior uncertainty is cleared | AC-18 and CC-316-01 |
+| Old worker completes after lease loss | Reject stale writes and reconcile possible external effects | Generation history, independent effect state and current writer control |
+
+For eLIMS, [ISSUE-315 and ISSUE-316](elims-qualification.json) govern durable resume and mutation identity. Recovery must preserve completed Chapter 5 work while retaining fresh Chapter 6 and 8 checks. A missing checkpoint and a failed checkpoint read require distinct diagnoses.
+
+### Measuring the recovery gap
+
+Use a common clock and declared precision. Let P be the latest verified consistent point at or before interruption T. Let S be the first verified return to the agreed service level. Report T − P as the observed recovery point gap and S − T as elapsed recovery time. Include detection, reconciliation and approval delays in elapsed time. For multiple dependent stores use a demonstrably consistent common point. If one cannot be established, leave the gap unknown.
+
+Compare each duration separately with its applicable objective using an inclusive upper bound. Without a target report the observation only. Missing evidence leaves the affected measure unknown. Impossible ordering invalidates that measure. Clock uncertainty spanning a threshold leaves compliance inconclusive. If recovery is still in progress report elapsed time as a lower bound. Timing never overrides missing data integrity or authority.
+
+Synthetic seconds from a common origin follow. A dash marks a missing input or unavailable result. The final two rows have invalid timestamp ordering.
+
+| P | T | S | Point gap | Elapsed recovery |
+|---:|---:|---:|---:|---:|
+| 100 | 130 | 220 | 30 | 90 |
+| 130 | 130 | 130 | 0 | 0 |
+| — | 130 | 200 | — | 70 |
+| 100 | 130 | — | 30 | — |
+| 150 | 130 | 200 | — | 70 |
+| 100 | 130 | 125 | 30 | — |
+
+A 30-second point gap does not establish that any specific number of transactions was lost. Compare acknowledged identities against recovered state and report the observed losses separately.

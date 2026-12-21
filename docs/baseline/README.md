@@ -42,3 +42,5 @@ Start with [assurance](assurance.md) and the [six review profiles](qualification
 ## SDK and AI measurements
 
 Use [benchmark definitions](benchmark.json) with the [measurement and AI profile guide](assurance.md). Each metric references existing EF records. Follow their V and Q links in the graph. Metric names are local to the benchmark file. The examples contain synthetic counts only.
+
+For interrupted operations and restore drills, see [recovery evidence and measurement](assurance.md#recovery-evidence-and-measurement). R11 remains open for service-specific objectives.
