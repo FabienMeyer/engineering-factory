@@ -1,6 +1,6 @@
 # Engineering Factory — consolidation baseline
 
-The owner approved the 221 architectural directions and designated the pinned GitHub documentation as the official consolidation reference. This draft documents proposed requirements and planned verification. G0 documentary review is complete. Formal acceptance is unrecorded. No implementation, acceptance, publication of a product or activation is authorized.
+The owner approved the 221 architectural directions and designated the pinned GitHub documentation as the official consolidation reference. The owner [accepted the G0 documentary baseline](verification.md#g0-documentary-acceptance) at 998fa40 following independent review. Product checks remain unassessed. G1–G7 remain open.
 
 ## Current review status
 

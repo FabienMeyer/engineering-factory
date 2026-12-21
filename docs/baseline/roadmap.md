@@ -1,6 +1,6 @@
 # Capability roadmap
 
-Proposed review allocation. The [independent G0 review](verification.md#independent-g0-review) is favorable at 998fa40. Formal acceptance is unrecorded. Later milestones remain open. Review the requirements indexed under each G number plus applicable inherited controls. An early review of a plan does not require implementation at G0. Authorize execution separately for every track. No date or capacity commitment.
+Proposed review allocation. The [independent G0 review](verification.md#independent-g0-review) is favorable at 998fa40. The owner [accepted G0](verification.md#g0-documentary-acceptance) for the reviewed revision. Later milestones remain open. Review the requirements indexed under each G number plus applicable inherited controls. An early review of a plan does not require implementation at G0. Authorize execution separately for every track. No date or capacity commitment.
 
 | Milestone | Entry or dependency | Exit evidence | Hold when |
 |---|---|---|---|

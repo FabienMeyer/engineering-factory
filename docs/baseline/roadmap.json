@@ -1,5 +1,5 @@
 {
-  "status": "Proposed review routing only. All milestones open. No execution or release authority.",
+  "status": "G0 documentary baseline accepted. G1–G7 remain open. No execution or release authority.",
   "semantics": "prior_reviews identifies relevant predecessor reviews, limited by entry and boundary text. Apply G7 routes separately. Consult reconciliation.md for dispositions. Review items identify affected claims, not universal blockers.",
   "milestones": [
     {
@@ -13,7 +13,15 @@
         "R01",
         "R12"
       ],
-      "first_review_count": 30
+      "first_review_count": 30,
+      "acceptance": {
+        "status": "accepted",
+        "scope": "documentary baseline only",
+        "revision": "998fa40f40616571ec850de7c2c14880759789fa",
+        "decision_source": "Explicit owner instruction following independent review",
+        "review_record": "c7311848e891f1929ebf21a9c0481f8d7224454e",
+        "implementation_authorized": false
+      }
     },
     {
       "id": "G1",

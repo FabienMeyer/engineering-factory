@@ -1,5 +1,11 @@
 # Documentation verification — PR #2
 
+## G0 documentary acceptance
+
+The owner explicitly accepted the [reviewed documentation](https://github.com/FabienMeyer/engineering-factory/tree/998fa40f40616571ec850de7c2c14880759789fa/docs/baseline) following the favorable independent review. G0 is closed for revision `998fa40f40616571ec850de7c2c14880759789fa`. The [review record](https://github.com/FabienMeyer/engineering-factory/commit/c7311848e891f1929ebf21a9c0481f8d7224454e) documents the opinion and both resolved findings. This entry records the owner’s subsequent instruction in the working conversation. It does not represent a GitHub approval event.
+
+The decision covers the documentary baseline only. It grants no waiver, operational qualification, product acceptance, merge, workflow activation, implementation or release authority. R02–R13 retain their scoped dispositions. Future substantive changes require separate assessment. The prior review below retains its original scope.
+
 ## Independent G0 review
 
 **Favorable documentary opinion at [998fa40](https://github.com/FabienMeyer/engineering-factory/commit/998fa40f40616571ec850de7c2c14880759789fa).** The owner authorized a separate Codex agent, independent_g0, to review in read-only mode without the drafting conversation. This section records the returned opinion. It is an independent AI review, with no human acceptance, implementation mandate or operational qualification implied.
