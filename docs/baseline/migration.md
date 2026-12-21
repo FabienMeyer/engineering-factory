@@ -12,3 +12,33 @@ Milestones G0 reconciled baseline; G1 secure reference; G2 first extraction; G3 
 [Qualification matrix](elims-qualification.json) joins the approved plan to the 26 published leaves by ISSUE number and GitHub number. All 26 Dependencies fields matched the pinned plan at inspection. Recheck before scheduling. Primary means completion responsibility, support is not a second completion. ISSUE-303 and ISSUE-326 have no primary AC or OC. Preserve their decomposition and integration work. #142 goes first even though #158 has no graph predecessor.
 
 Read each AC with both the SPEC minimum and every mapped artifact tuple (type, boundary, output). Apply the plan's leaf evidence contract as well. Require a revised brief and recorded human profile exception for any permitted reduction. No exception to mandatory invariants. OC-1 and OC-2 extend across all credential-bearing jobs. Resolve main to an immutable trusted SHA before use. No test run or workflow activation follows from this mapping.
+
+## G2 candidate record
+
+This is a proposed ledger entry for EF-NORM-S7-23-01 and EF-NORM-S7-30-01. No source has moved. The audit names a candidate for investigation. G1 trust and recovery evidence, R10 and bounded authorization still apply.
+
+| Field | Evidence or open disposition |
+|---|---|
+| Component | eLIMS [session_stream.authored_strings](https://github.com/FabienMeyer/elims/blob/77522f62c591793031af76857e43702f616854c5/.claude/skills/sw-factory/skills/shared/scripts/session_stream.py) at 77522f62c591793031af76857e43702f616854c5 |
+| Current authority | eLIMS retains source, tests and behavior. Contract version, destination release and accepted transfer are unset. |
+| Confirmed direct callers | [learn.extract_stream](https://github.com/FabienMeyer/elims/blob/77522f62c591793031af76857e43702f616854c5/.claude/skills/sw-factory/skills/shared/scripts/learn.py#L98-L105) and [follow_ups.extract_stream](https://github.com/FabienMeyer/elims/blob/77522f62c591793031af76857e43702f616854c5/.claude/skills/sw-factory/skills/shared/scripts/follow_ups.py#L127-L134). Two callers inside one project count as one prospective consumer. |
+| Source dependencies | The parser imports Python standard library facilities. Consumer-specific extraction, issue handling and learning policy remain outside its boundary. |
+| Existing tests | [Three parser tests](https://github.com/FabienMeyer/elims/blob/77522f62c591793031af76857e43702f616854c5/.claude/skills/sw-factory/skills/shared/tests/test_session_stream.py) inspected as text. They establish intended examples. No execution or independent result is recorded. |
+| Rights | The [eLIMS license](https://github.com/FabienMeyer/elims/blob/77522f62c591793031af76857e43702f616854c5/LICENSE) and [Factory license](../../LICENSE) have identical MIT text at the eLIMS pin and Factory c695654. The [plugin metadata](https://github.com/FabienMeyer/elims/blob/77522f62c591793031af76857e43702f616854c5/.claude/skills/sw-factory/.claude-plugin/plugin.json) declares MIT. Retain the copyright and permission notices for copies or substantial portions. |
+| Unresolved rights | Verify provenance and notices for the exact files, test fixtures, dependencies and distribution contents. The two root licenses do not determine SDK, research corpus or third-party rights. |
+| Rollback | The source SHA above identifies behavior for comparison. No consumer artifact pin exists in this record. Require immutable old and new references, tested restoration and ownership evidence before cutover. |
+
+### Compatibility review
+
+The generator traverses string values in decoded events. Its name does not guarantee author identity. Output can include metadata, unknown tool results and malformed lines. Treat every value as untrusted. Never infer approval or permission to create issues from a parsed string.
+
+| Independent fixture | Expected observation at the pinned revision |
+|---|---|
+| Assistant text, notification and final result | Preserve marker values in encounter order. Compare the complete sequence separately from marker presence. |
+| Agent and Task results | Retain subagent content for each recognized name. Existing tests explicitly exercise Agent. Include Task separately. |
+| Known non-agent result alongside ordinary text | Omit the known tool result and duplicated raw output. Keep unrelated message text. |
+| Unknown result ID or result preceding the tool declaration | Preserve unknown content as untrusted input. Later declarations cannot retroactively filter earlier output. |
+| Plain malformed line and valid non-object JSON | Preserve the raw undecodable line. For decoded lists visit string values in order. Exclude numeric and boolean values. |
+| Repeated identical strings and two separate streams | Compare multiplicity as well as order. Tool mappings must not leak between invocations. |
+
+The existing presence test converts results to a set, so it cannot establish sequence or multiplicity. For qualification, compare independent expected sequences with both versions and inspect both caller outputs using synthetic fixtures. Record any proposed behavior change separately. Reject a transfer if compatibility, notice retention, authority, or rollback cannot be demonstrated. Do not copy historical logs or consumer material into the distribution.
