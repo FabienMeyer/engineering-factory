@@ -3324,7 +3324,7 @@
       "scope": "eLIMS",
       "requirement": "Keep ELIMS_MAX_PARALLEL at one",
       "criterion": "V-RUN-006",
-      "check": "Inspect configured limit and observe no overlapping leaves",
+      "check": "Check ELIMS_MAX_PARALLEL equals one and compare execution intervals for competing eligible leaves. Require zero overlap. An idle queue alone cannot demonstrate serialization.",
       "sources": [
         "QE-5"
       ]
@@ -3462,7 +3462,7 @@
       "scope": "eLIMS",
       "requirement": "Serialize Chapter 6 verifiers",
       "criterion": "V-MET-006",
-      "check": "Inspect verifier start and finish order",
+      "check": "Record start and finish events for each expected Chapter 6 verifier. Check the declared order and reject any overlap, including an overlap where each verifier starts exactly once.",
       "sources": [
         "QE-5",
         "FR-003"
@@ -3493,7 +3493,7 @@
       "scope": "eLIMS",
       "requirement": "Persist a redacted manifest after each chapter on refs/elims/runs/<issue>",
       "criterion": "V-REC-008",
-      "check": "Start a new run and read the stored checkpoint first",
+      "check": "After each chapter, read the manifest from refs/elims/runs/<issue> and verify the issue, chapter and redaction of a synthetic marker. Confirm a new run consults that ref before choosing its starting point.",
       "sources": [
         "PR-9",
         "ADR-003.6"
@@ -3508,7 +3508,7 @@
       "scope": "eLIMS",
       "requirement": "Push the leaf branch after each passing chapter from Chapter 5",
       "criterion": "V-REC-009",
-      "check": "Interrupt before next chapter and compare branch SHA",
+      "check": "From Chapter 5 onward, compare the remote leaf tip immediately after each passing chapter with that chapter’s expected commit. Interrupt before the next chapter and verify the pushed work remains available.",
       "sources": [
         "PR-9"
       ]
@@ -3522,7 +3522,7 @@
       "scope": "eLIMS",
       "requirement": "Discard and report a torn final journal line",
       "criterion": "V-REC-010",
-      "check": "Truncate the final event and retain every earlier event",
+      "check": "Truncate only the last event in events.jsonl. Recover every preceding event in order, discard the incomplete line and verify a separate event records the loss. Compare with an intact journal to detect accidental truncation.",
       "sources": [
         "PR-9",
         "FR-006"
@@ -3538,7 +3538,7 @@
       "scope": "eLIMS",
       "requirement": "Require fresh Chapter 6 and 8 checks",
       "criterion": "V-ASR-007",
-      "check": "Offer a cached success and observe fresh execution",
+      "check": "Supply a cached run_check.py success to Chapters 6 and 8 separately. Seed a current failure in each fixture. Verify fresh execution in both chapters and require the current failure to determine the verdict.",
       "sources": [
         "QE-3"
       ]
@@ -3552,7 +3552,7 @@
       "scope": "eLIMS",
       "requirement": "Bind reused Chapter 5 checks to candidate tree and inputs",
       "criterion": "V-ASR-008",
-      "check": "Change either input and reject reuse",
+      "check": "Inspect a reused Chapter 5 result for the candidate tree and input binding. Change the tree alone, then an input alone. Reject reuse in both cases and when the recorded tree is missing.",
       "sources": [
         "QE-3"
       ]
@@ -3905,7 +3905,7 @@
       "scope": "eLIMS",
       "requirement": "Limit moved-head merge recovery to one updated retry",
       "criterion": "V-REC-011",
-      "check": "Move the integration head twice and observe a block",
+      "check": "Simulate one integration head move and verify an update precedes the single retry. In a second case move the head again during that retry. Require a blocked outcome and no further merge attempt.",
       "sources": [
         "PR-8"
       ]
@@ -3933,7 +3933,7 @@
       "scope": "eLIMS",
       "requirement": "Keep legacy artifact manifests readable",
       "criterion": "V-REC-013",
-      "check": "Load a legacy fixture without granting publication",
+      "check": "Read an existing artifacts/ manifest and compare its recorded values with the legacy fixture. Verify that reading the historical record alone grants no publication authority.",
       "sources": [
         "PR-9"
       ]
@@ -4022,7 +4022,7 @@
       "scope": "eLIMS",
       "requirement": "Preserve schema 2 usage and extend session metrics",
       "criterion": "V-OPS-004",
-      "check": "Check parent links, agent timing, permission denials and API retry counts",
+      "check": "Compare the extended session record with a schema 2 usage fixture. Preserve existing fields and values. Reconstruct agent timing and parent links from the event trace and reconcile permission_denials and system/api_retry counts, including a zero-event case.",
       "sources": [
         "PR-11"
       ]
