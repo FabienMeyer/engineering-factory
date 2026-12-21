@@ -59,3 +59,27 @@ Each term is [numerator, denominator]. For ratio, divide the two numbers. For co
 For example, retrieving one of one and eight of ten relevant units gives mean Recall@10 of 90%. Pooling the counts would give 9/11 and answer a different question. Freeze reference unit boundaries before chunking. Keep the first ten ranked positions intact and count each reference unit once per query. For native text, use the same declared Unicode normalization and line-ending convention on both sides. Preserve accents, decimal punctuation, signs and units. Report language, layout and format separately before any overall score.
 
 A score can coexist with a failed control. A supported quotation can be stale. A perfectly accounted corpus can contain failures. An empty security suite cannot demonstrate zero disclosure. Retain all mandatory missing cases and invalid observations in the coverage report.
+
+## AI profile evidence by stage
+
+These proposed review criteria refine EF-NORM-S7-65-01. M describes the execution profile. Q classifies evidence for a claim. G routes milestone review. A model stage cannot authorize provider access, expenditure, release or activation.
+
+| Stage | Minimum record to review | Limit on the claim |
+|---|---|---|
+| M0 registered | Model identity, adapter and prompt revisions, tool permissions, environment, languages, activity and data restrictions | Identity recorded only |
+| M1 functional | Controlled input and output examples, schema validation, refusal and timeout behavior | A replay supports only the behavior actually exercised |
+| M2 evaluated | Frozen paired tasks, reference labels, held-out results, failure reasons, latency, resources and cost by cohort | Record untested live behavior and missing charges explicitly |
+| M3 qualified for scope | Independent review of the exact profile, mandatory controls, suitability and applicable live evidence | Name allowed activities, languages, tools and environments. Hold any unsupported extension |
+| M4 operational | Current environment evidence, budget enforcement, monitoring, suspension and recovery records with separate authority | Restrict use to the authorized deployment. Reassess after drift or revocation |
+
+### Comparing two profiles
+
+Freeze task IDs, difficulty, language, authority, input revisions, acceptance rules and resource ceilings before comparison. Use the same task set for both profiles. Record attempts, completions, invalid results, accepted outcomes and rejection reasons. Report elapsed time from admission to final disposition including retries, with queue time and human effort separately identified. Report usage by unit and currency, separating observed, estimated and unavailable values. Compare cost per accepted outcome alongside the acceptance fraction to expose selective failure.
+
+For a proposed model or effort change, keep recorded real-run cost and quality evidence under EF-AI-001. Offline examples cannot satisfy that obligation. Do not schedule additional paid evaluations under the eLIMS hardening scope. Changes to model, adapter, prompt, tool set, environment, language or activity require a recorded impact review before reusing qualification. For example, a French extraction profile cannot establish English research synthesis capability.
+
+### Corpus readiness
+
+Record a stable item identifier, authorized usage, source revision, language, layout, native or scanned origin, expected anchors, structural labels, critical numeric fields and independent annotation review. Separate tuning and evaluation items by source family, including translated or reformatted duplicates. Freeze the split and record exclusions before scoring. Include malformed and adversarial items with expected safe outcomes. Preserve the lexical baseline when evaluating a hybrid extension.
+
+R11 remains open until a representative corpus, applicable acceptance levels and task coverage are agreed. No private source material or live provider results are included here.

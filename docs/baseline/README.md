@@ -38,3 +38,7 @@ Read evidence_contract on each leaf alongside the SPEC minimum and artifact tupl
 ## Qualification by product
 
 Start with [assurance](assurance.md) and the [six review profiles](qualification.json). In the graph, follow EF → V → Q for the primary evidence category. For the reverse lookup, follow Q → V → EF. Filter V neighbors by prefix when resolving a check to its requirement. G records indicate milestone review. Q records classify evidence. Neither records a result.
+
+## SDK and AI measurements
+
+Use [benchmark definitions](benchmark.json) with the [measurement and AI profile guide](assurance.md). Each metric references existing EF records. Follow their V and Q links in the graph. Metric names are local to the benchmark file. The examples contain synthetic counts only.

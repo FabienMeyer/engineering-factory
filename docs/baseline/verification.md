@@ -70,3 +70,9 @@ Four in-memory negative controls triggered the intended checks. Adding G6 as a p
 The eight Q categories add 318 reciprocal pairs, bringing the graph to 1,346 keys and 2,386 pairs. Read back the graph, profile definitions and assurance guide from GitHub. The files matched the assembled records. Verified that every catalogue check appears under exactly one primary Q identifier, that each category count matches its list, that all reverse edges exist and that each of the six profile focus lists and milestone references resolves.
 
 Three in-memory alterations were rejected independently. Copying an activation check into release created duplicate membership. Removing a Q4 backlink broke reciprocity. Dropping a Q3 member changed the expected count. These checks verify structure only. Independent review of applicability and evidence quality remains outstanding.
+
+## Measurement review at 213ab3e
+
+Recomputed all 20 synthetic examples in [benchmark.json](benchmark.json) after reading the committed file from GitHub. Each of 12 measures has an example. Compared finite results within 10⁻¹² for arithmetic verification and matched null exactly for empty populations. That tolerance does not change any acceptance threshold. Seven measures carry proposed targets and five request reporting only. All 19 distinct EF references resolve to catalogue checks with one primary Q category.
+
+The arithmetic includes boundary and below-target values, negative character accuracy from excess insertions, unequal query populations, stale versus supported citations and zero accepted outcomes. This verifies example calculations only. No SDK extraction, retrieval, model call or live assessment was performed.
