@@ -17,7 +17,7 @@ The [first increment](requirements-increment-01.md) and [governance increment](r
 
 ## Reading the graph
 
-Look up a key in index. Each neighbor links back. DEC → FR → session denotes audit lineage. FR → AC is relevant historical context only. ADR-003.n names numbered ADR decisions. PR/QE → AC is the SPEC assignment. Source → EF → V is proposed coverage. G → EF is the first planned review, including future capabilities whose plans are reviewed early. AC/OC → ISSUE → elims# links work, with roles in the leaf matrix. Dependency edges are directed separately in depends_on. Join by exact key, never by numeric suffix alone.
+Look up a key in index. Each neighbor links back. DEC → FR → session denotes audit lineage. FR → AC is relevant historical context only. ADR-003.n names numbered ADR decisions. PR/QE → AC is the SPEC assignment. Source → EF → V is proposed coverage. G → EF is the first planned review, including future capabilities whose plans are reviewed early. AC/OC → ISSUE → elims# links work, with roles in the leaf matrix. Leaf dependencies are directed in depends_on. Milestone reviews use prior_reviews in the [structured roadmap](roadmap.json). Filter G neighbors by EF- for allocations and by R followed by two digits for reconciliation items. R → EF identifies controls relevant to closure. It does not move their first review. Join by exact key, never by numeric suffix alone.
 
 Example — AC-27 links QE-8, EF-ASR-004 and ISSUE-308. From elims#149 follow ISSUE-308 back to AC-27, then EF-ASR-004 to S4-18, S7-20 and V-ASR-004. Require manifest timing for a typical diff. A matching link does not establish a pass.
 

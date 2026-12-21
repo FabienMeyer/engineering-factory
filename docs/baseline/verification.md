@@ -56,3 +56,11 @@ The [audit crosswalk](v03-audit-traceability.md) adds 90 direct FR-to-EF associa
 Read back the catalogue, graph and crosswalk from GitHub. All three matched the assembled files. Checked unique EF and V IDs, each record's milestone, decision, source and verification neighbors, reverse membership of every edge and equality of the Markdown FR lists with graph EF neighbors and catalogue source memberships. Scope is audit-derived. Original archive fidelity and independent qualification remain open.
 
 For #142 compared the published exclusive resource list to pinned delivery, planning, feature, manifest and check writers and all three workflow upload selectors. [Review record](redaction-review.md) separates listed paths, uncovered writers and owner-local selection. No outputs were generated or uploaded.
+
+## Roadmap review at f7879b0
+
+All 318 EF records resolve to one first-review milestone. The eight allocation lists agree with the EF neighbors of G0–G7. All 13 reconciliation rows match their direct milestone assignments in the [structured roadmap](roadmap.json). R12 applies at all eight. The graph gained 78 reciprocal pairs for review items, giving 1,338 keys and 2,068 pairs. The 90 direct audit links remain intact.
+
+Checked that each predecessor appeared earlier in the review order, every route referenced existing controls and every G7 allocation occurred in at least one route. All six routes were inspected separately from milestone dependencies. EF-NORM-S5-13-01 now carries SDK / knowledge scope, consistent with the lexical baseline and optional hybrid extension. Its G7 allocation and ID are unchanged.
+
+Four in-memory negative controls triggered the intended checks. Adding G6 as a predecessor of G0 failed ordering. Increasing the G4 count failed allocation comparison. Adding G4 to R04 failed register comparison. Removing the hybrid route left a G7 allocation uncovered. No altered fixture was committed. These checks exercise document consistency only.

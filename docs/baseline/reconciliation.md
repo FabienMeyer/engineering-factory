@@ -23,3 +23,21 @@ All mapped PR/QE, AC, OC and ADR obligations are retained within source scope. E
 | R13 human acceptance · G1 | Policy 1.8.0 confirms a single feature gate. Leaf coverage evidence remains open | Verify authenticated binding of the accepted feature to every applicable leaf and its evidence. See [semantic review](semantic-review.md). Verify protected scope approval separately |
 
 Each unresolved item blocks its affected claim. Independent reconciliation must distinguish missing evidence from a genuine owner choice. Update this register with source revision, disposition, approving authority where required and impacted IDs before changing an obligation.
+
+## R01 source intake and comparison
+
+The [audit](../audits/2026-12-17-factory-v0.3-audit.md) section 1 identifies engineering-factory-spec-v0.3.zip. Verify the digest above on the exact supplied bytes. A mismatch needs provenance investigation before relying on that copy. Match the member list by role below. Only two filenames are stated in the audit. Do not assume one archive member per session.
+
+| Expected source role | Comparison target | Disposition today |
+|---|---|---|
+| README.md | Version, scope and source precedence | Await original |
+| AGENTS.md | Historical working instructions and authority limits | Await original |
+| Decision register | DEC-001 through DEC-014 and later S identifiers | Audit lineage only |
+| Requirements | FR-001 through FR-018 and EF obligations | Direct proposed mappings only |
+| Blueprint | Architecture boundaries, ownership and trust | Await original |
+| Roadmap | Milestones, dependencies and permitted parallel work | Await original |
+| Acceptance strategy | Evidence, thresholds, exceptions and release authority | Await original |
+
+Track session provenance separately for S1 through S7. For each original clause capture source revision, member or session, stable locator, obligation, scope, threshold, related IDs, disposition and reviewer. Distinguish retained, split, combined, stronger, conflicting and missing clauses. Preserve predecessor IDs and require explicit authority for supersession. Compare in both directions to detect catalogue additions without source support. Keep missing originals visible even if every graph edge resolves.
+
+The archive digest can establish correspondence to the audited bytes. It cannot establish session completeness or publication rights. No archive storage or publication decision follows from this review.
