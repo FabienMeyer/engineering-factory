@@ -8,7 +8,7 @@ All mapped PR/QE, AC, OC and ADR obligations are retained within source scope. E
 
 | Review item | Current disposition | Evidence or decision needed to close |
 |---|---|---|
-| R01 source fidelity · G0 | Keep original-source coverage open | Verify archive digest and members, compare session records clause by clause, record additions, differences and independent review |
+| R01 source fidelity · G0 | Resolved by owner decision with historical limitations | Use the pinned GitHub reference below. Independent G0 review remains separate |
 | R02 FR-005 · G3 | Mandatory restrictions prevail. Hold ambiguous settings | Confirm permitted overrides, precedence and unset semantics against the [configuration cases](architecture.md#configuration-and-admission-review) |
 | R03 FR-009/014 · G3/G6 | CLI first, Observe read-only, Essential candidate distinct from release | Review [Observe tasks and consumer evidence](roadmap.md#essential-review-boundaries). Confirm minimum GUI functions and demonstrate two independent Factory consumers for release |
 | R04 ADR-003.1–3 · G1 | Model OAuth isolation unresolved. No credential-bearing candidate execution | Owner disposition on residual exposure plus qualified isolation, effective identity, revocation and protection evidence |
@@ -26,17 +26,23 @@ Each unresolved item blocks its affected claim. Independent reconciliation must 
 
 ## R01 source intake and comparison
 
-The [audit](../audits/2026-12-17-factory-v0.3-audit.md) section 1 identifies engineering-factory-spec-v0.3.zip. Verify the digest above on the exact supplied bytes. A mismatch needs provenance investigation before relying on that copy. Match the member list by role below. Only two filenames are stated in the audit. Do not assume one archive member per session.
+**Resolved for consolidation.** The owner selected the available GitHub documentation as the official reference for this work. The two Factory inputs at the time of that decision are [main audit](https://github.com/FabienMeyer/engineering-factory/tree/d92777d62fe6271062b61659dbc35a44f856d4e4/docs/audits) and [working documentation](https://github.com/FabienMeyer/engineering-factory/tree/f3aaa95b5ef6eda955ad40352d41abc2457f8a4c/docs). The audit appears in both trees and counts once. Preserve the pinned eLIMS obligations above within their original scope. Use the session register for the 221 approved directions, the audit for historical findings and the derived catalogue for proposed verification.
+
+The archive and transcripts remain unavailable. Their absence no longer blocks G0. No verbatim fidelity, completeness against unseen clauses, independent sign-off, approval of derived checks or operational authority is inferred. Future revisions must identify changes against this reference. If original material later becomes available, compare the affected clauses and record discrepancies without silently replacing the reference.
+
+### Historical limitations and optional future comparison
+
+The [audit](../audits/2026-12-17-factory-v0.3-audit.md) section 1 identifies engineering-factory-spec-v0.3.zip. If recovered, verify the digest above on the exact supplied bytes. A mismatch needs provenance investigation before relying on that copy. Match the member list by role below. Only two filenames are stated in the audit. Do not assume one archive member per session.
 
 | Expected source role | Comparison target | Disposition today |
 |---|---|---|
-| README.md | Version, scope and source precedence | Await original |
-| AGENTS.md | Historical working instructions and authority limits | Await original |
+| README.md | Version, scope and source precedence | Original unavailable |
+| AGENTS.md | Historical working instructions and authority limits | Original unavailable |
 | Decision register | DEC-001 through DEC-014 and later S identifiers | Audit lineage only |
 | Requirements | FR-001 through FR-018 and EF obligations | Direct proposed mappings only |
-| Blueprint | Architecture boundaries, ownership and trust | Await original |
-| Roadmap | Milestones, dependencies and permitted parallel work | Await original |
-| Acceptance strategy | Evidence, thresholds, exceptions and release authority | Await original |
+| Blueprint | Architecture boundaries, ownership and trust | Original unavailable |
+| Roadmap | Milestones, dependencies and permitted parallel work | Original unavailable |
+| Acceptance strategy | Evidence, thresholds, exceptions and release authority | Original unavailable |
 
 Track session provenance separately for S1 through S7. For each original clause capture source revision, member or session, stable locator, obligation, scope, threshold, related IDs, disposition and reviewer. Distinguish retained, split, combined, stronger, conflicting and missing clauses. Preserve predecessor IDs and require explicit authority for supersession. Compare in both directions to detect catalogue additions without source support. Keep missing originals visible even if every graph edge resolves.
 

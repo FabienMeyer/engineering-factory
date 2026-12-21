@@ -23,12 +23,12 @@ Source: docs/audits/2026-12-17-factory-v0.3-audit.md. Original seven-document ar
 | FR-017 Identity | DEC-005, DEC-010, DEC-014 | Partial, effective credentials unverified | S3-06 S7-15 |
 | FR-018 Documentation | DEC-005, DEC-010, DEC-014 | Partial | S6-40 S7-34 |
 
-No original obligation is superseded by this mapping. FR-009 and FR-016 were absent at audit; other FRs partial. Release requires two distinct qualified Factory consumers; SDK use alone does not qualify. Original source fidelity remains an open gate.
+No original obligation is superseded by this mapping. FR-009 and FR-016 were absent at audit; other FRs partial. Release requires two distinct qualified Factory consumers; SDK use alone does not qualify. R01 retains the limits of historical fidelity without requiring the original ZIP for G0.
 
 
 ## Direct coverage review
 
-Derived from sections 3 and 10 of the [audit](../audits/2026-12-17-factory-v0.3-audit.md). These proposed links preserve source scope. eLIMS examples do not demonstrate general Factory behavior. Read the linked EF checks together. All dispositions remain unassessed pending evidence and R01.
+Derived from sections 3 and 10 of the [audit](../audits/2026-12-17-factory-v0.3-audit.md). These proposed links preserve source scope. eLIMS examples do not demonstrate general Factory behavior. Read the linked EF checks together. All dispositions remain unassessed pending evidence and independent review.
 
 | Audit target | Catalogue controls | Proposed closure check |
 |---|---|---|

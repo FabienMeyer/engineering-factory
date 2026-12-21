@@ -4,7 +4,7 @@ Proposed review allocation. Every gate remains open. Review the requirements ind
 
 | Milestone | Entry or dependency | Exit evidence | Hold when |
 |---|---|---|---|
-| G0 baseline | Historical inventory and session register | Reconciled dispositions, resolved applicable conflicts, independent review of sources, checks and links | Missing originals, unresolved normative conflict or unreviewed mapping |
+| G0 baseline | Pinned GitHub reference and recorded historical limitations | Reconciled dispositions, resolved applicable conflicts, independent review of sources, checks and links | Unresolved baseline conflict or missing independent review of the pinned scope |
 | G1 secure reference | G0 and bounded eLIMS authority, starting with #142 | Track A dependencies, protected evaluation, redaction across all sinks, identity, isolation, recovery and applicable AC/OC evidence | Any unsafe job, unverified effective access, stale result or failed mandatory control |
 | G2 first extraction | Applicable G1 trust and recovery controls, rights and component authorization | Independent contract fixtures, ownership ledger, pinned consumer cutover and rollback | Duplicate authority, incompatible pin or unknown rights |
 | G3 Essential candidate | G2 and qualified local execution | End-to-end governed leaf, CLI service parity for applicable UI, diagnostics, restore and first consumer evidence | Missing profile scope, unsafe recovery or unresolved GUI minimum for the claim |
@@ -39,6 +39,8 @@ Before scheduling #142, resolve [output ownership and verification](redaction-re
 | G5 | 2 | R12 |
 | G6 | 8 | R03, R12 |
 | G7 | 10 | R11, R12 |
+
+R01 records the resolved choice of sources. Its presence in the G0 row preserves traceability. Unavailable originals do not block G0. Independent review remains required.
 
 The allocation covers 318 records once. It does not count passes. Review earlier results for continued validity and apply later controls early when a product already claims the capability. For example G5 reviews the two-consumer demonstration behind R03 at G6 and inherits the premium coordination constraints from G3. R12 governs exception handling across all milestones. Its presence does not require requesting a waiver.
 

@@ -1,10 +1,10 @@
-# Engineering Factory — working baseline
+# Engineering Factory — consolidation baseline
 
-The owner approved the direction of 221 decisions subject to historical reconciliation. This draft documents proposed requirements and planned verification. G0 remains open. No implementation, acceptance, publication of a product or activation is authorized.
+The owner approved the 221 architectural directions and designated the pinned GitHub documentation as the official consolidation reference. This draft documents proposed requirements and planned verification. G0 remains open. No implementation, acceptance, publication of a product or activation is authorized.
 
 ## Current review status
 
-The catalogue contains 318 proposed requirements and 318 planned checks. [Verification](verification.md) separates the current cross-check from earlier snapshots. [R01](reconciliation.md#r01-source-intake-and-comparison) is the next source dependency. The audit describes a seven-member archive. The seven session records are a separate input. Neither set has been authenticated here.
+The catalogue contains 318 proposed requirements and 318 planned checks. [Verification](verification.md) separates the current cross-check from earlier snapshots. [R01](reconciliation.md#r01-source-intake-and-comparison) records the source decision and historical gaps. G0 awaits independent review of the GitHub baseline. The original ZIP and transcripts are optional future evidence.
 
 The [G2 candidate record](migration.md#g2-candidate-record) documents the parser, callers, test limitations and license evidence. [Essential review boundaries](roadmap.md#essential-review-boundaries) distinguish observation, operator authority and the two-consumer release gate. Both are review inputs only.
 

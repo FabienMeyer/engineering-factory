@@ -5,9 +5,9 @@
     {
       "id": "G0",
       "name": "baseline",
-      "entry": "Historical inventory and session register",
+      "entry": "Pinned GitHub reference and recorded historical limitations",
       "exit": "Reconciled dispositions, resolved applicable conflicts, independent review of sources, checks and links",
-      "hold": "Missing originals, unresolved normative conflict or unreviewed mapping",
+      "hold": "Unresolved baseline conflict or missing independent review of the pinned scope",
       "prior_reviews": [],
       "review_items": [
         "R01",
@@ -204,7 +204,8 @@
         "EF-NORM-S7-08-01",
         "EF-NORM-S7-57-01"
       ],
-      "evidence": "Original archive digest, member inventory, session concordance and independent review"
+      "evidence": "Pinned GitHub inventory, owner source decision and preserved historical limitations in reconciliation.md",
+      "status": "resolved_with_documented_limitations"
     },
     {
       "id": "R02",
@@ -403,5 +404,11 @@
       ],
       "evidence": "Protected scope approval and authenticated feature acceptance covering exact leaf evidence"
     }
-  ]
+  ],
+  "reference": {
+    "factory_main": "d92777d62fe6271062b61659dbc35a44f856d4e4",
+    "factory_documentation": "f3aaa95b5ef6eda955ad40352d41abc2457f8a4c",
+    "elims": "77522f62c591793031af76857e43702f616854c5",
+    "decision": "Owner selected GitHub documents as the official consolidation reference. Historical gaps retained. No original archive or session transcript required for G0."
+  }
 }
